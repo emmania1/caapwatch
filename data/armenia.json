@@ -1,20 +1,14 @@
 {
-  "updated_at": "2026-11-28T18:43:41Z",
+  "updated_at": "2026-11-29T18:59:42Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
     {
-      "title": "Armenia’s peace process faces pressure from an unresolved political legacy - AzerNews",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91WkgwbUJ3U19WWGl5TXVQWFQ3X3hqYnZIVnlza3NiZkg4NHFoQjRXM0NPRWRPZDd1bVFYZmZHcUlETUxtQ2N0WFFvaWZUamg0QVdIZzg4RQ?oc=5",
-      "source": "AzerNews",
-      "published_iso": "2026-11-28T14:24:00Z"
-    },
-    {
-      "title": "Tsarukyan's party appeals to ECHR over Armenian parliamentary election results - Apa.az",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUk8wdlZwZXNoMk0xVlA2Rm5FY2pYZ201UFRiT2g1c1JzMEUzdlI5cmF4UWpjLXdqc3d5TlBOc2k1aXZBUXg4TW8zclFFYi1uMnc2MXExUUlrenZmU2Q0SUkwRnEyVlRBSmYzZFY4S2dPOFY3VzdUdlE3aFJ6cFBkbVNLU3k1STJTRmFoNVJNMXVFU3JVWHNwSWhva25DS0NDMmt0dXdPS0NDWHp5ZGRNSDlwdXQ2ZVE?oc=5",
-      "source": "Apa.az",
-      "published_iso": "2026-11-28T14:00:00Z"
+      "title": "\"Prosperous Armenia\" appealed to the Constitutional Court and the European Court of Human Rights due to its defeat in the elections. - Caucasian Knot",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NUm5qMjdSczZLRHdlMVlXbFJrQVozWTlaYXI5U3lzakZOSXFTZXNpUXliYTk4UUpBN2E3alRvX211M2tiQUZuUFZIT2dpUVF3eGtsNkljeGs?oc=5",
+      "source": "Caucasian Knot",
+      "published_iso": "2026-11-29T04:02:00Z"
     },
     {
       "title": "Azerbaijani and Armenian civil societies seek 'new history' for region - Euronews.com",
@@ -29,16 +23,22 @@
       "published_iso": "2026-11-27T14:33:00Z"
     },
     {
-      "title": "Azerbaijan's Zangezur Corridor project enters final stages, MP says - AzerNews",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tQTJFWlNjLW5WcHlOd1FEVkoyZHZPOV9sR0NZQ0x4MkNvUElVR2VTWjkybmlyanhaY2dyLVBrZTI2STE1cEhvemd3ZmtPTEs2MmhlczgwWQ?oc=5",
-      "source": "AzerNews",
-      "published_iso": "2026-11-27T10:36:00Z"
+      "title": "Pashinyan, Putin to discuss security and Russian military base in Armenia, Kremlin Says - Public Radio of Armenia",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOWFBb08tWWx2aHl4aEU0ZklwNFZIZWFVRHRNLUt1ZXBfM1lvbXUtbUpzSElvMl9GS0FpTDd1c0lLWmtvbGJ6cEJCZ2xZUGppU3FqRU1ydWZQdHk3VlJFTWJ4NUZUWnFoeXFYMGlzbUhDQWdNU1BWSHR6Nzd2VTk1SVIwMVVYMHZuSENQbFNoT1lJdEZUck9HZ0VlckhGU1gydi1RNl91bVhOaDkwdFBYNVZkdkl6YnEwclgySA?oc=5",
+      "source": "Public Radio of Armenia",
+      "published_iso": "2026-11-27T12:45:15Z"
     },
     {
       "title": "Armenia-Azerbaijan \"Peace Bridge\" back on track - commonspace.eu",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DQ0dETTdjU05PYWU0cl9BSE9wcHN6alNvb0lvcmszTzY2cFhXcUpxelpCTVZVTDg0TVhCZGFSVjJzNXNrMnJPNEJKNXY1QQ?oc=5",
       "source": "commonspace.eu",
       "published_iso": "2026-11-27T07:00:53Z"
+    },
+    {
+      "title": "Azerbaijani Presidential Representative discusses Azerbaijan-Armenia peace process and Zangezur Corridor in Canada - Apa.az",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWWt5WHlKN0VBSXNPdU9tUUk3bklCak53MGFmSW1EMlYtX3NGTks5WGJycTVZQVFYYmJGOFBld3Z4aFE3U3hUbElzRy1ySGduaTdWYWVtbzBCcGpGbmZud2lRVnlpaFJoT2I1VjgyZGdtWW9sNzRHUjI2M1VtVGM2OS1fdElJVGh1cHlweThBeHk0VWl1QzdnMEdVYlBFVjgtTk0yRm84YzBpanMwVEVBdWpWSmZwY2p5ZFE2SVhmZ25JT0sxX1d4MlNDMFowcEJOQmJ6WjNnM20xTjM4OEUtN25CRm00M3JmQnc?oc=5",
+      "source": "Apa.az",
+      "published_iso": "2026-11-27T05:02:00Z"
     }
   ]
 }
