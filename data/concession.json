@@ -1,15 +1,21 @@
 {
-  "updated_at": "2026-11-29T18:59:22Z",
+  "updated_at": "2026-11-30T23:54:49Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
       {
-        "title": "Concessão de Brasília e outros 10 aeroportos será apresentada a investidores - Panrotas",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWGg2Y19CcE5rY3pyaVVsb1J2YzZ6bUZTeXVWNlVpQUZRbmVPYVp6X24tWDlfX0hpakNHQlU1Sk9vZ0RkQXltcnBLdjFyXzlGUTV0c2VwaW4zeGc0YWE2UXRzZ2RhX3kzZTZJYXREanVabjhYX1VlZmxMTVlwYXhkSTEtT2FrOWRmWmJLbmhCYW5weE41aFhBejV2NTRYN2VodVFHSkJOUTVVOXRTQmlvSzdkZGJhRlBwUVN4LWRHNUE3SXdzcTNENWZOcFBDUmpuZ1RHb0paOVZVMFk?oc=5",
-        "source": "Panrotas",
-        "published_iso": "2026-10-19T07:00:00Z"
+        "title": "MPor e ANAC apresentam concessão do Aeroporto de Brasília e regionais - Agência iNFRA",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTHBkeUVkTDRWaVVqMjJ2WGNxeFdQdjNuaWJtbVk0M1hpRy1pRVF1NWdFOU9CNjBHdG9BWkljWDh5ek9YRzU5ZU41bF9ON2NjOWgyV1lVdVpYZ3NoaFp1WjUzNGctNUZXOTZ0Q1JaOUlMWDVTU1dYNC1vWmxtaGZMU0tOSHJqNERZNkxEb3YzbTYtSnVKYUYyWVBCQmhIUmpCeWc?oc=5",
+        "source": "Agência iNFRA",
+        "published_iso": "2026-10-15T07:00:00Z"
+      },
+      {
+        "title": "Projeto de concessão do Aeroporto de Brasília e mais dez terminais regionais será apresentado a investidores - GOV.BR",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZjNjdlVhR2hQbkFnZDIzXzNNMy1IMTJkMGg5LWQ0NlhFT3NlajR5LUtzdjJJMGNUNVFfNzA1VFdsdWswWVp0b2hEVmk4V0hPc0RHSW1HNEJQSU9mYzJwZ0dQSFlEc2tKZ0pYVVR4cG9qcndJaGxfM2tZZXhCY1gzdVIxWUJpeWxMajM1ZzVRRW1VUzU4TnhNNHVyTTg0X2hyTDJydDI1ZEV2MmVGeXdLazhrNmlZczFldXM2MW4ySmstT3I0eHp0alV0TjFEWlVHUUFEcDRKZUw0MnA3MkxxVEFwYXVTWFY5NnNUdEhyWFJRVm1Sd25SSjFMdTRUQldvMEFaQ0lMYV9VUms?oc=5",
+        "source": "GOV.BR",
+        "published_iso": "2026-10-15T07:00:00Z"
       },
       {
         "title": "Leilão do aeroporto de Brasília, o “filé com osso”, atrai suíços e argentinos - Brazil Journal",
@@ -28,15 +34,21 @@
         "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUk9WYVBwSjI5SkdXUTF2bUJGS2xrZF9LSTM4WWtVUktMbzhHeWNQTGlaS0xYY25TQVNwbG40em1SV1MyY0c4cldyS0lSR19Yem5DVlhYakdXcHpZM28tX19LeTRIMHgxS2FkT0lnVWFZOTJJR3pSZF81SGhNdm1qRE0yc29jaFBZaVk1UHZUTldXanJ5cDZzajZ1WkNfQ2xnRkNfYXM0Y1dtSlVPUU1lRU1XOWtCLVZadGtTcDZNc3pJMUh2RmFscnRhUjhBRV9TRTA1bmxGQ2lqbXRDUlg5N0swUGZWWXpXYUpCMGU1Z9IB_gFBVV95cUxQcjI2WWlwUWVDNS1VYmVNREM1NGhoZEFuTFRTU2hoODRTSjJ0T2UwTnZOX1NEOHNxbDl6ZTJuRTRPams2SnNXRndNdHdwamVrNUNZb3Qwb2NkUmJTUFF4bmo0TE96dXpTcFhnY1l5VHo1b1AzM0lWSlpaZWxNbl9DYlVVa0dFU3BGbGNUWjZHampxV3FhM0RUb1V2cWZ0Y1FpS09JRWNhbWtqaGtOS01sZjVuRV94a0FiNjI5bU40SERMSnpuRzJSTGdUay0wNFgwQ3lLLXNCaVpZUkhCTU5xZHBZRTJ6WkdXZ3cwMjl6T1JaeTduQk0wRWIxT3B1UQ?oc=5",
         "source": "G1",
         "published_iso": "2026-09-09T07:00:00Z"
-      },
-      {
-        "title": "ANAC marca leilão do Aeroporto de Brasília para 17 de dezembro - Agência iNFRA",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeS1keE9IRWdVT01wQkR0NjYyU0NER0hOa0cyZlBrTmZFM1V2aXdjNk5BYW5ndTRUVWRmM0UwYUZMMDRMcEM1a2hNcFB6QlFDRFRLUzRBcENTVkRfbzFYUmE1UlUwVE1IdXBuby0wUGs0RE8tcEpoeDBLZTI3M3V5eFBhWWNYZ3ZqMXF0ckhmNEU2R1ppU1VsZg?oc=5",
-        "source": "Agência iNFRA",
-        "published_iso": "2026-09-09T07:00:00Z"
       }
     ],
     "aa2000": [
+      {
+        "title": "Argentina fue el único mercado donde se debilitó el negocio de Aeropuertos Argentina - Ecos Diarios Necochea",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWG5FajJXZ2lvMk1uREdrTHItaVJ3QzRIS0hQRENGT0NVZ2drWTBEU0ZSM1pEQW1vOURKd1JEUW5yNWFGeDJORXp0QmFNYU41dlNZOUhWR1JoR0F3bi15cHUwLS1IM2llcVdJTUs1c21RcGVIRktjem84eFpmRmJjajh1Rnpic1ZpcEtxeTI2RzVkdzVmaTJHUHpmR2JkZzNnLVEtRE1NQWpHdw?oc=5",
+        "source": "Ecos Diarios Necochea",
+        "published_iso": "2026-11-29T19:35:00Z"
+      },
+      {
+        "title": "Aeropuertos Argentina lo decretó y Paraná duplicará capacidad de embarque - Punto Biz",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVVpEQzlXalpvb3ptNEtWNU9wa3RqSUJndjlCV3lsN2N2c0tPRzBtVEl3WUZwWWVwc3cyZ3J5Q1NvaVBZcXFCZnd2ZlB1WFVvdDJud1hjZGw1YVlzS1QyaTZzRmlRMDY4RU00TlYtdVQwZFY2djI2MXZpeUNLZ1laaGdLaVRxTWxIUGJaOFRXaGRFNlBKZV9tYnBMWjVueXBOR2NzaDRWVjRNSVF5bUhYay15RUphOTBPS1lR?oc=5",
+        "source": "Punto Biz",
+        "published_iso": "2026-11-27T19:54:32Z"
+      },
       {
         "title": "Efecto Flybondi: Argentina fue el único mercado donde se debilitó el negocio de aeropuertos de Eurnekian - Bloomberg Línea",
         "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcDBidzVWZXUwZVNUSFlxVFhLaUFoSS15NlEzVllDRkJTMm9ZLU5wV1llRGtENVRHdEpCWmZjaFNpM3N1MTVaejdMWVNtMUhNdDR1bXc3T1M2TXNLcGIwa3VUVDlmUUxxY0FyTmhWZ0sxQmlEQ0FwVW1Ic0dCTlZPZ2Z2ODRzQ3d4ekZUeXg2OFBuVFByWTIwRkd3OWQ2RzcxRklBdkNaMnRiVGdGbVR3OVdSaFhaa2lJQnpjdHFsRkstTXV1RTAwZmFEazJxNk1tZlNKd1VMMFlENjgxUzBWSHAyLVJVaWlodTZ3aTZvZXjSAYQCQVVfeXFMTVJvX3FCNTBMMThLVkJ0V29mU3FwVFZOXzFiZFdWYzVlcTE1S0JGVHNPVlZZbUtHaXhvT1ItZ3ZoRzJ0M0otcEZHRkJDdWJ2RDZZQUY4c3BYbmJobHVkT2FIaWZSQ1dIb3dYSlJzNFpidUw3eFcxejQ1QUstdmpRY2ZzTmkyWFFkaHEzOF9rY2NkalJ0Z2g0MnhGR1B3S2w3cklXMGxCbVBDTlRJUDVtazBqVm92SXhQbWs1ZDVyMkhNVzczNE9GT2xrODdQRjRUbXpFV01MRTkwdE9TbGc2RFlzLWZTMGItelNZWVBRdUlyZWRHWTAxUml2ZlRyVkNsZ3BPT24?oc=5",
@@ -44,22 +56,10 @@
         "published_iso": "2026-11-27T09:15:00Z"
       },
       {
-        "title": "Aeropuertos Argentina Cargas fortalece su infraestructura logística con nuevas obras en Ezeiza - El Cronista",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLVRSazRnc0YyQWlHLXo3SEtmbWlrVEduTjlnYVlKV3U5a050N3lwWUV3dFlMUXJxUFZ1MGk3Yl82ZTZWZklRN3JxY24yclVLZEdFQ282UGJLSU1uc2IydlFQNnliYTRTWDBELUFMS01DaExMUkNIWW9jY1ZiOGhfNmxWUUk0c1NZTUEyekJSRkVGRWZvZF9uaVY3NVMyY29RczNKbkJQTER2OHhyLVVrYW9QY082RldQUW9pZHNwMVlIczVwaWhJc29WYVBQM01GQ0HSAewBQVVfeXFMT3ExS2YwczZXRUFaZG5QUFViWHdQODR6aEZKRlVpQTJqUHR1RkF5MjVsQUd2bUI3T1ZGTHdTWlQ2RjFwOGljUm96Y2wteVZaWllFekNxSEZLQmloalkxOW94M1M1b0RDSDI2N25RcnNmRzZETm11M0hOOXY5WWxGN2drdDBXa0RLeE5WMXh4TXFPOUxuQ0pscFRaSlNUc1VuRTQzeW45SU5pLVVKVWQ5WEplX0p0MF92SEl3TFh2MW5JTEZWQWxqUGZyZnVVOFgyN2szQUdINml2QkpGbjluUS02VGJTWFlicHJwaHg?oc=5",
-        "source": "El Cronista",
-        "published_iso": "2026-11-25T00:05:41Z"
-      },
-      {
-        "title": "Aeropuertos Argentina 2000 emite obligaciones negociables clase 12 por US$ 400 millones a 8 - LexLatin",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYndtcWM1Z1A4TmJzUFRIWXl4TDFhMUlEU1dNNWh0dUx4c2xfZktfMVk0aUkwOTgzOXphWFpJNFlhY0V2VnN4dXJfVFhiblhlaFp3NWhWU0MzRHduZTVJWGZQdzU2cmhGS0ZWY2o4cEpXcEJHdzRtNjc3clcxX2o0dHktS3o5dEVUVXZMWWlTSndITDVJUng0cTRGSlNkRWJqRk5Qd0lnYnRPU2JKQ2RNVjNuUkVWckRodnc?oc=5",
-        "source": "LexLatin",
-        "published_iso": "2026-11-21T19:17:06Z"
-      },
-      {
-        "title": "Bomchil asesoró a Aeropuertos Argentina 2000, y Bruchou & Funes de Rioja asesoró a los organizadores y colocadores en la exitosa emisión de las Obligaciones Negociables Garantizadas Clase 12 de Aeropuertos Argentina 2000 por un valor nominal de U - Abogados.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNeGVfUHRUa05vbUM3dlRBeEhwbFpmMkpKLVJmREhtLUZ1UGh1OVRWRWRLWEZkWldBTFZaVlV4LWJLM3pNU2JITFI4bzRQeHBNcFJWNk45MnlaSzhlc1VENzJhSENrUUZiSWVxRm55bXhINWZ5MWZWbnplNzlBZWxBVUl3VEJ4N0Z2TkRCS291R0IxRzZGcHhBams1UHZ2bDdfRDdKaUJ4Um5iNjJBdUFLSFNab2VOSU1XdVJHdWRwMzFES2VpSGV5WXpabkgyS1ZyZ2pxdUoxQkZnSkEyMTJ5d1Q2di1jYmtWZ2FKLWVWT05QVlg0QjQxNUg1WWhnYkRfR01xN1FvV3h2OHR4UEhVTlNPVUR1aTN5bGFHUE94TEZNc2RIRTFnY2NYdmtjellKdnhRMDhybDU2bmhHRG9TWkdCdlgtN0M2SXllVGdnYXZOMWluRkVZNmJhZUFNY0tUQlJtSVV3WDIzcWpSRUVMMmpoZnd0WHFVVHRueUNNaTRpOWdERkVVbVN2QTJPMXI0RVBTZnpQQ3lMcks3X0hn?oc=5",
-        "source": "Abogados.com.ar",
-        "published_iso": "2026-11-18T03:08:26Z"
+        "title": "Aeropuertos Argentina invertirá U$S 1.000.000 para ampliar el aeropuerto de Paraná - Dos Florines",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkZ5MHNDcGtfSXJPNDRjRERnUnVRUzhCUzFRVEFJUGFKeE03eHhHRG5YS0tJeUJCTzFTNFc3OGgySEd3M185UXN6ODdtOUhTb3BZWVRwVkcwd1VzcWNPLXltM0hkc1ZwLXN1MTNTUE9Obi1ONTZHSWVpejZyYnNTck45ZUtPQW5qUklON3czZmlYMEo3QWFzRWFtNA?oc=5",
+        "source": "Dos Florines",
+        "published_iso": "2026-11-26T16:45:30Z"
       },
       {
         "title": "Aeropuertos Argentina adelanta pagos de deuda y libera fondos - iProfesional",
