@@ -1,20 +1,14 @@
 {
-  "updated_at": "2026-12-04T19:35:51Z",
+  "updated_at": "2026-12-05T19:05:15Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
     {
-      "title": "Zangezur, Araz corridors offer economic opportunities for region – PM - Trend News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FR2NoN3JsTVBjMXltaktrZUtKUDIyVll1M0cwSjBnY05RQjZxSVJ5SUNEb0VmNURGSFlDUk8wSWQtQjhrSkk5NWJMU1RvSURvWDVMN19kOA?oc=5",
-      "source": "Trend News Agency",
-      "published_iso": "2026-12-04T14:15:52Z"
-    },
-    {
-      "title": "Pashinyan says ‘political issues’ behind Russia’s restrictions on Armenian exports are resolved - OC Media",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFYxQmpxZ3dPLUwzSWVSLTBiYmJBZTBIOVlJSmVrX1owMDZ5NjkxdnJpY3NCY3RiNWJoTDVKQWlxVDBhb0Zlc0pqaWExYnF2bVpib0hnOWZDVkFGeDd2c1FPUkMwSmtEanpodlk5dmZDZVhMNDZLSG5WbU9Gb0RSUS1xY3VnVVB1V3VJSWhQR0hpVFlHYmVJR2FmdTV3MUZGTDhEVGl0Q09WLTlfNlYyQll3T3A?oc=5",
+      "title": "Aliyev ties ‘lasting peace’ to return of hundreds of thousands of ‘Western Azerbaijanis’ to Armenia - OC Media",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWkNEWFlpOW8tbkQwM2dLVmsxZk4wSDI3Q3pDajJIVXUwTTVCenBzdGZfMDNIRERXOUdETktsOHBGMEpKV2FnWHNUeTlpSzdOX3lPZ0RNWGo3ZVh1MzVRbW50VzVIS0FIdlRrQmlOVWpFZ2RycFg4RjcxZWVHYjlXUHd4OWhtWHctRlpIeFRiZFgwTjE0eGYxLUtfQ1hMYThRNUw4Z3UxSEhRMkI1OFFTRUJDLTJvNURw?oc=5",
       "source": "OC Media",
-      "published_iso": "2026-12-04T08:38:32Z"
+      "published_iso": "2026-12-05T05:17:11Z"
     },
     {
       "title": "Pashinyan says Armenia no longer needs Russia’s military base in Gyumri. Why is it there at all, and why is it now more trouble than it’s worth? - Meduza",
@@ -29,16 +23,22 @@
       "published_iso": "2026-12-03T16:19:52Z"
     },
     {
-      "title": "Is the ice melting between Armenia and Russia? – STATEMENT from Pashinyan - TodayPress.tv",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR20zSDV6TWRQZEdod290MEJPcnBPeG9EV2wwWXpDT19CMlhUT2x3cl9WaEEtWnltUEg5elVsQVZ3cHA4TUxPSkdqanlsNGVtVFdKSXFBOUlyZ2hBTTZZc3B2T1RpQlhlZE5NMGFZb3dzOHFpYzhNWHR2TGUxdFZWSG5hNXRob2I0UkV5NUhzOXlzQmpSeDdqX053cFQyMUJKWEVz?oc=5",
-      "source": "TodayPress.tv",
-      "published_iso": "2026-12-03T16:09:23Z"
-    },
-    {
       "title": "FSB Border Guards to Leave Armenia by 2029 - The Moscow Times",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzFxSTBsbW5ZTGdaRlZsSXFHakhYSUt0b0V6bGQ1bDZ0Nnpha1dNVDdfTDNPaEgwN2FPUWdXYURlQ014T2ZTSXRGMXc4R3RhWExhVC1Wai1FZ2g3bjdjc1NQZFpQM3VyTDhVcll0aE80X0F2ZWh1dEVaYXpFTVdiVDYyWXY5UWllOWNEZExpdm1ldWZrVGxR?oc=5",
       "source": "The Moscow Times",
       "published_iso": "2026-12-03T14:25:15Z"
+    },
+    {
+      "title": "Russian guards to leave Armenia’s borders with Turkey, Iran by 2029: Pashinyan - Turkish Minute",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzJja0d6UUhBX2NfLWJocklrcThDaE01U3kxeklEMG5Qc29oT0FLZ1daV05TTVlrZlFibnJQSUxZUWNuMEptX2pxVnRVYkhZUk5KUXdpZXpmbjI3UFlRNExRdFJOQTNlbW9wZzVRVS1tRUFWYXR2NF9wMzFpcW1fQ2VMajZjWnFiYUk2RG5kR3JDNW45OFA1eWpaMnptaHZTRV9lOWxRdUJESVJHc3BWVU9malJ6anBU0gG-AUFVX3lxTE13OGp4eGhCNkpfeGdNQXdYa1V2b3p5ZjYxbUhLcEZIb1p1RklmU1o2WGNINW10VFR3WGt6MFJVNmcwNXIzeWtJU2p1Q0lHZlgxOWJINDZkVTFuZi03eU9LQnU2T1p6dUw2bGo2VnBuVlQybVhlNUFOV1pJUnE1SXZaSl9VdXZwdHNBS1d0NHM0VWpUODVISmlLN29ReVFDcjhVelhZaVc1RjEwWmktSFhYd1l2dkJMRDRwbF8zZ3c?oc=5",
+      "source": "Turkish Minute",
+      "published_iso": "2026-12-03T11:54:04Z"
+    },
+    {
+      "title": "Without Russians: Armenia to independently guard its borders with Iran and Türkiye from 2029 - Європейська правда",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wTTdLY0o4dGEzSFlBYlBFbTdVWEZ5cElJQUt1NkNnbHV0Y09ueFROa1JwRjd2RFVmbDFZZVY0b1A5YVk5RUVsWmkwOWJibHQ2R0FSTFI1bTJUd0UtNlB5MTZlMnB6U0FpZ3FUOXlLVQ?oc=5",
+      "source": "Європейська правда",
+      "published_iso": "2026-12-03T08:57:25Z"
     }
   ]
 }
