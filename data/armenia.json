@@ -1,9 +1,33 @@
 {
-  "updated_at": "2026-12-06T19:02:19Z",
+  "updated_at": "2026-12-08T00:18:48Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
+    {
+      "title": "New York ARF Day celebration and panel discussion - The Armenian Weekly",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSENmWjVaNmVMUW9aZ0JmaDdzdTFqWHBDbHUzeVhiTFZfbm9JS1FsUXhJSVQxdVhsZk1Majdtb3ZGTzhla1FLMXN0U2kwb2lNVGNSS2hrWWFsLWVEaEViZ1NhaXNtbFhybEFvRk52Z2dIZmdNWWd6VDNZOVBITXRGT0thaV9HamFzWm85T2pYRDdpUQ?oc=5",
+      "source": "The Armenian Weekly",
+      "published_iso": "2026-12-07T15:22:50Z"
+    },
+    {
+      "title": "Pashinyan, Mattarella discuss Armenia-Italy relations - Public Radio of Armenia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXF3MmkyOUJkXzUzNVdUSFFMbkhwUlZzQnJnVDl5UXgyUWlfZHFFWUdfelkxMW4yeldnRHF5dGI5Wkx2cEhFVC1tM2JRYXJIMzkyUGFTWmhWX25Wa1M1cUFDQ0N4dDNYemFDU3pfSmFqdU1YWk5UYTBPa2tMTjd0OHhTeU1EVnU0NjYza21vd3E?oc=5",
+      "source": "Public Radio of Armenia",
+      "published_iso": "2026-12-07T13:01:38Z"
+    },
+    {
+      "title": "Is the “Greater Armenia” obsession coming to an end? Will Pashinyan save them? - TodayPress.tv",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3k0anFOcnNFdVBmMzkzRmdFQVZ1Y1VNeWhOT2pKY1laRWV2R2pJSTRnV0dTYUJhbVZVN2RLMTdkeHU0X1FsSlNvZ0VOTFA3ZF9kV3J6Zk8wVndvS1RPNEpKdHpleHVjWmZ2OXpfUW9EV3JyVHBFWU9nVnNlOGhQSTcxeG45d2s2Z3YyVmpncl9RZEQ4dGRrTmFzb0M3amxXTU1ja29ScG8?oc=5",
+      "source": "TodayPress.tv",
+      "published_iso": "2026-12-07T08:01:57Z"
+    },
+    {
+      "title": "Alen Simonyan Visits Azerbaijan for Peace Talks; No Mention of Armenian Prisoners in Official Readout - The Armenian Report",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWklLeC12cm5TT2dacFRUb0c3WmJHRFBHajU2Q0RxcU5LdVVpMVBYOFlSLVBmSXVfQ1gyenpzXzZ0ZFVTanVCd0RHNHZJNGdwR3NrdG8tWDFndVNTcUJ6YlhLR2xMa3RxeDUwUFlQc2ZWX0NrUUxfbU05aHNhRG1GclFoVG9XTGNNRVBISGVpaG9fdTV0Rm5sTzV1VnBGX3pteXFmNk8tTF9hYXRtdE9pU25sZFlHc0Z5T29UZ3RkX2txcENYUV8yaXBSWXRnUVZ0eG9TZQ?oc=5",
+      "source": "The Armenian Report",
+      "published_iso": "2026-12-06T19:38:23Z"
+    },
     {
       "title": "Aliyev ties ‘lasting peace’ to return of hundreds of thousands of ‘Western Azerbaijanis’ to Armenia - OC Media",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWkNEWFlpOW8tbkQwM2dLVmsxZk4wSDI3Q3pDajJIVXUwTTVCenBzdGZfMDNIRERXOUdETktsOHBGMEpKV2FnWHNUeTlpSzdOX3lPZ0RNWGo3ZVh1MzVRbW50VzVIS0FIdlRrQmlOVWpFZ2RycFg4RjcxZWVHYjlXUHd4OWhtWHctRlpIeFRiZFgwTjE0eGYxLUtfQ1hMYThRNUw4Z3UxSEhRMkI1OFFTRUJDLTJvNURw?oc=5",
@@ -15,30 +39,6 @@
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSDRGTHRWTGhEaDJnZDU5STllX3lvZldyeUpGenNBVVdJckJaT0xXSS1vclBfTnFNYzMwRk1LdmJwOEFvVms1Q19JNTRUaGFwX2JMUUw1a2RLVFQ4TWNDenkwQWlJS00yZkpFS281Nk15RGpaZTY2Z05wY0RYcEJZcV9ydnFpU0Z4cWNWcEtFNzJVdEV0RnROQUlhcVRPTHduZTdDVWJnbkVRVnVYdjhidFFwMDh0TkRSNnp2bC11d2hneXg5ak1MZVNkS29TN3dKek9rMUNSOExqYzN5aUFKSlFBYUZvSmFIR1J5YzJ6OWxvSlBmMFd3MUg3T19LaEJnM1drTG01a3c1OHNNWnfSAZMCQVVfeXFMTm9rVzFFLWZtMFNDZ04wenFjRUwtUnVMOVZVMG1hOTIxcmE4aG9RVk5UZDJqREtUU1F6dUtmZk1Fam93ZDdETFBwZnpwak1vZ3hxYWFRemVaOVI2SWdVR3RIRmpvMUZTVEpLTzFyZTJRV09NWkk1U19kcm1NWW1XTXJxXzE5bmlXdU9oY0RvanlIQk82NXdkVjc0THZTQXdZUGVTaExjVDVKZXB4Z1kzcmFmLWxqb0pqZ0VtWDRsZ293TUFGN2tJRnpwdjRFS1psUnVqWlBKY2hBRUJVMXlUNUxpQlVwY0U1dDRWWWZDS2Q2NGI0amhldzFnNTZLX0M5MmQtUzh1cDlGbmk3WVZNdy1yNWM?oc=5",
       "source": "Meduza",
       "published_iso": "2026-12-03T19:12:00Z"
-    },
-    {
-      "title": "Pashinyan and Putin seek common ground at meeting in Moscow - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWtJNGJsMjNPcGdNNWV2UWE2THNVRWdST01Ea0tTUzJXejg3eVZNMVR0ZUpGWHlWTDh4RXBrMl9HYmZQelJ5ME9tejE0dHNvS1BsYVE1eE1VNEhfZExodUFNaTdfVkRtaXZSUk51M2s4b0hreE9lRFk1MzNqN0hFYjVQLWFmcUN1ZVVPNF93UlI0LW5GWXNWbGdGdVVlZnhsdEhidXhYdUFMamFPTHd4SUpGSnFpY0pMcVIyUWx6cw?oc=5",
-      "source": "Euronews.com",
-      "published_iso": "2026-12-03T16:19:52Z"
-    },
-    {
-      "title": "Is the ice melting between Armenia and Russia? – STATEMENT from Pashinyan - TodayPress.tv",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR20zSDV6TWRQZEdod290MEJPcnBPeG9EV2wwWXpDT19CMlhUT2x3cl9WaEEtWnltUEg5elVsQVZ3cHA4TUxPSkdqanlsNGVtVFdKSXFBOUlyZ2hBTTZZc3B2T1RpQlhlZE5NMGFZb3dzOHFpYzhNWHR2TGUxdFZWSG5hNXRob2I0UkV5NUhzOXlzQmpSeDdqX053cFQyMUJKWEVz?oc=5",
-      "source": "TodayPress.tv",
-      "published_iso": "2026-12-03T16:09:23Z"
-    },
-    {
-      "title": "Russian guards to leave Armenia’s borders with Turkey, Iran by 2029: Pashinyan - Turkish Minute",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzJja0d6UUhBX2NfLWJocklrcThDaE01U3kxeklEMG5Qc29oT0FLZ1daV05TTVlrZlFibnJQSUxZUWNuMEptX2pxVnRVYkhZUk5KUXdpZXpmbjI3UFlRNExRdFJOQTNlbW9wZzVRVS1tRUFWYXR2NF9wMzFpcW1fQ2VMajZjWnFiYUk2RG5kR3JDNW45OFA1eWpaMnptaHZTRV9lOWxRdUJESVJHc3BWVU9malJ6anBU0gG-AUFVX3lxTE13OGp4eGhCNkpfeGdNQXdYa1V2b3p5ZjYxbUhLcEZIb1p1RklmU1o2WGNINW10VFR3WGt6MFJVNmcwNXIzeWtJU2p1Q0lHZlgxOWJINDZkVTFuZi03eU9LQnU2T1p6dUw2bGo2VnBuVlQybVhlNUFOV1pJUnE1SXZaSl9VdXZwdHNBS1d0NHM0VWpUODVISmlLN29ReVFDcjhVelhZaVc1RjEwWmktSFhYd1l2dkJMRDRwbF8zZ3c?oc=5",
-      "source": "Turkish Minute",
-      "published_iso": "2026-12-03T11:54:04Z"
-    },
-    {
-      "title": "Without Russians: Armenia to independently guard its borders with Iran and Türkiye from 2029 - Європейська правда",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wTTdLY0o4dGEzSFlBYlBFbTdVWEZ5cElJQUt1NkNnbHV0Y09ueFROa1JwRjd2RFVmbDFZZVY0b1A5YVk5RUVsWmkwOWJibHQ2R0FSTFI1bTJUd0UtNlB5MTZlMnB6U0FpZ3FUOXlLVQ?oc=5",
-      "source": "Європейська правда",
-      "published_iso": "2026-12-03T08:57:25Z"
     }
   ]
 }
