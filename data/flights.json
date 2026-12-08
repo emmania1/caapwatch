@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:18:55Z",
+  "updated_at": "2026-12-08T22:14:34Z",
   "window_hours": 24,
   "history_days": 120,
   "developing": true,
@@ -82,7 +82,7 @@
           "movements": 167
         }
       ],
-      "last_complete": true
+      "last_complete": false
     },
     {
       "icao": "SABE",
@@ -159,7 +159,7 @@
           "movements": 238
         }
       ],
-      "last_complete": true
+      "last_complete": false
     },
     {
       "icao": "SACO",
@@ -236,7 +236,7 @@
           "movements": 55
         }
       ],
-      "last_complete": true
+      "last_complete": false
     },
     {
       "icao": "SBBR",

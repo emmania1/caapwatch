@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-08T00:18:55Z",
+  "updated_at": "2026-12-08T22:14:34Z",
   "status": "ok",
   "source": "Stooq + Yahoo Finance",
   "source_url": "https://stooq.com/q/?s=caap.us",
   "symbol": "CAAP",
   "exchange": "NYSE",
   "currency": "USD",
-  "price": 22.89,
-  "change": -0.22,
-  "change_pct": -0.95,
+  "price": 23.76,
+  "change": 0.87,
+  "change_pct": 3.8,
   "change_basis": "prior close",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "history": [
-    {
-      "date": "2026-07-31",
-      "close": 25.77
-    },
     {
       "date": "2026-08-03",
       "close": 25.6
@@ -371,6 +367,10 @@
     {
       "date": "2026-12-07",
       "close": 22.89
+    },
+    {
+      "date": "2026-12-08",
+      "close": 23.76
     }
   ]
 }

@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-08T00:18:48Z",
+  "updated_at": "2026-12-08T22:14:28Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
     {
-      "title": "New York ARF Day celebration and panel discussion - The Armenian Weekly",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSENmWjVaNmVMUW9aZ0JmaDdzdTFqWHBDbHUzeVhiTFZfbm9JS1FsUXhJSVQxdVhsZk1Majdtb3ZGTzhla1FLMXN0U2kwb2lNVGNSS2hrWWFsLWVEaEViZ1NhaXNtbFhybEFvRk52Z2dIZmdNWWd6VDNZOVBITXRGT0thaV9HamFzWm85T2pYRDdpUQ?oc=5",
-      "source": "The Armenian Weekly",
-      "published_iso": "2026-12-07T15:22:50Z"
-    },
-    {
-      "title": "Pashinyan, Mattarella discuss Armenia-Italy relations - Public Radio of Armenia",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXF3MmkyOUJkXzUzNVdUSFFMbkhwUlZzQnJnVDl5UXgyUWlfZHFFWUdfelkxMW4yeldnRHF5dGI5Wkx2cEhFVC1tM2JRYXJIMzkyUGFTWmhWX25Wa1M1cUFDQ0N4dDNYemFDU3pfSmFqdU1YWk5UYTBPa2tMTjd0OHhTeU1EVnU0NjYza21vd3E?oc=5",
-      "source": "Public Radio of Armenia",
-      "published_iso": "2026-12-07T13:01:38Z"
-    },
-    {
-      "title": "Is the “Greater Armenia” obsession coming to an end? Will Pashinyan save them? - TodayPress.tv",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3k0anFOcnNFdVBmMzkzRmdFQVZ1Y1VNeWhOT2pKY1laRWV2R2pJSTRnV0dTYUJhbVZVN2RLMTdkeHU0X1FsSlNvZ0VOTFA3ZF9kV3J6Zk8wVndvS1RPNEpKdHpleHVjWmZ2OXpfUW9EV3JyVHBFWU9nVnNlOGhQSTcxeG45d2s2Z3YyVmpncl9RZEQ4dGRrTmFzb0M3amxXTU1ja29ScG8?oc=5",
+      "title": "Pashinyan is driving Russia out of Armenia after 200 years - TodayPress.tv",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFNxMDl4T2E3eEJWNzBMMGFyRFI1dnphMjVyc3hyRTZrNnZudU5ybFdBVXE5Q19vYXk0ekpZcW8tckhtUGQ3MXZRcHhiZWZoZTZ4bkV4cHg1RE5ZdFhlLW1kZV9TUXF5ell2eUVuTFBiT1AyQW5RN21iSmRYNVAxbTQ2S0Y2amtjN01EMnNERWtyOWs?oc=5",
       "source": "TodayPress.tv",
-      "published_iso": "2026-12-07T08:01:57Z"
+      "published_iso": "2026-12-08T13:20:00Z"
     },
     {
-      "title": "Alen Simonyan Visits Azerbaijan for Peace Talks; No Mention of Armenian Prisoners in Official Readout - The Armenian Report",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWklLeC12cm5TT2dacFRUb0c3WmJHRFBHajU2Q0RxcU5LdVVpMVBYOFlSLVBmSXVfQ1gyenpzXzZ0ZFVTanVCd0RHNHZJNGdwR3NrdG8tWDFndVNTcUJ6YlhLR2xMa3RxeDUwUFlQc2ZWX0NrUUxfbU05aHNhRG1GclFoVG9XTGNNRVBISGVpaG9fdTV0Rm5sTzV1VnBGX3pteXFmNk8tTF9hYXRtdE9pU25sZFlHc0Z5T29UZ3RkX2txcENYUV8yaXBSWXRnUVZ0eG9TZQ?oc=5",
-      "source": "The Armenian Report",
-      "published_iso": "2026-12-06T19:38:23Z"
+      "title": "Turkey and Armenia discuss linking power grids, Pashinyan says - Turkish Minute",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZEsxS0plaHlKTm85SmhTd0U5U0dvMkwzUU5iYzc4eXVHakFHbmtGX09aVW1PcUwzWFdqcGY5TnNqSmloNjgxbUduVFdEQTFlYTJTaDFHWmNlU3RNMTVhOEJuWjM4ejZuZ1JLYWR3WGpyLXRiZ2RQRkprVXBTYlNJS1dRdGFOcFdCd3R1LWVpOE9sa2tyQ01FRDUwWFdTSW9uWERQekJn0gGrAUFVX3lxTE9tYkpjTDdqRzQ1Rk1MRWZxTmlSWXY4cE1jbTJsR0VHNDRZNDlPSUtncUthdWUzMnJBdXRGTGlHVmpGbV9NaE5UbTlEWWJzV0FTR0ZZeHpKMEI2VmNTT3hSMzU4bXphbTYtNXhOQXIzNF9HcVBJRkRRY0lYM0RiWVpkUnlnVUZHTFNWOWpPVF94Z1ZEQTVzTjFLdjlqdUtFT1ZqbEVGTDduVk95UQ?oc=5",
+      "source": "Turkish Minute",
+      "published_iso": "2026-12-08T13:18:57Z"
     },
     {
-      "title": "Aliyev ties ‘lasting peace’ to return of hundreds of thousands of ‘Western Azerbaijanis’ to Armenia - OC Media",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWkNEWFlpOW8tbkQwM2dLVmsxZk4wSDI3Q3pDajJIVXUwTTVCenBzdGZfMDNIRERXOUdETktsOHBGMEpKV2FnWHNUeTlpSzdOX3lPZ0RNWGo3ZVh1MzVRbW50VzVIS0FIdlRrQmlOVWpFZ2RycFg4RjcxZWVHYjlXUHd4OWhtWHctRlpIeFRiZFgwTjE0eGYxLUtfQ1hMYThRNUw4Z3UxSEhRMkI1OFFTRUJDLTJvNURw?oc=5",
-      "source": "OC Media",
-      "published_iso": "2026-12-05T05:17:11Z"
+      "title": "Armenia’s gateway to global trade will open through Zangezur – Two conditions must be met… – COMMENT - TodayPress.tv",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZW52akpEdFpySTJfUUFfdjFCeGUtNnRRUHVWcjZYc2V6cVNHeFV2QmZsRDZrV1VHMEp2ZVFQQ2Z3VWZFRDJjaENuRzNPYk1FMk05THF3cmF6b0RHZEhTamFNaFVJTXBmZkJWd2l4WnpCQXpBTlZfb3lfdEQzRkYzVkpxWFFfZzVWRW5ScnJqbC1PcFNEMGMxSE91MlB3Wmx4dDVMa3FLR1hFZm9SaUd1Y1d5RG9kTGtYaUlyZmtYMDZPNjVMZ0Nr?oc=5",
+      "source": "TodayPress.tv",
+      "published_iso": "2026-12-08T11:29:39Z"
     },
     {
-      "title": "Pashinyan says Armenia no longer needs Russia’s military base in Gyumri. Why is it there at all, and why is it now more trouble than it’s worth? - Meduza",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSDRGTHRWTGhEaDJnZDU5STllX3lvZldyeUpGenNBVVdJckJaT0xXSS1vclBfTnFNYzMwRk1LdmJwOEFvVms1Q19JNTRUaGFwX2JMUUw1a2RLVFQ4TWNDenkwQWlJS00yZkpFS281Nk15RGpaZTY2Z05wY0RYcEJZcV9ydnFpU0Z4cWNWcEtFNzJVdEV0RnROQUlhcVRPTHduZTdDVWJnbkVRVnVYdjhidFFwMDh0TkRSNnp2bC11d2hneXg5ak1MZVNkS29TN3dKek9rMUNSOExqYzN5aUFKSlFBYUZvSmFIR1J5YzJ6OWxvSlBmMFd3MUg3T19LaEJnM1drTG01a3c1OHNNWnfSAZMCQVVfeXFMTm9rVzFFLWZtMFNDZ04wenFjRUwtUnVMOVZVMG1hOTIxcmE4aG9RVk5UZDJqREtUU1F6dUtmZk1Fam93ZDdETFBwZnpwak1vZ3hxYWFRemVaOVI2SWdVR3RIRmpvMUZTVEpLTzFyZTJRV09NWkk1U19kcm1NWW1XTXJxXzE5bmlXdU9oY0RvanlIQk82NXdkVjc0THZTQXdZUGVTaExjVDVKZXB4Z1kzcmFmLWxqb0pqZ0VtWDRsZ293TUFGN2tJRnpwdjRFS1psUnVqWlBKY2hBRUJVMXlUNUxpQlVwY0U1dDRWWWZDS2Q2NGI0amhldzFnNTZLX0M5MmQtUzh1cDlGbmk3WVZNdy1yNWM?oc=5",
-      "source": "Meduza",
-      "published_iso": "2026-12-03T19:12:00Z"
+      "title": "Armenia ready to sign and ratify peace agreement with Azerbaijan as soon as possible, says FM - Armenpress",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96anJibWxtWnU2ajJ2blJxRmpQVlRzTGRhOVFla0Rrb1p3ZVRmY2g2azB1Tkg4RVBfX3N3SkJYZThreHdSLUwwMnc2X1FPNEJ5NHfSAVdBVV95cUxNSTNTcjdPWmc1VTZhYWNvbmYzNzNhdEFndGEwMnBrekh4MGptcm1hcHFIeFRaeDE1RXhIYUhRSzdCN1EteEI4SHl5eVBxc1lMLVI2UkEtMWs?oc=5",
+      "source": "Armenpress",
+      "published_iso": "2026-12-08T09:50:00Z"
+    },
+    {
+      "title": "Implementation of the North-South Highway project in Armenia is in its most active phase – Pashinyan - ARKA.am",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSlJOdE5YekNHZkVVTlE3eXBhR1hEYUNBUDBEVUV4NHJLM2pFbUQ3azVyMTlFVXJYaE1KOUxSREthNEJWQVFlekhoZTY4YzVLeDhubTdJNHJYWmk3bVA4cUpCS195ZV9VbXlmbkhEWXlLR1lvZ28tczRjaWl5RG9TakV5YlF1aVA4T3dJZktTOVh0QVdmazNQV3U0ZEVIMUtVNDJBa2RKbjd1SmJsN3lzajdkU2hKVmRuajRxaWtUdXBFNmVidjJpSHRfcw?oc=5",
+      "source": "ARKA.am",
+      "published_iso": "2026-12-08T09:37:00Z"
+    },
+    {
+      "title": "‘Crossroads of Peace’ key to Armenia’s unblocking, economic development and security – Pashinyan - Public Radio of Armenia",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0dlWEV4UzZ6RVRHN3U0UHdoUFFiT1FURUFmV0c0TUJDTHU3aGI2OU54LWZwOWVtWHIybDNWRUVGRHJfR1g3VENfR2U5aGJmcC05ek5jTTlrOG5HMl9yR3diRHJDNFdfcXlIRFRQXzRBTGxuN3dpTHBpWjhJem1vODg4ZUcyWGpZQWgxNXl3QmNkUTdlVFdRQzV1R3ZoYUpOb0RubnBmY3VSOW5UTW9lZDJaWWZFWFZzZjJZQ3pITnFQQQ?oc=5",
+      "source": "Public Radio of Armenia",
+      "published_iso": "2026-12-08T09:36:17Z"
     }
   ]
 }
