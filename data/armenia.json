@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-11T04:08:51Z",
+  "updated_at": "2026-12-12T03:57:32Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
     {
+      "title": "Armenian parliament passes package of bills tightening rules on transporting children by car - Armenpress",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oX1J3ZVh3aUk4azIwV1RxVDNxY1Rad2JyN2x3NExoMFo1OURDLW9QY0RkMGRUWVJfbzJmZ24zZDhhUlJleVNVUV9CbkRfVGZ4b1HSAVdBVV95cUxQZ0ZRUHdFOE5VcVhwbGgtOVFVbk1KdWpzQVRVd2cxc2p1NGMwNTdPZGVabWtRdEdSM01JTnd4eTAtLVdmcl8xRlV3U2JNRWs5VG5DQnc4Qzg?oc=5",
+      "source": "Armenpress",
+      "published_iso": "2026-12-11T13:58:00Z"
+    },
+    {
+      "title": "Pashinyan spoke about infrastructure prospects \"after the establishment of peace between Armenia and Azerbaijan\" - Arka.am",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORm1zYjNUbUQxOEVicHFLcDBZYjhNOHVNZHBMXzRIN3VzZWs5Ui1lSm9jcWt2V2dPdnp0RkpmeG1EZWc0SHZyTVJaRE82ZU0tanMxTzRrcno5Z1RQQ2w2d3M0R2p5RGlUcXdvQlVtWUluV3Z6WVBTV2ZUX3VocHJOME1wRWQwWE1xM3VJVGdkbHVoOUc3QVdzcDh2THlYVU5adDZtdnZicmtyTEx5SDFsOUQ1aFltVUFrd0UxOHd5UWZmQ3lhZUQ5OHVSRFZ2YTg?oc=5",
+      "source": "Arka.am",
+      "published_iso": "2026-12-11T11:40:00Z"
+    },
+    {
+      "title": "Armenia, Azerbaijan, and Georgia, top stories this morning - JAMnews",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX2ZlWFFnMjZrbGE4YURLb0xGMTh1ZUJUb2NvUHd4ZHlpTzRHZkhBOXdjREZ6NTFFVlV2VDhLTWdSRG1wWGZxSmIyLXU2eGdGUWY4LU1nZDFCUUpRSU9MZHJoa1ZrYlprWVlBRGZVQmNzbkFtWTZvN25CcW53dXpwMw?oc=5",
+      "source": "JAMnews",
+      "published_iso": "2026-12-11T11:34:46Z"
+    },
+    {
+      "title": "About Fear and Prudence: What Drives Armenian Foreign Policy? - The Armenian Mirror-Spectator",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONjF2aFFhaEJSUmE0WjBMZHYzMGJ2Ym41VmpvWGx0MTFKVHBmUFRHVWNtT2ZwVHBWTVdhRDRHakFiUEE1VDBQWjdnaE5VQUJlVGR2UzBTTjgwNDh6VXVIeDZRSDVKS0NLUUs0UmV6SFpRdHQzN2huWGI3SlhaRE5FbDN0WTZ1MFVzc2JJaUI4Wm9OT0IweG9pV1B0ZFhVbHhN?oc=5",
+      "source": "The Armenian Mirror-Spectator",
+      "published_iso": "2026-12-11T08:31:51Z"
+    },
+    {
+      "title": "Study visit to Sweden: Strengthening Armenia’s institutional responses to digital threats - International IDEA",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFZUaHR1WXkxVEtxMWxCTHpoOUltdXhJZ0U5MlJnTXVZcEFHTmZheW00ZWdsLWNaM1Z1V045b09SaEcyMkljQ1NMUGJabC0zTXYya21OQXAteDBhQmlDNjdvVEt3N1hnanQ5XzRjaE9vMGRUZVdnT2pRWlBtS0YxUzJaQmZ6WElTbElHRS1yc1FVY0NzVm9qc0cwR3JSdURhWTdhUlR2UTE0YVE?oc=5",
+      "source": "International IDEA",
+      "published_iso": "2026-12-11T08:08:35Z"
+    },
+    {
       "title": "Pashinyan calls Armenia’s parliamentary opposition 'political sex club': Context - JAMnews",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVNzeVQwazFQM0ZtZF9FczZMem9VU0tncDlta2R3OHBsZkcyZlNfTWtLMU14RHk5Qy1GUFdsMms4MC1nZlRJZHZzQlJwWHRfYUpfWjRnbjE3OC1PY1hSakNNZ0EyQnVIcHgwOUVUbjdPTG5QcXlORUttUTB5bHItbzAzOFhKaXBKZTcxRlN4clJpR3NLbXFEb0Jabkx5MUk?oc=5",
       "source": "JAMnews",
       "published_iso": "2026-12-10T18:31:34Z"
-    },
-    {
-      "title": "Economic Reality and Political Gridlock Temper Armenia's Western Pivot - RANE Worldview",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd1pHVlFoWWNIRDNPdkwyMDRaVk1DaUJNd1M2MWllLVNjZTFlRm5PTHJIZHJ5WWNkeHRUZ1pYdzFPZ2pNRmNwRHV6Z25oWEg2UndtNExoUzZGU0RkUnAwVS1JdHNJZWpwcFVPNTAyOTVPVGJNQTR4ajhxRFpMMG43MzlPMlM5TFdEalRYREpFb0ZWZWtCazE0aWZaMmZ1Q2g2UEg5dndqRXVRU010czFXeW8ySFBWalhxdjJNaC1YMkhKN25TTFJLUFhFZjFnemdnWmlNVXhLd09FZ3VvdmYzeWVjYw?oc=5",
-      "source": "RANE Worldview",
-      "published_iso": "2026-12-10T17:06:00Z"
-    },
-    {
-      "title": "Armenia’s voters were offered a genuine choice against a backdrop of direct foreign pressure and uneven campaign opportunities - Länder-Analysen",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVwRlhOQjVVNHY0UVlBUEd5WDRMSmZaNnlDWVc4ZERCbk5Hb2RWNXdEWWpCWDhZNXBTbTI5RkZhWEtFTERHWi1BajBsSndJcVFXV2hRQnN4Q25KWVZDbUhtVlhVSVNMbHlHUWs1WFdlNzFlc0MzZkFWWUd3dkNqLQ?oc=5",
-      "source": "Länder-Analysen",
-      "published_iso": "2026-12-10T15:29:10Z"
-    },
-    {
-      "title": "ANC-International publishes papers on Armenia’s draft constitution, TRIPP - The Armenian Weekly",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORXBUSTQ2MkctcWxIXzh3amZDR3QyNEFhWGZMbmt3M050R1N1OXA1UEJicEliSWo5Yi1SVVJNeTh2YUZrRnQtUFlwb1V6NzBWbWtJUDloRlZkMlF6ZW5LaDd4WTdTckxQOXBxdzBnamZSMmxuNXp6UHd5elYtcFdURTFxQ21aQnFsaG5iVnFFSW1pMmtKempRSzlDeWdDdldLenZ1S21zU0NYNDROT3NZ?oc=5",
-      "source": "The Armenian Weekly",
-      "published_iso": "2026-12-10T13:45:20Z"
-    },
-    {
-      "title": "TRIPP will become part of broader \"Zangezur Corridor\" project, Azerbaijan presidential representative says - NEWS.am",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1lTTdtZFNDM3o0VENrVzNzZmU5TFJmUVdkMU1sQXluSEdiOEZZUUJEaDg4UTlJZ3RqQXZLNjVOTGJFU0cycWc?oc=5",
-      "source": "NEWS.am",
-      "published_iso": "2026-12-10T12:51:00Z"
-    },
-    {
-      "title": "Armenia-Azerbaijan Peace Agreement: The Constitutional Challenge - Hudson Institute",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjJNaThHQlBVX3dGa1ppemRoX1FOQnE3TWx0NDR6TWtJUkVZXzkzU0R2RkZTbk1xbFZkaFFOQ0NMM3N6VzBRRWZQUzFWRzhIbVAyalB6aDRhTHNIR0tuRTlLMmJ3TU94cDZKS2VIelcyYmpBMm9TTU41azZUa2EyOTkwcjJ6UnNfMDZRcS1HVTFUNWhEaFozaTNyYnJaVUxCV2tjS01yYzNGRVg1eFE?oc=5",
-      "source": "Hudson Institute",
-      "published_iso": "2026-12-10T12:00:00Z"
     }
   ]
 }

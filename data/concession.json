@@ -1,42 +1,54 @@
 {
-  "updated_at": "2026-12-11T04:08:32Z",
+  "updated_at": "2026-12-12T03:57:11Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
       {
-        "title": "Inframerica é a única interessada no leilão do Aeroporto de Brasília - GPS Brasília",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXlqblBISjc1YlVDRkoyQ0VqM0dobkc0eTBKYkQzamdCVTBvMXF2eG13R3l4NXVVTW9qcWJKTDZpSGhOaWtFcmZwSWx1dFV3c09pbWRUcHRQRTJwV2YwN2xlQ2VfdVB3Qm9wMklncXBYVUNQUFpkQlRNZnJXMnNqVHF3dG0yNjJ4YUcyTzB4ZURCQ2RLN19EdjZhVFE?oc=5",
-        "source": "GPS Brasília",
-        "published_iso": "2026-12-10T22:00:41Z"
+        "title": "Sem voos desde 2025, aeroporto de Três Lagoas deve passar à Inframerica - A Crítica de Campo Grande",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjZ3ZXJZNzBBa3l5c3hPM2VaVjd5ak5ZWm5oLUFKVV9HZDdHc3IyX1ZUUDVocnNGbjVIcVFpY01wQ1R1TEhhQ01UY3lWYVdLU3RvQ09adkFuak5BUjBOUkI4bVY1Z1gtNzdZelRub181aHVVNUdUOWNmU1FFZk1yaWtMc2huc0hQajFkWmZPZnBNVUpKRlpnNUZVTQ?oc=5",
+        "source": "A Crítica de Campo Grande",
+        "published_iso": "2026-12-11T23:43:00Z"
       },
       {
-        "title": "Por que a Inframerica vai fazer voo solo no leilão do Aeroporto de Brasília - NeoFeed",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2VMNnVVb1l5WERwcVk1NUVRNnZmcG9BR3pGenlhd0Z1YmNqUk9vZjFJa1lTMWZDczVQSzdxQVo2bnlBdTMxZmxjRXlIRHZ3MWROWTM1b0dZSEpwaEdiMG4xTTMyNDdHRjhxX3NueXM2NDYzSnpKVjRadlpfSWMyOFhvRTUyNGVjVVZ4OGUzQTFObG9KWUtIRG5uOUZKR2FmcnhTZ05VbklDZzZo?oc=5",
-        "source": "NeoFeed",
-        "published_iso": "2026-12-10T21:53:00Z"
+        "title": "Leilão do Aeroporto de Brasília não atrai novos concorrentes - Brasilturis",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQk5IM2pSeHJsdWRmLURWVkIzQ21vZnB5TC1SeThzdmE3bmlIb3lTR1lNNHhsY2FpS0JBN2tyd25LODhNQ1RwVWIycmo1b0w5bkZaa0dFd1JHQjFwVVJOdGhFMmc1Z0VhTzJCY2xLSVYxOEcwZHhXd1FvOUdaMWM5OTBMVFdGYjNFVndOd1l4WXo4NVlZZGVUWGNTdktiN2w0?oc=5",
+        "source": "Brasilturis",
+        "published_iso": "2026-12-11T20:00:28Z"
       },
       {
-        "title": "Inframerica é única interessada em assumir Aeroporto de Dourados - Campo Grande News",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUpQQkdFNXpKQjBwY25JUzM5TlNIQzZMeXUtZmRNR3R6ekdhRF9LOUpWc2Zna3NxSk43b3lKWEVGR21Hd3NfMWNRLVAxVmlkUUNGdl8zbzNBbXdBZ1QxVnNDME9QUWUteURwVFJCOU1qVThrQXFxbTJtRDZqNzBIdHM2aWU5MmQ0LWJYdG1CMFFxWldUUUtpRFMtNnd1OVkxUWp0eUF5U0ZZOXhUa0M2eE81YnNwaW8?oc=5",
-        "source": "Campo Grande News",
-        "published_iso": "2026-12-10T21:12:00Z"
+        "title": "Inframerica é única proponente do Aeroporto de Brasília - Portal BE News",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm5LeDRkbnN0STUyT0ZtRGdpTkk3bmtJZUM5djNZaEFtSXFiZU9BTHQ2d2xwem1oOGt1ZzQxSGQ1UEtIbFFKZFRiVWMxbWEtYmw0ZHJjREk5SGoyX0ZRSGtPRmszOXlORDNnUWc2SGgyQlVKYjg4YnEwb1pZdmFuQmt5czZjak9kQzlNSw?oc=5",
+        "source": "Portal BE News",
+        "published_iso": "2026-12-11T17:56:00Z"
       },
       {
-        "title": "Inframerica apresenta única proposta para leilão do aeroporto de Brasília - Vero Notícias",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVZaYm1VZXU3dXNEeEFJSXBSYUQ0aFBMSEhtZURUc25rS3JWTTByRjZOV1JzTG1LRjlpYTR2VHhOWVp5VW1SN0JoM2k0MXpwS0VXeGRSLW5rVm13aUN6M3ZfMEMxY0JfUnFvUWdmaHJUdXhZSDQ5dHFvNWdhSHNzYk4zSkhhUDBOX0FTMzgtUFZVUEJGNFQwaFUyd2ZyUnIxbWF4RkpSZ2h1SWI4?oc=5",
-        "source": "Vero Notícias",
-        "published_iso": "2026-12-10T19:41:06Z"
+        "title": "Sem disputa, Inframerica deve permanecer na gestão do Aeroporto de Brasília - Panrotas",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQkdSaldoVWdwSElFOFhGek1IV0l0NHVlYk1IRm9RbTlQWTZfMnc2VnNoYURnbjNOZDY1VmNLRWRFT1dJOVNiTjcyRlJ1UXF6MHhHOFc5eHVraTYyRVlQVUxXT0FtSnZRVHo5ZF9oZmM4elR4dHZtQlhqdXk5RlZ4V0RUTko1Z3NDMEhQSlJYZ1Nac1dHQjgtVk9vMzBwV1MydGJOcll4emw4V2s1Z2w3dnROb19vcS02Q21oWG5Ka182ckoxQnp0RWo2dWpuUGRPcFJJSGtrQjA?oc=5",
+        "source": "Panrotas",
+        "published_iso": "2026-12-11T15:28:00Z"
       },
       {
-        "title": "Leilão do aeroporto de Brasília não tem interessados e deve seguir com Inframérica - Valor Econômico",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTFNkc0NNMFBDb1hDNXdRcDAzUWtnSnNqZFhfUlUyZ3EwYUx2cF84R2M2Z0JoVDR2U3Nwd2lHSFUyT3kzQWVlc0cyUVlOdTVkaTdGc1NGVjB6MHpGb0p1TERIUFpIS1ozMFF3TWk3QWM4QUN4YlowTkU4bDZDNEZqWUhvYU9Mck9La0FiVFZvdWlLNzlVdFBTd211OFQwSTh3SDc0YUxpQ21ZVkFRLTdYbXVpNHZWSjhhZk5UTUxkYV9STlVEbjJQN2hobHNxMHM0bm91anhGUzVjTkhya29mbE56Rjgwd9IB5gFBVV95cUxPTFNkc0NNMFBDb1hDNXdRcDAzUWtnSnNqZFhfUlUyZ3EwYUx2cF84R2M2Z0JoVDR2U3Nwd2lHSFUyT3kzQWVlc0cyUVlOdTVkaTdGc1NGVjB6MHpGb0p1TERIUFpIS1ozMFF3TWk3QWM4QUN4YlowTkU4bDZDNEZqWUhvYU9Mck9La0FiVFZvdWlLNzlVdFBTd211OFQwSTh3SDc0YUxpQ21ZVkFRLTdYbXVpNHZWSjhhZk5UTUxkYV9STlVEbjJQN2hobHNxMHM0bm91anhGUzVjTkhya29mbE56Rjgwdw?oc=5",
-        "source": "Valor Econômico",
-        "published_iso": "2026-12-10T19:06:14Z"
+        "title": "Leilão do aeroporto de Brasília recebe apenas uma proposta, da atual concessionária - Jornal de Brasília",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNanMxdjhjZDMwVGJBZThadW5jRVN3dnVwazB6YWI3aGNSdjNIRHREZVA0eGRkZHhoWVRXOUsyY1NUV2xGZGc1eTJ4QU5IWjhQWW1zMHZzRGRJMHdGZDR6Vlpzb1RzN0UtWmlsR2t2NmExR0g0T0JrU1l0SThUNUFTZElfd3d0TWtLcWpoRTIxVUxSWHlTcWJ6OHAxZ2tuSkxPYUQwNTZuZzhTRTlQekxDaVBmbDkyZWdGUVU0YTdnbWt6QQ?oc=5",
+        "source": "Jornal de Brasília",
+        "published_iso": "2026-12-11T12:59:06Z"
       }
     ],
     "aa2000": [
+      {
+        "title": "Aeropuertos Argentina inauguró la nueva terminal de Formosa: más servicios y una amplia terraza, entre las novedades - MDZ Online",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeUxCNTRaNWpTWjNXTjVxVXNVWkMyNGRTemNEU3ppNUNCaWMxU2hJeEdvRmNBQ3FEWTBtdzBmSlUxQ3FpNzUySGhNWVh0ek9fS1JKdGFxS1pyY1NndGhuZ2dDOFJHR3lRVHBmSjFyNlJVS1otamhyWlJ5VldPc3NnWUxuVnpCTnpjdl81OXctMEJxaXhLYzJqSFN5ZGhGbFhqd2VKelZQaHVOVDVGUktSSGI5b1EwXzIxQXFVbktscTdMd3pPMDh1eEpNUVV5QkN1Z1YtM0F6UGlXV0szZmQtNkp4ZWI1LWJzclJGU3IxSGcyR0NrU1lqU2JubDFWZw?oc=5",
+        "source": "MDZ Online",
+        "published_iso": "2026-12-11T15:15:03Z"
+      },
+      {
+        "title": "Aeropuertos Argentina habilitó la ampliación de la plataforma de San Fernando - hangar x",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0ZfeXpNZ2ZHVE1rTG9lX0VYQ254QTFXdkpqRjBVaGxRN1d0eGhwbXlnS05EZTZ6Nk9ndy1YNVJ5WWJIYmRrd09Qck9Cdl8tRHcwZVlrT1IweDE3Y044X3I2UnZ1SnZWRjRTT0ktSnB1QU5QN0VLMlliRklhXzlVVjZkdjNxR3duSF9GSE1YVEU3aVBGSFc5QlBGeGJJaGxjbUhOQUltTVdBMEI1ZUNjb091d28?oc=5",
+        "source": "hangar x",
+        "published_iso": "2026-12-10T23:51:40Z"
+      },
       {
         "title": "Aeropuertos Argentina completa la nueva terminal de Formosa y duplica su capacidad operativa - Aviacionline",
         "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZ1JTblRFT3Ficm1MZDRRYThPTmQtdXdiR0RveGl0NG1vbHZtWHMtQU1GN1hrVFZIMm5DQ1E5OFhqeUl3OEpTVDlpbHJ6WGxvTXozeHVFQml3alQ4emxqemRUZmZ1dDQwdTVqNENkZmRmMGlWOFMtZjUycnZDZ1ctU21hYU5ILUp2YmpERnh4alAwd2hOdG5uWXZONkg2b3g0Q1hHX1R6bUFsMkhnME1lWlhEbi11d1BQM01xQVJKM3FqN2R4TjNjTWlha3lFLUNnQXplelppOXZYSm9MbzdVc2xoVEJjUjRLczNQZEVoOFRLVTdfa3htT3B5cnZwSUN0OUpELU5DcGNpalg2MEFJQ19kNnVrLTZLZ1U0NW44VWxwejZWcFF0aXdJRWluazhaSTF0MlNlNkhIbC05ZjZIbGU1YUtSTTRLeXRObUtIb3FkT3lKbEE?oc=5",
@@ -44,28 +56,16 @@
         "published_iso": "2026-12-10T19:21:07Z"
       },
       {
-        "title": "Aeropuertos Argentina amplía la plataforma comercial del Aeropuerto de San Fernando y duplica su capacidad operativa - Aviation Club Center",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXZqQzZveEZfS3NQUTBzZnNKV0x3VVRCcDdBTHpYZnlrbzAzMlNTc0pYYmpFXy1fR3JPSTlYQktsVW1xUU16MGpoWUtVdmNRdVBweUo2LUVvUlVZUXIxTWNnNnhnc2dSTWVET2VDR094NHRvdnlNMXc4ZDFZMHF5RDJ6d0VJdVB6YzdJalN0Y25YQkdfV1N0cERNYk5oY2NZR21VQVYyUEhOSi1rNnpoT1VCaFZ6OGZrNF9OUDUwWWR6emFPb2ZWeTRSSnpwblVyMV9FN0JYdUNYVVFERzVUQ0xWZ0ljaElyZ0R5QzUwZ3A?oc=5",
-        "source": "Aviation Club Center",
-        "published_iso": "2026-12-10T13:25:15Z"
+        "title": "Efecto Flybondi: Argentina fue el único mercado donde se debilitó el negocio de aeropuertos de Eurnekian - Bloomberg Línea",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcDBidzVWZXUwZVNUSFlxVFhLaUFoSS15NlEzVllDRkJTMm9ZLU5wV1llRGtENVRHdEpCWmZjaFNpM3N1MTVaejdMWVNtMUhNdDR1bXc3T1M2TXNLcGIwa3VUVDlmUUxxY0FyTmhWZ0sxQmlEQ0FwVW1Ic0dCTlZPZ2Z2ODRzQ3d4ekZUeXg2OFBuVFByWTIwRkd3OWQ2RzcxRklBdkNaMnRiVGdGbVR3OVdSaFhaa2lJQnpjdHFsRkstTXV1RTAwZmFEazJxNk1tZlNKd1VMMFlENjgxUzBWSHAyLVJVaWlodTZ3aTZvZXjSAYQCQVVfeXFMTVJvX3FCNTBMMThLVkJ0V29mU3FwVFZOXzFiZFdWYzVlcTE1S0JGVHNPVlZZbUtHaXhvT1ItZ3ZoRzJ0M0otcEZHRkJDdWJ2RDZZQUY4c3BYbmJobHVkT2FIaWZSQ1dIb3dYSlJzNFpidUw3eFcxejQ1QUstdmpRY2ZzTmkyWFFkaHEzOF9rY2NkalJ0Z2g0MnhGR1B3S2w3cklXMGxCbVBDTlRJUDVtazBqVm92SXhQbWs1ZDVyMkhNVzczNE9GT2xrODdQRjRUbXpFV01MRTkwdE9TbGc2RFlzLWZTMGItelNZWVBRdUlyZWRHWTAxUml2ZlRyVkNsZ3BPT24?oc=5",
+        "source": "Bloomberg Línea",
+        "published_iso": "2026-11-27T08:00:00Z"
       },
       {
         "title": "Aeropuertos Argentina Cargas fortalece su infraestructura logística con nuevas obras en Ezeiza - El Cronista",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLVRSazRnc0YyQWlHLXo3SEtmbWlrVEduTjlnYVlKV3U5a050N3lwWUV3dFlMUXJxUFZ1MGk3Yl82ZTZWZklRN3JxY24yclVLZEdFQ282UGJLSU1uc2IydlFQNnliYTRTWDBELUFMS01DaExMUkNIWW9jY1ZiOGhfNmxWUUk0c1NZTUEyekJSRkVGRWZvZF9uaVY3NVMyY29RczNKbkJQTER2OHhyLVVrYW9QY082RldQUW9pZHNwMVlIczVwaWhJc29WYVBQM01GQ0HSAewBQVVfeXFMT3ExS2YwczZXRUFaZG5QUFViWHdQODR6aEZKRlVpQTJqUHR1RkF5MjVsQUd2bUI3T1ZGTHdTWlQ2RjFwOGljUm96Y2wteVZaWllFekNxSEZLQmloalkxOW94M1M1b0RDSDI2N25RcnNmRzZETm11M0hOOXY5WWxGN2drdDBXa0RLeE5WMXh4TXFPOUxuQ0pscFRaSlNUc1VuRTQzeW45SU5pLVVKVWQ5WEplX0p0MF92SEl3TFh2MW5JTEZWQWxqUGZyZnVVOFgyN2szQUdINml2QkpGbjluUS02VGJTWFlicHJwaHg?oc=5",
         "source": "El Cronista",
         "published_iso": "2026-11-24T08:00:00Z"
-      },
-      {
-        "title": "Aeropuertos Argentina 2000 busca hasta US$600 millones con ON para refinanciar deuda e invertir - Bloomberg Línea",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZlBQM200SHJfLWFTUkk0Tkx3OUZScVROMUR4dXRhSi1QcTZBM0lvQThwci0zMG5VTWdnanV2VnlkR0dOS1pLOV9nbXcwMUhjdW5pMnd2ZFU4S0pOa08yazZWLVZtYklpT2I1dEFSbXN3UWt2QjhyNG5GcDZVc0MtVmtGZzhQcWEyRXV2dFlzMWtsUF9sUEpGTzBBYkdyejlXbFJCS05Tb3pTMmdYMjk1NlpEMm5IZHh5UTg4SElwaUxIVHRpMzhkT3dhanl2N2Vadmotem5rRURTQ1Q4UmNBRTluRknSAfgBQVVfeXFMTnpuUXBrODJrZjdob24xdzlHeHk0cVlGWDdYTFNNNTAxSmlOc1hxVU9wVTdYUWpoRWdlajk4MVQyNEhmVTRSMXM4QWFOWV8wWk9CdlZOWFpueEktWGNUYkVra1E5U1FSZVR0TG1taDFTODByR1FGa2xKN2Y5SXRSUE9XY2ljSF9FMjRzRVhQa2wxbmFXQ0g1aGdQYUY5OFA0bFhMVlB1Y2ZLVUFocTVKUHFfbGRZYVlnOGQtNkNYVTFNUWhYSXNUSDE3Tm52M2pZQXltT3Jzc3pvZm1LQUpqdjAzWXRlRXJkeUcxdVE5WkZ1aXpNT3V5elg?oc=5",
-        "source": "Bloomberg Línea",
-        "published_iso": "2026-10-19T07:00:00Z"
-      },
-      {
-        "title": "ORSNA aprobó el nuevo cuadro tarifario para 30 aeropuertos: qué cambia y cómo impactará en los pasajes - Aviación News",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVFDVTBaOWtXMEV2WWNCOVc4RUtjbHRRV2JnVUNSWjhpMEppXzVzUXIyUnJWLWdIMDlIOXRUdFdRb091elppWHNyeFVveHZqUGxDa2UxMHpjamNKVWpscUxRakk0bXVycEtMSDlfaGRRZ1dJOFVwRFJkdGlhbEo3eVRn?oc=5",
-        "source": "Aviación News",
-        "published_iso": "2026-10-09T07:00:00Z"
       }
     ]
   }
