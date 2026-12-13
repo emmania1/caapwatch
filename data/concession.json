@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-12-12T03:57:11Z",
+  "updated_at": "2026-12-13T02:33:12Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
+      {
+        "title": "Inframerica deve assumir aeroportos de Três Lagoas, Dourados e Bonito - RCN 67",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJ1OVE2OWRCOGtoeGlIc2VSVVJTVEZDck45aW5LVzZJWVc4X1A1RXFZYktSLTcxY2ZFMlI2cmlmRUNSYlFYV1RFbzBJend0UnJKTUVGWjNVTWNhUWcybG51R0hXbG8xbVpkR0RsR3Q1NGlwbDk1UzNBeTBZaVQzRlg2SzN5VFRtY1RDcDhqN3F6OFd0OGJGVE9yVmllYmpsdi1EN25TQWVoem1kNkdfSVp1cw?oc=5",
+        "source": "RCN 67",
+        "published_iso": "2026-12-12T15:30:00Z"
+      },
       {
         "title": "Sem voos desde 2025, aeroporto de Três Lagoas deve passar à Inframerica - A Crítica de Campo Grande",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjZ3ZXJZNzBBa3l5c3hPM2VaVjd5ak5ZWm5oLUFKVV9HZDdHc3IyX1ZUUDVocnNGbjVIcVFpY01wQ1R1TEhhQ01UY3lWYVdLU3RvQ09adkFuak5BUjBOUkI4bVY1Z1gtNzdZelRub181aHVVNUdUOWNmU1FFZk1yaWtMc2huc0hQajFkWmZPZnBNVUpKRlpnNUZVTQ?oc=5",
@@ -28,12 +34,6 @@
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQkdSaldoVWdwSElFOFhGek1IV0l0NHVlYk1IRm9RbTlQWTZfMnc2VnNoYURnbjNOZDY1VmNLRWRFT1dJOVNiTjcyRlJ1UXF6MHhHOFc5eHVraTYyRVlQVUxXT0FtSnZRVHo5ZF9oZmM4elR4dHZtQlhqdXk5RlZ4V0RUTko1Z3NDMEhQSlJYZ1Nac1dHQjgtVk9vMzBwV1MydGJOcll4emw4V2s1Z2w3dnROb19vcS02Q21oWG5Ka182ckoxQnp0RWo2dWpuUGRPcFJJSGtrQjA?oc=5",
         "source": "Panrotas",
         "published_iso": "2026-12-11T15:28:00Z"
-      },
-      {
-        "title": "Leilão do aeroporto de Brasília recebe apenas uma proposta, da atual concessionária - Jornal de Brasília",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNanMxdjhjZDMwVGJBZThadW5jRVN3dnVwazB6YWI3aGNSdjNIRHREZVA0eGRkZHhoWVRXOUsyY1NUV2xGZGc1eTJ4QU5IWjhQWW1zMHZzRGRJMHdGZDR6Vlpzb1RzN0UtWmlsR2t2NmExR0g0T0JrU1l0SThUNUFTZElfd3d0TWtLcWpoRTIxVUxSWHlTcWJ6OHAxZ2tuSkxPYUQwNTZuZzhTRTlQekxDaVBmbDkyZWdGUVU0YTdnbWt6QQ?oc=5",
-        "source": "Jornal de Brasília",
-        "published_iso": "2026-12-11T12:59:06Z"
       }
     ],
     "aa2000": [
