@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-12-13T02:33:12Z",
+  "updated_at": "2026-12-14T02:19:45Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
-      {
-        "title": "Inframerica deve assumir aeroportos de Três Lagoas, Dourados e Bonito - RCN 67",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJ1OVE2OWRCOGtoeGlIc2VSVVJTVEZDck45aW5LVzZJWVc4X1A1RXFZYktSLTcxY2ZFMlI2cmlmRUNSYlFYV1RFbzBJend0UnJKTUVGWjNVTWNhUWcybG51R0hXbG8xbVpkR0RsR3Q1NGlwbDk1UzNBeTBZaVQzRlg2SzN5VFRtY1RDcDhqN3F6OFd0OGJGVE9yVmllYmpsdi1EN25TQWVoem1kNkdfSVp1cw?oc=5",
-        "source": "RCN 67",
-        "published_iso": "2026-12-12T15:30:00Z"
-      },
       {
         "title": "Sem voos desde 2025, aeroporto de Três Lagoas deve passar à Inframerica - A Crítica de Campo Grande",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjZ3ZXJZNzBBa3l5c3hPM2VaVjd5ak5ZWm5oLUFKVV9HZDdHc3IyX1ZUUDVocnNGbjVIcVFpY01wQ1R1TEhhQ01UY3lWYVdLU3RvQ09adkFuak5BUjBOUkI4bVY1Z1gtNzdZelRub181aHVVNUdUOWNmU1FFZk1yaWtMc2huc0hQajFkWmZPZnBNVUpKRlpnNUZVTQ?oc=5",
@@ -34,6 +28,12 @@
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQkdSaldoVWdwSElFOFhGek1IV0l0NHVlYk1IRm9RbTlQWTZfMnc2VnNoYURnbjNOZDY1VmNLRWRFT1dJOVNiTjcyRlJ1UXF6MHhHOFc5eHVraTYyRVlQVUxXT0FtSnZRVHo5ZF9oZmM4elR4dHZtQlhqdXk5RlZ4V0RUTko1Z3NDMEhQSlJYZ1Nac1dHQjgtVk9vMzBwV1MydGJOcll4emw4V2s1Z2w3dnROb19vcS02Q21oWG5Ka182ckoxQnp0RWo2dWpuUGRPcFJJSGtrQjA?oc=5",
         "source": "Panrotas",
         "published_iso": "2026-12-11T15:28:00Z"
+      },
+      {
+        "title": "Leilão do aeroporto de Brasília recebe apenas uma proposta, da atual concessionária - Jornal de Brasília",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNanMxdjhjZDMwVGJBZThadW5jRVN3dnVwazB6YWI3aGNSdjNIRHREZVA0eGRkZHhoWVRXOUsyY1NUV2xGZGc1eTJ4QU5IWjhQWW1zMHZzRGRJMHdGZDR6Vlpzb1RzN0UtWmlsR2t2NmExR0g0T0JrU1l0SThUNUFTZElfd3d0TWtLcWpoRTIxVUxSWHlTcWJ6OHAxZ2tuSkxPYUQwNTZuZzhTRTlQekxDaVBmbDkyZWdGUVU0YTdnbWt6QQ?oc=5",
+        "source": "Jornal de Brasília",
+        "published_iso": "2026-12-11T12:59:06Z"
       }
     ],
     "aa2000": [
@@ -56,16 +56,16 @@
         "published_iso": "2026-12-10T19:21:07Z"
       },
       {
+        "title": "Vuelos de cabotaje: El ORSNA aumentó y dolarizó la tasa de uso de aeropuerto - Urgente24",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDNnMl8zNjJkQUlCajdiOXhObUVrVFZWQ21fc3FSTjRWcWVvZkV3NGNkcDM0NWZBOW83eG9uSkloVDl1LUR4N0twOEJnWkl2Nld1LUR3N09oaHRhMTJOdUFsYmlBSG5LdGhFUmFqUTVLOHNwSGdlSmx1bFZKQWprZGIwWFJ5bDdSUGxrUFl4MVhoaE5Idk5vWHotUnZTMFc4NDJpddIBqgFBVV95cUxPT1pNV1ZSQ1dSeGtBT2Ezc1d4R2N0ODFqNUdGc1VMZUY5b1hLWTliMUZGMWFiUVdkeFNJMW5LbFlzQU5UYU5ya3N5VGNVRXNqNml2RE5QN0taV2oxaWNaSldMU2xQcURnQlJEMkNPTFNuZVc0Wk1HU2dMc0I0VERCVnRfcW9HanZ4RTFLaFRPYnQ0TjJYN21uTWhvT3VMc1BlU3Z2emRRSkkxUQ?oc=5",
+        "source": "Urgente24",
+        "published_iso": "2026-12-09T12:56:00Z"
+      },
+      {
         "title": "Efecto Flybondi: Argentina fue el único mercado donde se debilitó el negocio de aeropuertos de Eurnekian - Bloomberg Línea",
         "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcDBidzVWZXUwZVNUSFlxVFhLaUFoSS15NlEzVllDRkJTMm9ZLU5wV1llRGtENVRHdEpCWmZjaFNpM3N1MTVaejdMWVNtMUhNdDR1bXc3T1M2TXNLcGIwa3VUVDlmUUxxY0FyTmhWZ0sxQmlEQ0FwVW1Ic0dCTlZPZ2Z2ODRzQ3d4ekZUeXg2OFBuVFByWTIwRkd3OWQ2RzcxRklBdkNaMnRiVGdGbVR3OVdSaFhaa2lJQnpjdHFsRkstTXV1RTAwZmFEazJxNk1tZlNKd1VMMFlENjgxUzBWSHAyLVJVaWlodTZ3aTZvZXjSAYQCQVVfeXFMTVJvX3FCNTBMMThLVkJ0V29mU3FwVFZOXzFiZFdWYzVlcTE1S0JGVHNPVlZZbUtHaXhvT1ItZ3ZoRzJ0M0otcEZHRkJDdWJ2RDZZQUY4c3BYbmJobHVkT2FIaWZSQ1dIb3dYSlJzNFpidUw3eFcxejQ1QUstdmpRY2ZzTmkyWFFkaHEzOF9rY2NkalJ0Z2g0MnhGR1B3S2w3cklXMGxCbVBDTlRJUDVtazBqVm92SXhQbWs1ZDVyMkhNVzczNE9GT2xrODdQRjRUbXpFV01MRTkwdE9TbGc2RFlzLWZTMGItelNZWVBRdUlyZWRHWTAxUml2ZlRyVkNsZ3BPT24?oc=5",
         "source": "Bloomberg Línea",
         "published_iso": "2026-11-27T08:00:00Z"
-      },
-      {
-        "title": "Aeropuertos Argentina Cargas fortalece su infraestructura logística con nuevas obras en Ezeiza - El Cronista",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLVRSazRnc0YyQWlHLXo3SEtmbWlrVEduTjlnYVlKV3U5a050N3lwWUV3dFlMUXJxUFZ1MGk3Yl82ZTZWZklRN3JxY24yclVLZEdFQ282UGJLSU1uc2IydlFQNnliYTRTWDBELUFMS01DaExMUkNIWW9jY1ZiOGhfNmxWUUk0c1NZTUEyekJSRkVGRWZvZF9uaVY3NVMyY29RczNKbkJQTER2OHhyLVVrYW9QY082RldQUW9pZHNwMVlIczVwaWhJc29WYVBQM01GQ0HSAewBQVVfeXFMT3ExS2YwczZXRUFaZG5QUFViWHdQODR6aEZKRlVpQTJqUHR1RkF5MjVsQUd2bUI3T1ZGTHdTWlQ2RjFwOGljUm96Y2wteVZaWllFekNxSEZLQmloalkxOW94M1M1b0RDSDI2N25RcnNmRzZETm11M0hOOXY5WWxGN2drdDBXa0RLeE5WMXh4TXFPOUxuQ0pscFRaSlNUc1VuRTQzeW45SU5pLVVKVWQ5WEplX0p0MF92SEl3TFh2MW5JTEZWQWxqUGZyZnVVOFgyN2szQUdINml2QkpGbjluUS02VGJTWFlicHJwaHg?oc=5",
-        "source": "El Cronista",
-        "published_iso": "2026-11-24T08:00:00Z"
       }
     ]
   }
