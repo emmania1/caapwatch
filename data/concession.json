@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-12-14T02:19:45Z",
+  "updated_at": "2026-12-15T08:17:11Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
+      {
+        "title": "Leilão do Aeroporto de Brasília recebe proposta única da Inframerica - Portal do Holanda",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVFd6ck5TbWtSYzl6WV84RERBRERhQ3Q2RVlxYlBDYk5jRWM2Unh3VzZ3VUs0UzhFeWZEU213ODRJa2pQaUwxYnNqZlItOXpocThJS2tKMjVycWZKUUduUENFdUhhTHJQRWJwSHVWeFh3bDk1eV92Wk5FTUZ5N1UweDhCRWVKNG1uMnpHVldiZktpTTF5WE5oU1I4NzhoN3hyVlhOUXQwOWdNZUp3elhnNUZFNE1kYm12?oc=5",
+        "source": "Portal do Holanda",
+        "published_iso": "2026-12-14T00:19:00Z"
+      },
       {
         "title": "Sem voos desde 2025, aeroporto de Três Lagoas deve passar à Inframerica - A Crítica de Campo Grande",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjZ3ZXJZNzBBa3l5c3hPM2VaVjd5ak5ZWm5oLUFKVV9HZDdHc3IyX1ZUUDVocnNGbjVIcVFpY01wQ1R1TEhhQ01UY3lWYVdLU3RvQ09adkFuak5BUjBOUkI4bVY1Z1gtNzdZelRub181aHVVNUdUOWNmU1FFZk1yaWtMc2huc0hQajFkWmZPZnBNVUpKRlpnNUZVTQ?oc=5",
@@ -28,12 +34,6 @@
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQkdSaldoVWdwSElFOFhGek1IV0l0NHVlYk1IRm9RbTlQWTZfMnc2VnNoYURnbjNOZDY1VmNLRWRFT1dJOVNiTjcyRlJ1UXF6MHhHOFc5eHVraTYyRVlQVUxXT0FtSnZRVHo5ZF9oZmM4elR4dHZtQlhqdXk5RlZ4V0RUTko1Z3NDMEhQSlJYZ1Nac1dHQjgtVk9vMzBwV1MydGJOcll4emw4V2s1Z2w3dnROb19vcS02Q21oWG5Ka182ckoxQnp0RWo2dWpuUGRPcFJJSGtrQjA?oc=5",
         "source": "Panrotas",
         "published_iso": "2026-12-11T15:28:00Z"
-      },
-      {
-        "title": "Leilão do aeroporto de Brasília recebe apenas uma proposta, da atual concessionária - Jornal de Brasília",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNanMxdjhjZDMwVGJBZThadW5jRVN3dnVwazB6YWI3aGNSdjNIRHREZVA0eGRkZHhoWVRXOUsyY1NUV2xGZGc1eTJ4QU5IWjhQWW1zMHZzRGRJMHdGZDR6Vlpzb1RzN0UtWmlsR2t2NmExR0g0T0JrU1l0SThUNUFTZElfd3d0TWtLcWpoRTIxVUxSWHlTcWJ6OHAxZ2tuSkxPYUQwNTZuZzhTRTlQekxDaVBmbDkyZWdGUVU0YTdnbWt6QQ?oc=5",
-        "source": "Jornal de Brasília",
-        "published_iso": "2026-12-11T12:59:06Z"
       }
     ],
     "aa2000": [
@@ -56,16 +56,16 @@
         "published_iso": "2026-12-10T19:21:07Z"
       },
       {
+        "title": "Aeropuertos Argentina amplía la plataforma comercial del Aeropuerto de San Fernando y duplica su capacidad operativa - Aviation Club Center",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXZqQzZveEZfS3NQUTBzZnNKV0x3VVRCcDdBTHpYZnlrbzAzMlNTc0pYYmpFXy1fR3JPSTlYQktsVW1xUU16MGpoWUtVdmNRdVBweUo2LUVvUlVZUXIxTWNnNnhnc2dSTWVET2VDR094NHRvdnlNMXc4ZDFZMHF5RDJ6d0VJdVB6YzdJalN0Y25YQkdfV1N0cERNYk5oY2NZR21VQVYyUEhOSi1rNnpoT1VCaFZ6OGZrNF9OUDUwWWR6emFPb2ZWeTRSSnpwblVyMV9FN0JYdUNYVVFERzVUQ0xWZ0ljaElyZ0R5QzUwZ3A?oc=5",
+        "source": "Aviation Club Center",
+        "published_iso": "2026-12-10T13:25:15Z"
+      },
+      {
         "title": "Vuelos de cabotaje: El ORSNA aumentó y dolarizó la tasa de uso de aeropuerto - Urgente24",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDNnMl8zNjJkQUlCajdiOXhObUVrVFZWQ21fc3FSTjRWcWVvZkV3NGNkcDM0NWZBOW83eG9uSkloVDl1LUR4N0twOEJnWkl2Nld1LUR3N09oaHRhMTJOdUFsYmlBSG5LdGhFUmFqUTVLOHNwSGdlSmx1bFZKQWprZGIwWFJ5bDdSUGxrUFl4MVhoaE5Idk5vWHotUnZTMFc4NDJpddIBqgFBVV95cUxPT1pNV1ZSQ1dSeGtBT2Ezc1d4R2N0ODFqNUdGc1VMZUY5b1hLWTliMUZGMWFiUVdkeFNJMW5LbFlzQU5UYU5ya3N5VGNVRXNqNml2RE5QN0taV2oxaWNaSldMU2xQcURnQlJEMkNPTFNuZVc0Wk1HU2dMc0I0VERCVnRfcW9HanZ4RTFLaFRPYnQ0TjJYN21uTWhvT3VMc1BlU3Z2emRRSkkxUQ?oc=5",
         "source": "Urgente24",
         "published_iso": "2026-12-09T12:56:00Z"
-      },
-      {
-        "title": "Efecto Flybondi: Argentina fue el único mercado donde se debilitó el negocio de aeropuertos de Eurnekian - Bloomberg Línea",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcDBidzVWZXUwZVNUSFlxVFhLaUFoSS15NlEzVllDRkJTMm9ZLU5wV1llRGtENVRHdEpCWmZjaFNpM3N1MTVaejdMWVNtMUhNdDR1bXc3T1M2TXNLcGIwa3VUVDlmUUxxY0FyTmhWZ0sxQmlEQ0FwVW1Ic0dCTlZPZ2Z2ODRzQ3d4ekZUeXg2OFBuVFByWTIwRkd3OWQ2RzcxRklBdkNaMnRiVGdGbVR3OVdSaFhaa2lJQnpjdHFsRkstTXV1RTAwZmFEazJxNk1tZlNKd1VMMFlENjgxUzBWSHAyLVJVaWlodTZ3aTZvZXjSAYQCQVVfeXFMTVJvX3FCNTBMMThLVkJ0V29mU3FwVFZOXzFiZFdWYzVlcTE1S0JGVHNPVlZZbUtHaXhvT1ItZ3ZoRzJ0M0otcEZHRkJDdWJ2RDZZQUY4c3BYbmJobHVkT2FIaWZSQ1dIb3dYSlJzNFpidUw3eFcxejQ1QUstdmpRY2ZzTmkyWFFkaHEzOF9rY2NkalJ0Z2g0MnhGR1B3S2w3cklXMGxCbVBDTlRJUDVtazBqVm92SXhQbWs1ZDVyMkhNVzczNE9GT2xrODdQRjRUbXpFV01MRTkwdE9TbGc2RFlzLWZTMGItelNZWVBRdUlyZWRHWTAxUml2ZlRyVkNsZ3BPT24?oc=5",
-        "source": "Bloomberg Línea",
-        "published_iso": "2026-11-27T08:00:00Z"
       }
     ]
   }
