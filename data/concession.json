@@ -1,13 +1,19 @@
 {
-  "updated_at": "2026-12-15T08:17:11Z",
+  "updated_at": "2026-12-16T04:56:05Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
       {
+        "title": "Com proposta única da Inframerica, Aeroporto de Três Lagoas vai a leilão nesta quinta (17) - Hojemais.com.br",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZG1KTU1wV2FRN1BnRUxYLVV4Q2dPeVpQNGxMUTdZamR2RDRmdlR1TDYwRnRRZEhLQlFMMTd5dzB0dk9VZTRXTnN0c0NuUW1lSmtOMTE0cFEtbVQxdTFJRWUyU0NOaFM1ZHBzd1VxNkEtYnZoZVVHeTNQcUo0X2pCZnFkVFg0b1NBTkQycm5YSDhlbGI4ZFJHMlQ4U3oyZmJhVjZ4UWpRYXR5Y3RNeHU3WDNLWXM4VHNCaGJzZ2tpNnZZUzhkNW5nS1JfMU1Qa0swZ294X01jZWxUbVFm?oc=5",
+        "source": "Hojemais.com.br",
+        "published_iso": "2026-12-15T16:06:00Z"
+      },
+      {
         "title": "Leilão do Aeroporto de Brasília recebe proposta única da Inframerica - Portal do Holanda",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVFd6ck5TbWtSYzl6WV84RERBRERhQ3Q2RVlxYlBDYk5jRWM2Unh3VzZ3VUs0UzhFeWZEU213ODRJa2pQaUwxYnNqZlItOXpocThJS2tKMjVycWZKUUduUENFdUhhTHJQRWJwSHVWeFh3bDk1eV92Wk5FTUZ5N1UweDhCRWVKNG1uMnpHVldiZktpTTF5WE5oU1I4NzhoN3hyVlhOUXQwOWdNZUp3elhnNUZFNE1kYm12?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhTNEdObTkyWlBvYVlZb2JCSnQ0Uk5Ic2JzNHFKUlFkRUtIWmJTaURxR2ROTGxrZEhENldSYmF3cmZuay1wWWp4QS1JRHNWbUpSMVVwMmJLZ182ckVRNEtMNE90SWFxaC15OGJlNE5uYVpVY2haMjVuWWx6THk4NTJEQm1pMmFsa01Fa1YyclRDbWJIejNtbmZ6T3FPUlg5TDB0b3I5VnN2U2t4dHZDLXRhR3VOWHJjUkp6aVhhOFF2M0xMNkE?oc=5",
         "source": "Portal do Holanda",
         "published_iso": "2026-12-14T00:19:00Z"
       },
@@ -28,12 +34,6 @@
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm5LeDRkbnN0STUyT0ZtRGdpTkk3bmtJZUM5djNZaEFtSXFiZU9BTHQ2d2xwem1oOGt1ZzQxSGQ1UEtIbFFKZFRiVWMxbWEtYmw0ZHJjREk5SGoyX0ZRSGtPRmszOXlORDNnUWc2SGgyQlVKYjg4YnEwb1pZdmFuQmt5czZjak9kQzlNSw?oc=5",
         "source": "Portal BE News",
         "published_iso": "2026-12-11T17:56:00Z"
-      },
-      {
-        "title": "Sem disputa, Inframerica deve permanecer na gestão do Aeroporto de Brasília - Panrotas",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQkdSaldoVWdwSElFOFhGek1IV0l0NHVlYk1IRm9RbTlQWTZfMnc2VnNoYURnbjNOZDY1VmNLRWRFT1dJOVNiTjcyRlJ1UXF6MHhHOFc5eHVraTYyRVlQVUxXT0FtSnZRVHo5ZF9oZmM4elR4dHZtQlhqdXk5RlZ4V0RUTko1Z3NDMEhQSlJYZ1Nac1dHQjgtVk9vMzBwV1MydGJOcll4emw4V2s1Z2w3dnROb19vcS02Q21oWG5Ka182ckoxQnp0RWo2dWpuUGRPcFJJSGtrQjA?oc=5",
-        "source": "Panrotas",
-        "published_iso": "2026-12-11T15:28:00Z"
       }
     ],
     "aa2000": [
