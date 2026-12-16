@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-12-16T04:56:05Z",
+  "updated_at": "2026-12-16T20:08:43Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
+      {
+        "title": "Leilão do Aeroporto de PG ocorre nesta quinta; Inframerica deve assumir gestão - Diário dos Campos",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0FzbVRWX2JNLXRaV0RMZHZ5M1FVNmd2V2JMTU5hcVBpcHpBUVd0T2U0N2lNNDUxWHl1X3VrYmo5VDY0MG5Jc0hYSjVjUXJDNzFFS1VUV05YbzdCYlQxM042b0N4ZHBnZ1d5MXhEUTEzSVZQQ1h6aktQcktQNHc4XzBzWDdpZkJlNEdqejBJS1VDNDdZajFiaTBDWkN0dTFMNUxrRFhQZHRmQ05odU1vRWQ0Y9IBuAFBVV95cUxPRVBfY1NVRnZYWldvZWZWejdKRlVYLTd5V2ZUNDlRT21HYzhRNFU3b2tXeUZwUVROT1loNDdNM3B4UEIzT3liUlRCemd1RXV1b0NDcW5LSHduVEQxRXNkN0hQV2YzcTNWZEkwTlRoNzRoMkdvQzh1ekFZVE1KYnVNRnFocEdlYWdDMF9XZEI2TEdYRDNSdEtyZzRXcUdPQ1ZvWnFpaGxNSzZLcHkxLUlOOWsxS014WVlS?oc=5",
+        "source": "Diário dos Campos",
+        "published_iso": "2026-12-16T18:27:00Z"
+      },
       {
         "title": "Com proposta única da Inframerica, Aeroporto de Três Lagoas vai a leilão nesta quinta (17) - Hojemais.com.br",
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZG1KTU1wV2FRN1BnRUxYLVV4Q2dPeVpQNGxMUTdZamR2RDRmdlR1TDYwRnRRZEhLQlFMMTd5dzB0dk9VZTRXTnN0c0NuUW1lSmtOMTE0cFEtbVQxdTFJRWUyU0NOaFM1ZHBzd1VxNkEtYnZoZVVHeTNQcUo0X2pCZnFkVFg0b1NBTkQycm5YSDhlbGI4ZFJHMlQ4U3oyZmJhVjZ4UWpRYXR5Y3RNeHU3WDNLWXM4VHNCaGJzZ2tpNnZZUzhkNW5nS1JfMU1Qa0swZ294X01jZWxUbVFm?oc=5",
@@ -28,44 +34,38 @@
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQk5IM2pSeHJsdWRmLURWVkIzQ21vZnB5TC1SeThzdmE3bmlIb3lTR1lNNHhsY2FpS0JBN2tyd25LODhNQ1RwVWIycmo1b0w5bkZaa0dFd1JHQjFwVVJOdGhFMmc1Z0VhTzJCY2xLSVYxOEcwZHhXd1FvOUdaMWM5OTBMVFdGYjNFVndOd1l4WXo4NVlZZGVUWGNTdktiN2w0?oc=5",
         "source": "Brasilturis",
         "published_iso": "2026-12-11T20:00:28Z"
-      },
-      {
-        "title": "Inframerica é única proponente do Aeroporto de Brasília - Portal BE News",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm5LeDRkbnN0STUyT0ZtRGdpTkk3bmtJZUM5djNZaEFtSXFiZU9BTHQ2d2xwem1oOGt1ZzQxSGQ1UEtIbFFKZFRiVWMxbWEtYmw0ZHJjREk5SGoyX0ZRSGtPRmszOXlORDNnUWc2SGgyQlVKYjg4YnEwb1pZdmFuQmt5czZjak9kQzlNSw?oc=5",
-        "source": "Portal BE News",
-        "published_iso": "2026-12-11T17:56:00Z"
       }
     ],
     "aa2000": [
       {
-        "title": "Aeropuertos Argentina inauguró la nueva terminal de Formosa: más servicios y una amplia terraza, entre las novedades - MDZ Online",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeUxCNTRaNWpTWjNXTjVxVXNVWkMyNGRTemNEU3ppNUNCaWMxU2hJeEdvRmNBQ3FEWTBtdzBmSlUxQ3FpNzUySGhNWVh0ek9fS1JKdGFxS1pyY1NndGhuZ2dDOFJHR3lRVHBmSjFyNlJVS1otamhyWlJ5VldPc3NnWUxuVnpCTnpjdl81OXctMEJxaXhLYzJqSFN5ZGhGbFhqd2VKelZQaHVOVDVGUktSSGI5b1EwXzIxQXFVbktscTdMd3pPMDh1eEpNUVV5QkN1Z1YtM0F6UGlXV0szZmQtNkp4ZWI1LWJzclJGU3IxSGcyR0NrU1lqU2JubDFWZw?oc=5",
-        "source": "MDZ Online",
-        "published_iso": "2026-12-11T15:15:03Z"
+        "title": "El CEO de Aeropuertos Argentina destaca el potencial turístico de Misiones y pide ampliar la conectividad aérea - Radio Cataratas",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQkxwSy1lUVJldTZZRHZSTFdsRzBwNXE4QVNKQ25sdzMyY19IblFTVGR1YklxT29zOWFTVzRaWnBBb2hJenpnejVSajh0SDlVbVpNZUJYX29YVElmcEJIeHluVGpUVkxzN2VZbFpEeDVaVUdZbjFZU2tfZlJsanhwYnp4Wi03UEtPRmp5TXNWa3hMa21UT2dBdlRpR2p3TzllYk1CQmFKRElFYUZ0d1Fjd0hDU0h0YVpJbnJfTFNFSTdHU3ZyTWRsa0ZQV3Bqb05fR09qMDVKbWNkMTVEeVVDakMxTmM?oc=5",
+        "source": "Radio Cataratas",
+        "published_iso": "2026-12-16T17:19:01Z"
       },
       {
-        "title": "Aeropuertos Argentina habilitó la ampliación de la plataforma de San Fernando - hangar x",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0ZfeXpNZ2ZHVE1rTG9lX0VYQ254QTFXdkpqRjBVaGxRN1d0eGhwbXlnS05EZTZ6Nk9ndy1YNVJ5WWJIYmRrd09Qck9Cdl8tRHcwZVlrT1IweDE3Y044X3I2UnZ1SnZWRjRTT0ktSnB1QU5QN0VLMlliRklhXzlVVjZkdjNxR3duSF9GSE1YVEU3aVBGSFc5QlBGeGJJaGxjbUhOQUltTVdBMEI1ZUNjb091d28?oc=5",
-        "source": "hangar x",
-        "published_iso": "2026-12-10T23:51:40Z"
+        "title": "Aeropuertos Argentina 2000 deberá invertir US$600 millones - Diario El Norte - San Nicolás",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjJuei1DNWdGbjg1R3RlZFZLaVFvZTFnZV9qMzVINndFME8xMWJabWxIb0hHRnU5WkFuM05iUlJZYng3RGg2aWxMUTBUX1J2S09SRXlnamVabTR6YjlDNk1mM2tWWng3R0U3MDVjMldPdk5nTTNOcnlLVEJTelRsWEktUFVWcDZ6RG9ZSDUtWkI?oc=5",
+        "source": "Diario El Norte - San Nicolás",
+        "published_iso": "2026-12-16T14:04:23Z"
       },
       {
-        "title": "Aeropuertos Argentina completa la nueva terminal de Formosa y duplica su capacidad operativa - Aviacionline",
-        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZ1JTblRFT3Ficm1MZDRRYThPTmQtdXdiR0RveGl0NG1vbHZtWHMtQU1GN1hrVFZIMm5DQ1E5OFhqeUl3OEpTVDlpbHJ6WGxvTXozeHVFQml3alQ4emxqemRUZmZ1dDQwdTVqNENkZmRmMGlWOFMtZjUycnZDZ1ctU21hYU5ILUp2YmpERnh4alAwd2hOdG5uWXZONkg2b3g0Q1hHX1R6bUFsMkhnME1lWlhEbi11d1BQM01xQVJKM3FqN2R4TjNjTWlha3lFLUNnQXplelppOXZYSm9MbzdVc2xoVEJjUjRLczNQZEVoOFRLVTdfa3htT3B5cnZwSUN0OUpELU5DcGNpalg2MEFJQ19kNnVrLTZLZ1U0NW44VWxwejZWcFF0aXdJRWluazhaSTF0MlNlNkhIbC05ZjZIbGU1YUtSTTRLeXRObUtIb3FkT3lKbEE?oc=5",
-        "source": "Aviacionline",
-        "published_iso": "2026-12-10T19:21:07Z"
+        "title": "El ORSNA modificó el control de Aeropuertos Argentina 2000 - Economis",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWVPdU5sSjlfczlZU3AxS0dqSjVCMExFOFdFLTRfcVF5XzRtVDh5ZXAyODlWSENuS2JSVWxCd2NqUmg4cl9ubkI5MFpFcTBXTnVxaXRQNTdHNXJoWURxU3ZZSGVadmdLdEpVcTA4QlB4ZWQwbnNWcl9weFhTYUJYVUFwSXdjQ3BpYVJB?oc=5",
+        "source": "Economis",
+        "published_iso": "2026-12-16T13:32:17Z"
       },
       {
-        "title": "Aeropuertos Argentina amplía la plataforma comercial del Aeropuerto de San Fernando y duplica su capacidad operativa - Aviation Club Center",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXZqQzZveEZfS3NQUTBzZnNKV0x3VVRCcDdBTHpYZnlrbzAzMlNTc0pYYmpFXy1fR3JPSTlYQktsVW1xUU16MGpoWUtVdmNRdVBweUo2LUVvUlVZUXIxTWNnNnhnc2dSTWVET2VDR094NHRvdnlNMXc4ZDFZMHF5RDJ6d0VJdVB6YzdJalN0Y25YQkdfV1N0cERNYk5oY2NZR21VQVYyUEhOSi1rNnpoT1VCaFZ6OGZrNF9OUDUwWWR6emFPb2ZWeTRSSnpwblVyMV9FN0JYdUNYVVFERzVUQ0xWZ0ljaElyZ0R5QzUwZ3A?oc=5",
-        "source": "Aviation Club Center",
-        "published_iso": "2026-12-10T13:25:15Z"
+        "title": "Aeropuertos Argentina 2000 podría perder siete años de concesión si no acredita US$600 millones - LA17",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVnBHUlFaYXhLdWtVekJKODNvQnVKY21ENlRkdUExaURxWEhfQXpwbnc5ay1JVXhnTGhBeHhXY1JRVE9NTEtQWXdLZUVjN0JVYXlEektQaXNQNDJEbWUwUndOdTdFU3Iwal9Mb19JLXJ5Yk1mbnMtOEQ5VlZxSlMzdTMza1FVUGVmZkdqZlVibzRZVXVOY09UaEgyQWM5WkdfdGFMdFdxcEdVQ2xqRndkNUxmU2VmejRXYnF5LXFOb0ZfeWRjZEJ0ag?oc=5",
+        "source": "LA17",
+        "published_iso": "2026-12-16T13:09:00Z"
       },
       {
-        "title": "Vuelos de cabotaje: El ORSNA aumentó y dolarizó la tasa de uso de aeropuerto - Urgente24",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDNnMl8zNjJkQUlCajdiOXhObUVrVFZWQ21fc3FSTjRWcWVvZkV3NGNkcDM0NWZBOW83eG9uSkloVDl1LUR4N0twOEJnWkl2Nld1LUR3N09oaHRhMTJOdUFsYmlBSG5LdGhFUmFqUTVLOHNwSGdlSmx1bFZKQWprZGIwWFJ5bDdSUGxrUFl4MVhoaE5Idk5vWHotUnZTMFc4NDJpddIBqgFBVV95cUxPT1pNV1ZSQ1dSeGtBT2Ezc1d4R2N0ODFqNUdGc1VMZUY5b1hLWTliMUZGMWFiUVdkeFNJMW5LbFlzQU5UYU5ya3N5VGNVRXNqNml2RE5QN0taV2oxaWNaSldMU2xQcURnQlJEMkNPTFNuZVc0Wk1HU2dMc0I0VERCVnRfcW9HanZ4RTFLaFRPYnQ0TjJYN21uTWhvT3VMc1BlU3Z2emRRSkkxUQ?oc=5",
-        "source": "Urgente24",
-        "published_iso": "2026-12-09T12:56:00Z"
+        "title": "Aeropuertos Argentina 2000 deberá acreditar US$600 millones para mantener la concesión - Agencia Noticias Argentinas",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVHBYME9Od08wTjlKd2RKc3VHVWVEczVzTFJlYTQyUUhRcWF3Tm1tRVhBVGZLMHVrZmhFVUNSWXF1LU9tYk0xNjU2Smt3UUwxcXd3V0Z1Vmx0Yy1ESkpZWm5nQkE2bEVWVU5DNi1TZU5iWlY1Sy1TN2lLT3VWNjZvVUhmMk96cHZmYTF3OVFjeFg5bkYzM3ZuNFNsQWtBeDhPMEVuUlBYYTkyRlBMVWtBeUJOalZiRkthLWE0aWtha1MtZlJwZGpnUGotNllGTFIwb3AyTEQzTVVOUjFRVXlxaVp2UEtWYVnSAfYBQVVfeXFMTXRKSU5XempqTG1nY2N0SHhpbndoTVp4a2k5X3FQN3BxTUhMRVN5eVcycWp3b3hMck9jT2hWYWhFQkIxZ0w0RHNFdk5kWE1MNlZIY1gyS3RwZFpPdk1fUTgxY2hIcFNEdkptaGZUbndJaENKOVJhQ3Rkd2pndjFKWlpRVEdMQS1jbmRwQjJ1bzdXa1dCQW5fMVlWaGtvMC1xR2w0eU1QemRmdFBEakNQRXQzVUMyanRsSXR6d0tlaHNxZEhWeGpHTWZWaFlGTmZnU292Q1pRMUt1RFFZcC0wWlFUZWpWZFlPSk4xaS1tN2xTVS1ldEF3?oc=5",
+        "source": "Agencia Noticias Argentinas",
+        "published_iso": "2026-12-16T11:48:00Z"
       }
     ]
   }
