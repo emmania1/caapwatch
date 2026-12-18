@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-17T17:03:25Z",
+  "updated_at": "2026-12-18T16:39:07Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
     {
+      "title": "Pashinyan says Armenia's new constitution aims to ensure permanent statehood - Today.Az",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84U1dQTzFqWmE4QjhLNWxCcnlNVHgxVVhwVy1zdWdXQ3p4VVZXV1pRYUJ1OFRTOFBVcGpiRGM3QzFGR1g4aDdtZ0l2dlhQaHd0eWo2NHIxOHA?oc=5",
+      "source": "Today.Az",
+      "published_iso": "2026-12-18T11:14:00Z"
+    },
+    {
+      "title": "Pashinyan calls on citizens to vote for Armenia's new Constitution - Apa.az",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3c2Ri1XMm9ZQkZXYnA1RWtRSnlIbkJ3QTh0OHF0X1JxMDFuNC1xQnFYazBDVHkxZEJZa01vTE5FNnpoM0lNZjRoTnBneGhIRVNGVlk5Y2xtaUljbGRMS3lqSjZUUkVuR3NFMHkwSlZtcUdmekNMVVZYRjdCcWhScXJCdDEzS0ZVRzNrNUs3d29adzMtWXNNemFiQmw3MXcyeFd4cWI4OA?oc=5",
+      "source": "Apa.az",
+      "published_iso": "2026-12-18T09:14:00Z"
+    },
+    {
       "title": "The US-backed transport corridor could boost Turkey's influence at Russia and Iran's expense - DW.com",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWjRKTFpuMTdKZ21TZWZNVXgydm5vWU5vU1dGMDhxbXR1N0NlWG9zNjlpNVotSndaY09TSUJRQzB0VjFsUmxEN0kzS0RvX2VBLUhMcVpTRXYwMUpla1pqOUhHTzIyUmFUdWJwU0tXbHo1T1IxVWpwY2pqWi10RUE3eGtBdkd2VE13UExaY1c5YklPWFhoVnpyekR5cG80S2vSAZ8BQVVfeXFMTzY3emphWFBPU2JYb3UzTTJRM09jTTJSUF9BUEJfYUpZaHFSUG45ZVdoekp5OTZvQXFUUVlsZi1Tbm5lelVXTF9uV0lPSERRdmpMQ0tGZTlUMWMtYmo2UkxLUENDOXhkVVJUcGpsdUF0NGpDSEEzS05KZUx4ME1XbjJrcG45VTlIdk1xVU5jcXE4b3kxekZxaEJlNWlYanZJ?oc=5",
       "source": "DW.com",
-      "published_iso": "2026-12-17T15:31:08Z"
+      "published_iso": "2026-12-18T06:26:21Z"
     },
     {
-      "title": "Armenian PM says opposition could scuttle peace deal with Azerbaijan - Macau Business",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2xubWtHVkRFZlNiVVJSQTZseHVrRVpWZzRTVEpEYTg3bjFhUXBpazhINGVLeGgxUGJuY243amxER1pvNnlZaWhiTl9wVUVoVk5Ub0tEWFVEWmV2a2NiSEs4VEN2T2dpd3Z0a3FjUm5Pbl9haE90NHVYWmFyNmFvUFR0OUV3YWFBWmUzS21zTXJDRHhjZ09lcHFCbw?oc=5",
-      "source": "Macau Business",
-      "published_iso": "2026-12-17T14:14:46Z"
+      "title": "DW News. . Armenia, Azerbaijan, Turkey, Kazakhstan and Uzbekistan have joined TRIPP, a US-backed trade route linking Central Asia to Europe that bypasses Russia and Iran. Trump says Kazakhstan and Uzbekistan pledged over $350 million. But the route depends on an Armenia-Azerbaijan peace treaty that still has to be signed. \n#dwbusiness - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNenJrYVBpY3A3Y0VXbE9QSkxOMWdaeHlxNXRGZXNwS0t0eVYzQUlId241NER2NlMyanA5N0FoYkpQLTFGdG5HenZ1Z1Ayb2xLY1Exa0FRYmo5SkQySV8xY2JxR0NsaGFpa3BDYmhrQnoxR3ZZaFJYT1RKTW9FMDQ4SU8xY1RkNHI5QUpHcy1uUng0UDljRWRkcm41V2tseXFIQldLeGxvUk9BSnVPcnpLNkY3MndrYWlaNmw5clZsWGdGWVk4aEY0VFN6UHFfNzk4MHVqTHl6MEhaYXhIN0Y4STVB?oc=5",
+      "source": "Facebook",
+      "published_iso": "2026-12-18T05:40:05Z"
+    },
+    {
+      "title": "Lukashenko: Armenia was offered to build an oil pipeline, but Pashinyan chose war - EADaily",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUC1pdzNIUmMyTWZ4SHNzNWFvOUxrTzJjbTJUVGd1SEZMS0Jnc0c4YURpRlpJOEtKN3VKSEZzYkt4NGpuVEJ0cl8wVDExZHhERU9jVGtfSjMtY09ZQXpTUVR4X081aEJNWkcxYWtRRHh4U2s0TE9zMXZGS2d1bDJPZWtqam9yRUZDMHpwaURpOWpiM3l0RFRQSDlvTnlFQkV6N20wSXpHUFVscHhPM25lZzZuem1TNGFyb3fSAb4BQVVfeXFMTVZ4cmZYdTYwUW1LSlg2N0VneV9kOVZEVDBKSmNUdENOb3F5V0Fucjd6WTdGM2JBWUdBWnV1QTlaZm03QWIydndBQ25RZE1OMFppZ00xT2U4VmViWTVNak5pRVFvcElPbWJVTjlQXzVMSkJRU0FnQXhwWmlGVWh6dlktZGFNVGZ2b1d5bEoyREZlTWF3UGFFNHpCUjNLTTQ0RUZ5QnctcUFJaUtUbTg3Ui1hWXhfaVBXbmZJSkE4QQ?oc=5",
+      "source": "EADaily",
+      "published_iso": "2026-12-17T17:55:00Z"
     },
     {
       "title": "TRIPP declaration makes Armenia a very important part of international communication routes – Pashinyan - Public Radio of Armenia",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck1uaXlKcHVxalFzb3ZSM1VpTzV2Z3gxT0JCTTBiZmRnblF2VW5kZnBsLU41RnhleS1FWS1NWTNtZ2xkSFprNzNnSU1ZSWVtWloyTGxrVXNVZmVrTFd1eFRRWE5RWWpST0RibUJTZHp5SDRtcG05NkRoTElxTXdQbGRvNm1vOXZxMnR2OUxMb3Bkd3VVV2gwaUVuTEpKS2lQUEFTeWFGdUlVZ2g3VG04QjAwdHIxZ25xa05xYm1QZURKTVM5UFlyWnRKN2lSQU1BLVE?oc=5",
       "source": "Public Radio of Armenia",
       "published_iso": "2026-12-17T13:02:51Z"
-    },
-    {
-      "title": "TRIPP railway and strategic sections must be owned by Armenia – Pashinyan - Arka.am",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3lmRS1rNHBSSzEyT2hBWmxxT25iVHVUS2RWZG5iZldiRUVNUUVNOUM2UXR4aHU4YWptUFFsQmVJbHVtU19rbThtUmV3Und4WUJTRjFST1JUZWM3X2g1ZU5NODZGTk5XNU1sUlhqa2gxNFlUWjNGdG00eEZYd2FjZVNJQU1NWkRwR1Z5UVI4SnBjRWNiREJrenZ4Z0gxcUQ5QVpDMVVpSXY?oc=5",
-      "source": "Arka.am",
-      "published_iso": "2026-12-17T11:52:00Z"
-    },
-    {
-      "title": "Armenian opposition moves to block constitution key to Azerbaijan peace deal - Türkiye Today",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEZnU0JiQmtrcE9iZ1pGX0tMRWpTNjBoOWludDZFUWpGWU5vX0FFaHJycklVaF9CcjFjZ2s3MlMzd3RRRmswcVNna1BJTmhDQlBFVFg5OENYQUZfTGEtLW56WF9kenpYbldYM2RuaTh1eVV5N0lLUFBNTlNERHZ3MkxsM0UtNHdESzJ6U0RNX0dxSVJWbjR4NEozejVIYjRwZ01yR0JjdzhiMFdUM0VPSlZETjg0bS1uRUE5WQ?oc=5",
-      "source": "Türkiye Today",
-      "published_iso": "2026-12-17T09:12:15Z"
-    },
-    {
-      "title": "White House touts $30 billion in US deals with Armenia and Azerbaijan since 2025 - OC Media",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVc2Vl9OLU1BbG9hUERMNkZWZmJrRG5LZDRQWDBkbG5FemhmUmMtdjhlYVlpUjZPVUxlcTBOd0JPZ1ctdVVJWVdhYi1YQ3M1aVhkdkxYX3ZSRm50eldvdmd1dUVvODluX1pmZEtLYi1aMklQTG1TMGhSMURRVFpRMDRnQk5aaXZCb2F1N3ZoRGNmY3dXWWFqRG5DalA5TVhFcjFz?oc=5",
-      "source": "OC Media",
-      "published_iso": "2026-12-17T08:36:36Z"
     }
   ]
 }
