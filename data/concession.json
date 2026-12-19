@@ -1,27 +1,15 @@
 {
-  "updated_at": "2026-12-18T16:38:47Z",
+  "updated_at": "2026-12-19T15:40:33Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
       {
-        "title": "Inframerica mantém concessão do Aeroporto de Brasília até 2037 - Brasilturis",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTRFZ2JIUWdLaVYyQmlCdzRNWFQ5ZDMtUFpIRDM2bU83bVVkS0FFX2ZHVzlzd3VYLXN4OHJyTnk1dk9qMTBKaUpSeVZVbHJybWtFSnF0dlBoRERqQjdCLUlFWlpKeXd6bkxFOGFPbldtcjBHUmYtOHVZMHcwYTVENDJqLUtJa1M3MnZWamllOEVDV1JxLUE?oc=5",
-        "source": "Brasilturis",
-        "published_iso": "2026-12-18T13:35:29Z"
-      },
-      {
-        "title": "Sem concorrentes, Inframerica mantém Brasília e assume dez aeroportos regionais - Agência Transporte Moderno",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTWV4ZGtCblQtaVZWeHdxc1VCOXpqZ3QtMm1iNTJiZUp6RHhMMFBYbHJXSDBYTUdoRGRjRmYtWGE4RjJPR0M0YUhPQWdOanVsQndNYzEzYmFVeDVUQjZ2c3VaeWlLdFl3ZlNxS25LVFB4R0NGYjZuYlNRNUVwWGJlbGVwODBIbGdtbi1xdld3VGp6Y20tZXRoUHh0M0owOVpPUnFiekpYdV9vNGVMbGtPNjhJcTJZZGFWMXR4UklNVmw?oc=5",
-        "source": "Agência Transporte Moderno",
-        "published_iso": "2026-12-18T13:20:00Z"
-      },
-      {
-        "title": "Argentina Inframerica vence concessão de 11 aeroportos no Brasil com investimentos de R$2,1 bilhões - BNamericas",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQXZOZjUwNkVzVkxmY2RKZUtZaUtsV3p0bnloQ3NQRVMzeGRPSXIwYkFSamRLeVl3S2ZUMlJGQ25iczVlcVozbEpzSVJjM2pGc0VFTGo4eHBNdm95c3NhNlZvS0VYY0hHNklfczJHQnBGSVdLU2EyUVR0bThlNEd6QnNldmhiY3pydUt5SlFaSTRxaTk3YV9rTE1EUFJDbU1hOEtWcG0wb016aVNRbmtIRkppcWIwckJIWDI1czhVdkc4MFlMQXNJbFZvQzRWUFB1R1E?oc=5",
-        "source": "BNamericas",
-        "published_iso": "2026-12-18T11:47:34Z"
+        "title": "Após leilão, concessão que inclui Aeroporto de Dourados passará por habilitação antes de homologação - Dourados News",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbzZwd0EzdDRXWnp0SkswX1ROcVE2UU5NSXBYWHhUYVpSZUhmaXpwUE5xUjBLWGw0d3VNY0p5cWhGaDlRczJuQnNGczJDNVJEdVA4SFZhM3kzZDFiNGZVVnYwakpqbWJYU0M2ZWdjcGJnU0NnVERheW0yVUxhY1B4MUh1RkFVVXI2Mm9mOEZXSU5uSUY0bW9BVmR1RVNGM2tGM0ZuY3Z2VWNUcGx2ckM2S3lCOWN4Y3BDa3M3U3RfcjFXWWp3S28tMEk3U0k1TlltaXFKWWl2SWVlSDlDMmZkazZ5cWQzeG5ycXZKcw?oc=5",
+        "source": "Dourados News",
+        "published_iso": "2026-12-19T12:45:00Z"
       },
       {
         "title": "Aeroporto de Brasília e dez aeroportos regionais são arrematados com ágio de 486% em leilão da Anac - Governo Federal",
@@ -30,10 +18,22 @@
         "published_iso": "2026-12-18T07:17:00Z"
       },
       {
-        "title": "Aeroporto Regional de Bonito integra concessão que prevê R$ 2,1 bilhões em investimentos - Prefeitura Municipal de Bonito - MS",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOUpRajZqajZGZmxTMzdSTzBGY1g4RF9GVHl6ZURtMGlqem12aVh4cUJKVXhXWVhST1JXVHlQWVFWLU81YkVDbkgwdzFjSWNHNXl1WHFfVlBvaXZPclhrVWlJWXY0N3MtSE01Mm83N0lkWlBoXzhuaXplaFk2SUpTQUNtTHdwbjc0VkFkTDloeTdCQzBpSG1GZHZMMkw5Z0hjQXM5Q0Y1VVl2RHE5anNvSXlTcWNNY3FvY3JPUVA0NVRsbzRLMnc?oc=5",
-        "source": "Prefeitura Municipal de Bonito - MS",
-        "published_iso": "2026-12-17T22:56:28Z"
+        "title": "Sem disputa, mas com ágio de sobra, Inframerica mantém aeroporto de Brasília - NeoFeed",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPem1OcmQtMkRvUTgyNTc2RDFFWUw0Vmdpb3V2d1I5dVRRR0h4bjVnbDhlb0lYck1zOEE0cy1YVlJPNTdEQkF0UUxkTEZXcnhWakpfWF9tLUp6OWZXWk9kMmdKQ1ZqY01uaEJyTGY1MVVoN2syTDY1RzBOUU90QmNHbWU0aDhCOHRqcDNST3YzcEdBeVpGOE1zRzJYMEdxYTlFMmZZVGRxSzRxT0U?oc=5",
+        "source": "NeoFeed",
+        "published_iso": "2026-12-17T21:35:00Z"
+      },
+      {
+        "title": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília - G1",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWXBhQW1FenRzZEd1cXdub3UzSU45cENxYVJfY1hfamlZWmV5b0Vfd1MtLWxkWnpZZHhwYldGdkhORnZwTk1rRWtpeVdJT0tjZHhPa0hiWk04Ykc3dTNkRXJqV2dCTy13akR5ZFpxWkJQNkVvWlRsNTBvRW5xNHp1OHlkSHJLNWRRamdOUGhoLUYwelJwQlE3ZnlZT1hYZlNvNllVd1VuZV9SZXQ5T0xCSW9XN3dzdXpWRGN6RGhSZTdOUlhPYkdoOXVMdmI4SEtRM0QtUVU5S0liX0x4bS0wakJfaGs5anN10gH3AUFVX3lxTE9QUWl1UHRzZGFVcEpYQjBIVVAtUkpjTjRBR1pvMnlXMkZBNjY0TEI3OHNsVm1ZT0VPS19pUndvZGtwTGdyWERXYlBackRlcjZoei14UDdYcVNnYXFJd3Q5TmJPZ21WZmlXaUQ5V0NHODltX0wyQ2lrTDc0WGVDb2pXMFE2SFR2VU1fczVzQmFKR0t0TmZRMi10b3pXb3JibUo1dFZjaWFZaTRaall5X3d2YlhIRk9PT0E4LXh3SGdfdVJpNjcxcW1fb2NJQ1M2TFZrR2tod2lDOExCQTlHeGJkbGJzY3A5UVR2SmhRQ0ZkaU05ek9yeE0?oc=5",
+        "source": "G1",
+        "published_iso": "2026-12-17T21:10:21Z"
+      },
+      {
+        "title": "Inframerica renova concessão do aeroporto de Brasília e prevê novo píer internacional - Panrotas",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaWFTbDhZZUwzem1EdmUzTzZTM1dHUW9fNGRDYVkyOXRQTFVxMjlMd3ZHbnJzekx5UEk0Q0xPUDVibXItOTZvYzd5OU5YdHhOSkxGR0tWLXN3dkw2V3F1bnpwRGV5c0FRNXVMT2JyeFdXenJ0cjhnemlpUXFUX0l6aHdPSTd2VE5oTUFPMm5sZXg1cE1hOVNVWHVWS0ZET1ZPVVFRM0VybkhGN25IY1FTUEV4Y3JSdFBwZFpMN2otckxvdk9kQkdxM3B4azJyM2RyR1VNN3NOVFRSOGgyQ3lwMXNKWnllbGM?oc=5",
+        "source": "Panrotas",
+        "published_iso": "2026-12-17T20:04:00Z"
       }
     ],
     "aa2000": [
@@ -42,12 +42,6 @@
         "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM29UQ2czbUtSMVhsX1BhUzVON3BPRm40bzdYbnlOQ1lVZ0s5dGduckNvQjlGbGFzajFUaC1CUWJoUGI1cnFNMURTUnRBbUlQT3lHc281M2drNGZmMHNMOHAyX2MtZExRY2FGajIxRHUyeHg5T0VwNVkzU0dzZE94UTU2bjNLbUhCWWRQcVdsODloSmJDWmtkV1NaTi0wRWw4MjZpNlVtWjlzUkU1UFI5b0gzS09Gb2ZLT2ZtZE1xMTZYRHFaTWNHRXZxMl83LS1oZWpZeU9sTXptOU4zUFVVX093ZUJ3b1Nrc0FXakRtXzLSAfYBQVVfeXFMUFotRzQzdnVuQUZFYmNpU1NNRTJkbHk2cGdmUFNVZkNwY2xDdWhWTzM5U2QzRVhtR1hUdkJid2xLQnZaWkxtdDZ1THJoS2l3RXdlYW9IYUVwVzVqUktMLXJVeTB3aDRvWnZkTkt6MXdUTTYtVzJ4N0pkMHdKUWlwQ0VqVE5ubzJRd2RCb0VZOTY5OHFmdWlrd1dHWWpqSXEyMDMzZFpES1RhcHp0TWNwTGptcTRsYkpvd19iNkhUSF9ESDd2dUtqYnMyaGdzbFB0S3hnS3hDLTNSVjRra0pyc3MyRGdFbzhfX1dPa1BIdkk3Zm1GVXBB?oc=5",
         "source": "Cadena 3 Argentina",
         "published_iso": "2026-12-17T23:58:21Z"
-      },
-      {
-        "title": "La argentina Corporación América Airports se queda con el 100% del aeropuerto de Brasilia - Aviacionline",
-        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQU2lMZVNnYWtWeWFrbDdBTXVKQ2drY3FzdVgzeG94LWVGWm9sdUZaazNmaFZYUVhHV1R0UGhqNE0tcmNfQi1vWUNPbDVqc09rcVhMaHlQby1FYUtYM2xlNEZuMlRlc1ZfMl9jVTh6cm5sV2V1a19mNnNhTlpTU0hUc21LUWRzbjlLV2dYMC1PVWJqcFFmMlVPVVVDQVRabkQzRjNWaUhaSE9zQnBJSWQ3QXFTUkRLeVpUTFBYVk9QbWhYUTJNWVNNUkpHY0JfTlhUdVowaFo4X25YWU9HYV9maElkczZ0NmhpRDZtQ0Z4TGhDdHM5ZGJFQkMzMFozUmZoQVRxWXl0UHlFckgySWNGYllWajE0MFlOLXFXNnIyZVV3bGRBQ3VwaUt4VExkZ3ZKalVIMmpqcjBZWjBGMkxuYzZhcFh0TjR4TlUxUGctMA?oc=5",
-        "source": "Aviacionline",
-        "published_iso": "2026-12-17T23:22:16Z"
       },
       {
         "title": "Corporación América Airports compró el 100% del aeropuerto de Brasilia y sumó otros 10 aeropuertos en Brasil - El Cronista",
@@ -66,6 +60,12 @@
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjJuei1DNWdGbjg1R3RlZFZLaVFvZTFnZV9qMzVINndFME8xMWJabWxIb0hHRnU5WkFuM05iUlJZYng3RGg2aWxMUTBUX1J2S09SRXlnamVabTR6YjlDNk1mM2tWWng3R0U3MDVjMldPdk5nTTNOcnlLVEJTelRsWEktUFVWcDZ6RG9ZSDUtWkI?oc=5",
         "source": "Diario El Norte - San Nicolás",
         "published_iso": "2026-12-16T14:04:23Z"
+      },
+      {
+        "title": "El CEO de Aeropuertos Argentina destacó el potencial turístico de Misiones y la necesidad de ampliar la conectividad - Canal Doce Misiones",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmZ1RUWndXSWFDMXYzNGJKbHRPVEM3S2x2MHd0NW5YX3pCaGx6YWpjN3ZnMjZ0Y0dJTzNfVmdheExKLW54OGJ3N2ZXRFRtaFI3R05DX2pJNUhrTUM1YlRwR3lzWUt6dWFlYWc3eTNHTUZWTXZNbllPZkxtbWdSdw?oc=5",
+        "source": "Canal Doce Misiones",
+        "published_iso": "2026-12-16T14:00:00Z"
       }
     ]
   }
