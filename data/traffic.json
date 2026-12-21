@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-10-27T16:11:10Z",
+  "updated_at": "2026-12-21T20:02:38Z",
   "status": "ok",
   "source": "SEC EDGAR 6-K EX-99.1 (CIK 1717393)",
-  "source_url": "https://www.sec.gov/Archives/edgar/data/1717393/000110465926116442/tm2627686d1_ex99-1.htm",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1717393/000110465926139277/tm2632397d1_ex99-1.htm",
   "period": {
-    "label": "September 2026",
-    "month": 9,
+    "label": "November 2026",
+    "month": 11,
     "year": 2026,
-    "current_col": "Sep'26",
-    "prior_col": "Sep'25",
+    "current_col": "Nov'26",
+    "prior_col": "Nov'25",
     "has_ytd": true
   },
   "units": "thousands",
   "headline": {
     "metric": "International Passengers",
-    "current": 3185.0,
-    "prior": 2971.0,
-    "yoy_pct": 7.2,
-    "ytd_current": 27796.0,
-    "ytd_prior": 25643.0,
-    "ytd_yoy_pct": 8.4
+    "current": 2590.0,
+    "prior": 2645.0,
+    "yoy_pct": -2.1,
+    "ytd_current": 33505.0,
+    "ytd_prior": 31283.0,
+    "ytd_yoy_pct": 7.1
   },
   "secondary": {
     "metric": "Domestic Passengers",
-    "current": 3704.0,
-    "prior": 3743.0,
-    "yoy_pct": -1.0,
-    "ytd_current": 31289.0,
-    "ytd_prior": 32763.0,
+    "current": 3631.0,
+    "prior": 3824.0,
+    "yoy_pct": -5.0,
+    "ytd_current": 38704.0,
+    "ytd_prior": 40512.0,
     "ytd_yoy_pct": -4.5
   },
   "total": {
-    "current": 7678.0,
-    "prior": 7424.0,
-    "yoy_pct": 3.4,
-    "ytd_current": 65973.0,
-    "ytd_prior": 64369.0,
-    "ytd_yoy_pct": 2.5
+    "current": 7026.0,
+    "prior": 7138.0,
+    "yoy_pct": -1.6,
+    "ytd_current": 80731.0,
+    "ytd_prior": 79136.0,
+    "ytd_yoy_pct": 2.0
   },
   "by_type": [
     {
       "name": "Domestic",
-      "current": 3704.0,
-      "prior": 3743.0,
-      "yoy_pct": -1.0,
-      "ytd_current": 31289.0,
-      "ytd_prior": 32763.0,
+      "current": 3631.0,
+      "prior": 3824.0,
+      "yoy_pct": -5.0,
+      "ytd_current": 38704.0,
+      "ytd_prior": 40512.0,
       "ytd_yoy_pct": -4.5
     },
     {
       "name": "International",
-      "current": 3185.0,
-      "prior": 2971.0,
-      "yoy_pct": 7.2,
-      "ytd_current": 27796.0,
-      "ytd_prior": 25643.0,
-      "ytd_yoy_pct": 8.4
+      "current": 2590.0,
+      "prior": 2645.0,
+      "yoy_pct": -2.1,
+      "ytd_current": 33505.0,
+      "ytd_prior": 31283.0,
+      "ytd_yoy_pct": 7.1
     },
     {
       "name": "Transit",
-      "current": 789.0,
-      "prior": 710.0,
-      "yoy_pct": 11.1,
-      "ytd_current": 6888.0,
-      "ytd_prior": 5963.0,
-      "ytd_yoy_pct": 15.5
+      "current": 805.0,
+      "prior": 669.0,
+      "yoy_pct": 20.4,
+      "ytd_current": 8522.0,
+      "ytd_prior": 7342.0,
+      "ytd_yoy_pct": 16.1
     }
   ],
   "by_country": [
     {
       "name": "Argentina",
-      "current": 3938.0,
-      "prior": 3872.0,
-      "yoy_pct": 1.7,
-      "ytd_current": 34624.0,
-      "ytd_prior": 34935.0,
-      "ytd_yoy_pct": -0.9
+      "current": 3821.0,
+      "prior": 4075.0,
+      "yoy_pct": -6.2,
+      "ytd_current": 42457.0,
+      "ytd_prior": 43040.0,
+      "ytd_yoy_pct": -1.4
     },
     {
       "name": "Brazil",
-      "current": 1441.0,
-      "prior": 1466.0,
-      "yoy_pct": -1.7,
-      "ytd_current": 12931.0,
-      "ytd_prior": 12210.0,
-      "ytd_yoy_pct": 5.9
+      "current": 1550.0,
+      "prior": 1444.0,
+      "yoy_pct": 7.3,
+      "ytd_current": 16017.0,
+      "ytd_prior": 15187.0,
+      "ytd_yoy_pct": 5.5
     },
     {
       "name": "Italy",
-      "current": 1072.0,
-      "prior": 993.0,
-      "yoy_pct": 8.0,
-      "ytd_current": 8079.0,
-      "ytd_prior": 7647.0,
-      "ytd_yoy_pct": 5.7
+      "current": 596.0,
+      "prior": 612.0,
+      "yoy_pct": -2.6,
+      "ytd_current": 9627.0,
+      "ytd_prior": 9190.0,
+      "ytd_yoy_pct": 4.8
     },
     {
       "name": "Armenia",
-      "current": 656.0,
-      "prior": 553.0,
-      "yoy_pct": 18.7,
-      "ytd_current": 4914.0,
-      "ytd_prior": 4336.0,
-      "ytd_yoy_pct": 13.3
+      "current": 465.0,
+      "prior": 427.0,
+      "yoy_pct": 9.0,
+      "ytd_current": 6017.0,
+      "ytd_prior": 5308.0,
+      "ytd_yoy_pct": 13.4
     },
     {
       "name": "Ecuador",
-      "current": 380.0,
-      "prior": 357.0,
-      "yoy_pct": 6.4,
-      "ytd_current": 3662.0,
-      "ytd_prior": 3534.0,
-      "ytd_yoy_pct": 3.6
+      "current": 383.0,
+      "prior": 391.0,
+      "yoy_pct": -1.9,
+      "ytd_current": 4443.0,
+      "ytd_prior": 4317.0,
+      "ytd_yoy_pct": 2.9
     },
     {
       "name": "Uruguay",
-      "current": 191.0,
-      "prior": 184.0,
-      "yoy_pct": 4.3,
-      "ytd_current": 1763.0,
-      "ytd_prior": 1708.0,
-      "ytd_yoy_pct": 3.2
+      "current": 210.0,
+      "prior": 190.0,
+      "yoy_pct": 10.6,
+      "ytd_current": 2170.0,
+      "ytd_prior": 2094.0,
+      "ytd_yoy_pct": 3.6
     }
   ],
   "intl_by_market": {

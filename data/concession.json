@@ -1,14 +1,26 @@
 {
-  "updated_at": "2026-12-20T15:56:47Z",
+  "updated_at": "2026-12-21T20:07:41Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
       {
-        "title": "Aeroporto de Brasília e dez aeroportos regionais são arrematados com ágio de 486% em leilão da Anac - Governo Federal",
+        "title": "Aeroporto de Brasília incorpora dez terminais regionais após leilão com ágio de 486% - Pontos pra Voar",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSHVTNVFodXA2VHFvWV9MVFVfeXRnZ18tTkZUTmpaVGVhS3hTNWMwaUVrV2l5djBiTjIxcXFWQkp0QV80YXN0SmxtVV9lbFFSUlBZYUFRMUpIWlhKZDBrZVhuNkFyZ19aNVU3UzJPekFFY0dPTThVVUIyNklaUnRJNmI2WFotWWF3SXdfM25vaXFMcFYyekJTcTB3bFg5eG5ZbTYtM1hqZzV5cWttZVJF?oc=5",
+        "source": "Pontos pra Voar",
+        "published_iso": "2026-12-21T17:30:41Z"
+      },
+      {
+        "title": "Inframerica vence leilão do Aeroporto de Brasília e mais três em Mato Grosso - Sapicuá",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbzIwSFhaRkZLeTM1YTN3cG1EWkdmRC1QUjdpOHlpWENlVjdrWVd4elEwb1kxU0Y5VnhfQWZLV3ZNbHZ6cHlNellpaHE3NVAtaW9DMUlyZXVMR01BY25aMk9HbXR0Z3NZaUUzUlllSnRPZjA4QWIyd3JtME8tV0UxQTlRMldFMFV0ZVBOQWJFR2JxQlIzSFVaQ2toWDBHa3BoUEdacXZR?oc=5",
+        "source": "Sapicuá",
+        "published_iso": "2026-12-21T06:02:07Z"
+      },
+      {
+        "title": "Aeroporto de Brasília e dez aeroportos regionais são arrematados com ágio de 486% em leilão da Anac - GOV.BR",
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTElHdWhLdFhZNXd2OVhoSTdlbUNyanlWM21WdzEyVGkyWk1kbXF4bGItYmd2Z3E4RmtkS1FpMFZrVnlmZWdhZXNwYU1ySHJDYXU4TkU3NWNsRzJBRnFhT2VwNUVxaThhQUR6RUVWV2ZWVDJLWUVNcENYN3JLQXhIUllPYk9WemNmcnVCYlJDMEhBMjJiVnhUaEx6d3U5NUs4VzRRQk1fMk1RRTdGSlBNd0FDT1FYWFplWkZoaUd0Q3JCcmVjM3pOdVgwak43RTNXOFdIQWttX1JaUQ?oc=5",
-        "source": "Governo Federal",
+        "source": "GOV.BR",
         "published_iso": "2026-12-18T07:17:00Z"
       },
       {
@@ -18,22 +30,10 @@
         "published_iso": "2026-12-17T21:10:21Z"
       },
       {
-        "title": "Inframerica renova concessão do Aeroporto de Brasília e assume terminais regionais - jornaldearuja.com",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTE5pb0t6eUI3Rk1jZXQwbHpOME1rNGo0ZDhPMnREcEotemVnYTVuSi0wVUZYdVpLMU9BWDE0SlVjTlZZRWw5WXBkdTVLMTlUcU52NWt1ZkhNbFhqbDFtY0VEN1JYMGxDdC1sdzJmOHB2RjFvX3htMXFvVjlmYlhxbnRSOE1ydHVxNG1xOU1sQWh0ZTBVUVRYckpReV9BQmlpRkdYZkcxelY1a1hkb2c?oc=5",
-        "source": "jornaldearuja.com",
-        "published_iso": "2026-12-17T20:52:13Z"
-      },
-      {
         "title": "Inframerica renova concessão do aeroporto de Brasília e prevê novo píer internacional - Panrotas",
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaWFTbDhZZUwzem1EdmUzTzZTM1dHUW9fNGRDYVkyOXRQTFVxMjlMd3ZHbnJzekx5UEk0Q0xPUDVibXItOTZvYzd5OU5YdHhOSkxGR0tWLXN3dkw2V3F1bnpwRGV5c0FRNXVMT2JyeFdXenJ0cjhnemlpUXFUX0l6aHdPSTd2VE5oTUFPMm5sZXg1cE1hOVNVWHVWS0ZET1ZPVVFRM0VybkhGN25IY1FTUEV4Y3JSdFBwZFpMN2otckxvdk9kQkdxM3B4azJyM2RyR1VNN3NOVFRSOGgyQ3lwMXNKWnllbGM?oc=5",
         "source": "Panrotas",
         "published_iso": "2026-12-17T20:04:00Z"
-      },
-      {
-        "title": "Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes - Agência Brasil",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMUFOdzdCbDBBbEpYUUlSTWgzenhBVEJ1QVpLcTJlcXRFZjhPam5FbnJZclp4Sm1NNGxpYzZjVnpnV0x0bVQwRkNzTkRvejhBUTBneDZYUEZLMXdlY0xPTXIyS2VxQjRFaE1mZUlZWTc3aGdLVFhIN2NHeUZkU2tjcTY2NGFiVDVBUnBJSEFyRU9QTGZEVmR2Z1UxYzBPcUMzdGVjZ04wRWVUVWhqTVlhejJkR3B2ZVhCQmZkWExJRW1vcjQ?oc=5",
-        "source": "Agência Brasil",
-        "published_iso": "2026-12-17T20:00:00Z"
       }
     ],
     "aa2000": [

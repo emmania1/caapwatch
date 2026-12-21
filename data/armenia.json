@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-20T15:57:08Z",
+  "updated_at": "2026-12-21T20:08:01Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
+    {
+      "title": "Armenia Football Federation holds elections for new President - Public Radio of Armenia",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmFXalh2TnNCeVRrUjdxTHVfLUhHTnJwelQ5YzZrV1hjSFhVeVpka0FaNjhIbkVma1JnVmtqbTBCQWVMQUl6eHFYTkFWQXpFOUZELVpEd0N1U2xlZ1NLYmFZYURWaFdoSUVuZThBZHI1U28td3YyekxqamFOVDNuUm1SdThGV2F4cTVqZnBiYUd3eDhGS1p6QjNzZEs?oc=5",
+      "source": "Public Radio of Armenia",
+      "published_iso": "2026-12-21T09:59:39Z"
+    },
+    {
+      "title": "Lukashenka says Belarus will work to keep Armenia in Russia-led EAEU - OC Media",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLU5RcDVmaHdPb01Bak43TTR6VUlIZjB4WU5VZVlXVmpCOV9NMjRZcjhsZWw0blNueEZFMFUzRGtJSWxtS1pPekdIMkIwWmY5SU9XaklKYzhWN1hVMkx3di11RFFNV3gxeTl0a0VEaUFaX1VzUEV1aDNGeW1aLUsxTkI4TEt3UWJEVkdmRFM2NzZYaUVf?oc=5",
+      "source": "OC Media",
+      "published_iso": "2026-12-18T08:47:24Z"
+    },
     {
       "title": "DW News. . Armenia, Azerbaijan, Turkey, Kazakhstan and Uzbekistan have joined TRIPP, a US-backed trade route linking Central Asia to Europe that bypasses Russia and Iran. Trump says Kazakhstan and Uzbekistan pledged over $350 million. But the route depends on an Armenia-Azerbaijan peace treaty that still has to be signed. \n#dwbusiness - Facebook",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNenJrYVBpY3A3Y0VXbE9QSkxOMWdaeHlxNXRGZXNwS0t0eVYzQUlId241NER2NlMyanA5N0FoYkpQLTFGdG5HenZ1Z1Ayb2xLY1Exa0FRYmo5SkQySV8xY2JxR0NsaGFpa3BDYmhrQnoxR3ZZaFJYT1RKTW9FMDQ4SU8xY1RkNHI5QUpHcy1uUng0UDljRWRkcm41V2tseXFIQldLeGxvUk9BSnVPcnpLNkY3MndrYWlaNmw5clZsWGdGWVk4aEY0VFN6UHFfNzk4MHVqTHl6MEhaYXhIN0Y4STVB?oc=5",
@@ -17,28 +29,16 @@
       "published_iso": "2026-12-17T21:26:54Z"
     },
     {
-      "title": "TRIPP declaration makes Armenia a very important part of international communication routes – Pashinyan - Public Radio of Armenia",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck1uaXlKcHVxalFzb3ZSM1VpTzV2Z3gxT0JCTTBiZmRnblF2VW5kZnBsLU41RnhleS1FWS1NWTNtZ2xkSFprNzNnSU1ZSWVtWloyTGxrVXNVZmVrTFd1eFRRWE5RWWpST0RibUJTZHp5SDRtcG05NkRoTElxTXdQbGRvNm1vOXZxMnR2OUxMb3Bkd3VVV2gwaUVuTEpKS2lQUEFTeWFGdUlVZ2g3VG04QjAwdHIxZ25xa05xYm1QZURKTVM5UFlyWnRKN2lSQU1BLVE?oc=5",
-      "source": "Public Radio of Armenia",
-      "published_iso": "2026-12-17T13:02:51Z"
-    },
-    {
       "title": "Armenian opposition moves to block constitution key to Azerbaijan peace deal - Türkiye Today",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEZnU0JiQmtrcE9iZ1pGX0tMRWpTNjBoOWludDZFUWpGWU5vX0FFaHJycklVaF9CcjFjZ2s3MlMzd3RRRmswcVNna1BJTmhDQlBFVFg5OENYQUZfTGEtLW56WF9kenpYbldYM2RuaTh1eVV5N0lLUFBNTlNERHZ3MkxsM0UtNHdESzJ6U0RNX0dxSVJWbjR4NEozejVIYjRwZ01yR0JjdzhiMFdUM0VPSlZETjg0bS1uRUE5WQ?oc=5",
       "source": "Türkiye Today",
       "published_iso": "2026-12-17T09:12:15Z"
     },
     {
-      "title": "Armenian opposition vows to block draft constitution key to Azerbaijan peace deal - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3dJR0xVdV84SngyM1ZvdWlDV0J2TjZXa25JUS1vOEdpTC1GbF9JVzdEYzV1YURENUU4TjVoeXRqeW9JQU5RcXI1WHI0RUJzVnhWeEtodWNrSUlYQm02ZkV5Uk44VnhjTW1kalZlc2dYVi1venYtckUyM01ENGJHOUQyd2k0R29vYVYzOHRJbE1WN3JCN3VjTTJGd3BvbDA5TTZZbHFzdUVTWnJVR01hOGtqZkk2WEMwbi1oRWc1S1FLWENscXdoaXJtNA?oc=5",
-      "source": "Reuters",
-      "published_iso": "2026-12-17T08:07:04Z"
-    },
-    {
-      "title": "US, Armenia, Azerbaijan, Türkiye, Kazakhstan and Uzbekistan sign declaration on TRIPP transit corridor - Georgia Today",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSG03TnRYN3hQQlZzaWROYkx4VWZrY0xyVmNQZFM1Y1ZfcDgtQUgzU1haUV9mSlhYaDdCT3IzZHNadnFTQnFqdzNZR1JsaDJYbXMwYTFaWW5jUFMtdXZONGVub29nUndadmZFQVIwYXJMQmRQNnY1T1FxT3RpM2wtMXZRYWtaNFp3M2NVN1BWUDhCaEN0R1RrNU8xSDZRcnRmOHFwN2NjUnFzVEtBNy1fWWxrc2RIYzRrelJoQXlYZng?oc=5",
-      "source": "Georgia Today",
-      "published_iso": "2026-12-17T07:42:41Z"
+      "title": "White House touts $30 billion in US deals with Armenia and Azerbaijan since 2025 - OC Media",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVc2Vl9OLU1BbG9hUERMNkZWZmJrRG5LZDRQWDBkbG5FemhmUmMtdjhlYVlpUjZPVUxlcTBOd0JPZ1ctdVVJWVdhYi1YQ3M1aVhkdkxYX3ZSRm50eldvdmd1dUVvODluX1pmZEtLYi1aMklQTG1TMGhSMURRVFpRMDRnQk5aaXZCb2F1N3ZoRGNmY3dXWWFqRG5DalA5TVhFcjFz?oc=5",
+      "source": "OC Media",
+      "published_iso": "2026-12-17T08:36:36Z"
     }
   ]
 }
