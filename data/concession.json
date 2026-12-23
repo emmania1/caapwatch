@@ -1,10 +1,22 @@
 {
-  "updated_at": "2026-12-22T17:50:20Z",
+  "updated_at": "2026-12-23T17:43:34Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
+      {
+        "title": "Inframerica mantém Aeroporto de Brasília e assume dez terminais regionais com R$ 2,1 bi - Brasil Inovador",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXFfZzZQWE5LY1NqM1N1bmJxRXJ4VmVHdHJjR2NIQkptejY4bGc3OHB2TDNhQTRZSHBPc2Vtc2tEZHluZ1NTV3dORmxFUWVLS2hBVXBkQ2hJMHRKMERJQUFfdVRDTFpGNERGUGU2Q0g1YVlfNTJieHN5OVN4Q2lWQjJ2akJ6d1BsSWtCRndZTmV1U0g0c2ZxNTVDX0lrczEwcnNjRnVFck1nUWU4ZUo2eXA5MkExMlk?oc=5",
+        "source": "Brasil Inovador",
+        "published_iso": "2026-12-23T17:24:31Z"
+      },
+      {
+        "title": "Inframerica mantém concessão do Aeroporto de Brasília após leilão de repactuação - Revista O Empreiteiro",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGl0NzNoYzQybDZMV0RpbnAwNS00MU5DcXZCQ2poZWtFbkg4UldnWkZicEozNUdqcnZNWjE2QWgtLXJuUXFPbVE5NGgwTE9ScEhqNC1MU0NORDJEQ294aFhqc3Buc3Q5enl4aUx3VDVQS1lIalI2YlBrSjRHVDBlMzVBNVRGbEFWN3Z1UkhkQkVuNDFXUkdGTXc1alNTLW5wSC1qdlgwU1dpZw?oc=5",
+        "source": "Revista O Empreiteiro",
+        "published_iso": "2026-12-23T12:01:00Z"
+      },
       {
         "title": "Inframerica S.A vence leilão do Aeroporto de Brasília e leva mais dez aeroportos regionais - Tecnologística",
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ3BfZkduMGFoT3ZFaUtydTk3ZzdGR2dYZkFlWURxNDc0OXM4UjNhT2hNTVRBSWROS0JFRlMzVlJWR1l4M2RRb1dKQVFYOElvYW9MNjlxelhlZ05aN1hvS0hIZldLRW1YSFdCNkd2Y3owTGZRVjN6aThBcFlSdDVEc09PSjhJZXZYZnZELWduWlY1MWxoT3NqdVV0ZDEyeDRNb3piMDBzWDgxN2xjS0o2QzEtVGJGQmlCLUx2dXRhcS1FckhoZFlmbVhoNjN0V0pYUTBxeTdXV0VEVWJzNmVGeHJtOF9wTjJwY01lX1FB?oc=5",
@@ -22,38 +34,26 @@
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTElHdWhLdFhZNXd2OVhoSTdlbUNyanlWM21WdzEyVGkyWk1kbXF4bGItYmd2Z3E4RmtkS1FpMFZrVnlmZWdhZXNwYU1ySHJDYXU4TkU3NWNsRzJBRnFhT2VwNUVxaThhQUR6RUVWV2ZWVDJLWUVNcENYN3JLQXhIUllPYk9WemNmcnVCYlJDMEhBMjJiVnhUaEx6d3U5NUs4VzRRQk1fMk1RRTdGSlBNd0FDT1FYWFplWkZoaUd0Q3JCcmVjM3pOdVgwak43RTNXOFdIQWttX1JaUQ?oc=5",
         "source": "Governo Federal",
         "published_iso": "2026-12-18T07:17:00Z"
-      },
-      {
-        "title": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília - G1",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWXBhQW1FenRzZEd1cXdub3UzSU45cENxYVJfY1hfamlZWmV5b0Vfd1MtLWxkWnpZZHhwYldGdkhORnZwTk1rRWtpeVdJT0tjZHhPa0hiWk04Ykc3dTNkRXJqV2dCTy13akR5ZFpxWkJQNkVvWlRsNTBvRW5xNHp1OHlkSHJLNWRRamdOUGhoLUYwelJwQlE3ZnlZT1hYZlNvNllVd1VuZV9SZXQ5T0xCSW9XN3dzdXpWRGN6RGhSZTdOUlhPYkdoOXVMdmI4SEtRM0QtUVU5S0liX0x4bS0wakJfaGs5anN10gH3AUFVX3lxTE9QUWl1UHRzZGFVcEpYQjBIVVAtUkpjTjRBR1pvMnlXMkZBNjY0TEI3OHNsVm1ZT0VPS19pUndvZGtwTGdyWERXYlBackRlcjZoei14UDdYcVNnYXFJd3Q5TmJPZ21WZmlXaUQ5V0NHODltX0wyQ2lrTDc0WGVDb2pXMFE2SFR2VU1fczVzQmFKR0t0TmZRMi10b3pXb3JibUo1dFZjaWFZaTRaall5X3d2YlhIRk9PT0E4LXh3SGdfdVJpNjcxcW1fb2NJQ1M2TFZrR2tod2lDOExCQTlHeGJkbGJzY3A5UVR2SmhRQ0ZkaU05ek9yeE0?oc=5",
-        "source": "G1",
-        "published_iso": "2026-12-17T21:10:21Z"
-      },
-      {
-        "title": "Inframerica renova concessão do aeroporto de Brasília e prevê novo píer internacional - Panrotas",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaWFTbDhZZUwzem1EdmUzTzZTM1dHUW9fNGRDYVkyOXRQTFVxMjlMd3ZHbnJzekx5UEk0Q0xPUDVibXItOTZvYzd5OU5YdHhOSkxGR0tWLXN3dkw2V3F1bnpwRGV5c0FRNXVMT2JyeFdXenJ0cjhnemlpUXFUX0l6aHdPSTd2VE5oTUFPMm5sZXg1cE1hOVNVWHVWS0ZET1ZPVVFRM0VybkhGN25IY1FTUEV4Y3JSdFBwZFpMN2otckxvdk9kQkdxM3B4azJyM2RyR1VNN3NOVFRSOGgyQ3lwMXNKWnllbGM?oc=5",
-        "source": "Panrotas",
-        "published_iso": "2026-12-17T20:04:00Z"
       }
     ],
     "aa2000": [
       {
-        "title": "Corporación América Airports tomó el control total de Brasilia y sumó otros 10 aeropuertos en Brasil - Cadena 3 Argentina",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM29UQ2czbUtSMVhsX1BhUzVON3BPRm40bzdYbnlOQ1lVZ0s5dGduckNvQjlGbGFzajFUaC1CUWJoUGI1cnFNMURTUnRBbUlQT3lHc281M2drNGZmMHNMOHAyX2MtZExRY2FGajIxRHUyeHg5T0VwNVkzU0dzZE94UTU2bjNLbUhCWWRQcVdsODloSmJDWmtkV1NaTi0wRWw4MjZpNlVtWjlzUkU1UFI5b0gzS09Gb2ZLT2ZtZE1xMTZYRHFaTWNHRXZxMl83LS1oZWpZeU9sTXptOU4zUFVVX093ZUJ3b1Nrc0FXakRtXzLSAfYBQVVfeXFMUFotRzQzdnVuQUZFYmNpU1NNRTJkbHk2cGdmUFNVZkNwY2xDdWhWTzM5U2QzRVhtR1hUdkJid2xLQnZaWkxtdDZ1THJoS2l3RXdlYW9IYUVwVzVqUktMLXJVeTB3aDRvWnZkTkt6MXdUTTYtVzJ4N0pkMHdKUWlwQ0VqVE5ubzJRd2RCb0VZOTY5OHFmdWlrd1dHWWpqSXEyMDMzZFpES1RhcHp0TWNwTGptcTRsYkpvd19iNkhUSF9ESDd2dUtqYnMyaGdzbFB0S3hnS3hDLTNSVjRra0pyc3MyRGdFbzhfX1dPa1BIdkk3Zm1GVXBB?oc=5",
-        "source": "Cadena 3 Argentina",
-        "published_iso": "2026-12-17T23:58:21Z"
+        "title": "Aeropuertos Argentina finalizó las obras en las pistas de Ezeiza - Ladevi",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObU1HVTl0VnlsVU5QMzhSc0gycXg4MERERDJlOWp6bFBpdzIzMTkwaWNhLWxYRmh1cERUS2lhd1o3ak5seFFkT0toelF2V1EzX0xDZUNjaDM2Um1KOFJUQnFWYWQ2SlBmVE1wRWJpVmJvLWVpdTl4WWVpQzZHNUx0dlgyV3laV0pyT1dYTlBQSDV0dEZlWTB4SGJ2SGRHZUdsM09zRXIzUDJKT3dKdHZYbFUxWHNPNzZjWHA0d0RreHNvUdIBwgFBVV95cUxObU1HVTl0VnlsVU5QMzhSc0gycXg4MERERDJlOWp6bFBpdzIzMTkwaWNhLWxYRmh1cERUS2lhd1o3ak5seFFkT0toelF2V1EzX0xDZUNjaDM2Um1KOFJUQnFWYWQ2SlBmVE1wRWJpVmJvLWVpdTl4WWVpQzZHNUx0dlgyV3laV0pyT1dYTlBQSDV0dEZlWTB4SGJ2SGRHZUdsM09zRXIzUDJKT3dKdHZYbFUxWHNPNzZjWHA0d0RreHNvUQ?oc=5",
+        "source": "Ladevi",
+        "published_iso": "2026-12-23T01:49:00Z"
       },
       {
-        "title": "Corporación América Airports compró el 100% del aeropuerto de Brasilia y sumó otros 10 aeropuertos en Brasil - El Cronista",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcDJydnU4Qk1pRVZINEF1bjFsY0JJdXdqZTc5aF9oc1BCZEZpMlJWOWVraVYxbHB0T1NaRmdIMENVOTRqRWd1Zm1pTFdmaXpvdENHcUx3X181NWFGRGZ5LW9aWWVHdjAzX0I0QUwwUlhRRmJ1UFpUd213VFV1cDFZZmlYTHJCamxmZ29YY0x1M19mNWpnSjk2RkhWck9vZUdkcEZfTFFxTmhEdGdrVHZ1UEtiazBXUHJRRjFyTFBaQW5HaHhZczVCdVpfemh4ODctTHBSSkU5RHFQd9IB9AFBVV95cUxOSm9MeU9uaTVGTmVTUDJyb3loRjdGRXpBNjQxdk1Vd3R0b2J1MlE5dEF3ZGVJYlh3bEtRUWlSbE12ZzZBRXM1OUVjRGphQUlXbmZpRVJtdm0wU09lVktOOTZfQVVfQXhfeEpJc2ZaZGs2RTVwa0FtLUdUV09NanhZUzRpUlN5ZHRJUlROQU1WMk5EZkIyWjBfMUtvVmtvNm9tVGwzVmxsTW1JWkhSYkFvdnRQZUgtdlgzMExEcFRXYk9pRExmaUZFdGI1UUhPS0ZyUERHU3hzNmRKYWp0RFJQYzI5M0dnY0pJaWRmLVZoMndLd1p5?oc=5",
-        "source": "El Cronista",
-        "published_iso": "2026-12-17T22:14:12Z"
+        "title": "Aeropuertos Argentina terminó la renovación integral de las pistas de Ezeiza - somosciclico.com",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2YxTzBuRHhTdTh5RGtwQmlwNjNLLW9Xa2RfTzVpOWtqNDZWbUdhNXFXUDU0S0I3dFBKSnhfYXhnWTBsQ3EyNDYyOGotLXdtTDZIRzJNV2daZnNvVzdHY0tBbExQcFh4Z0FwNmZMTVRHQklWbkdnSlZtR1VPWVI2MW9hemthZkJpaUJlY01ndVZfMy1aM3FLd2ZtT0loTGlZVXlLZ2E1U2pPYlk?oc=5",
+        "source": "somosciclico.com",
+        "published_iso": "2026-12-22T22:35:30Z"
       },
       {
-        "title": "Milei reglamentó las condiciones de la nueva concesión aeroportuaria del Grupo Eurnekian - iProfesional",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXBBcGJUT25rdzdOX0M4ZXNhUW9RRXhoeVV3MXZCbE1YZTZ6dzJiN3p0UG1LbzZuSGFSUWUyNHV2M1VaN2pubFNqYXBFSjFDd3hnbW55VERxMDZGSVNPMWlVOWJqcWp5ZmltakFiMUhXdFBnUXlsNTZnckxLTWlZdGprMG53UE9DQ3BRTjFTS282aHhrdFRhdmV3c1ZPNnVXU2MzV2NpSmdiNEFXV3RMd0J5UXdnMkE0dGFhd284eTNUOER0WS1JaWxfbTFhUdIB0wFBVV95cUxObEVsVlZEX2h5dEZjRXZmNmJESjNXOFpzZld5bExiTWVRb1NHVkx5bzVkVXotWUNIMEhYY0ZHSkF0V01Zd2FuOXBhdXdQXzdIWDUzSFdMYXFIR05EY3l1cUdVZ2VIek1JMHB6MUdlc21aLWFyRHFpcDVfUEJ4LWxobW9NRW5mWkhDNXJMa1UzSlMteGx6WjV2Yml0MUFoQTlfTjhVQ2VVdmlmbHk2M2RoUFNrLWJtVnF1VFF4WmswbXB1ZGJFYjg5RVhHbUtLcjB2dy1z?oc=5",
-        "source": "iProfesional",
-        "published_iso": "2026-12-16T18:30:00Z"
+        "title": "Aeropuertos Argentina finalizó la renovación de las pistas de Ezeiza tras invertir USD 80 millones - Infobae",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGhpTHFLRlJkZ25CMmJYQ1BwQ2U4a29yczZ1YXlidUpqX0RSZFp6SnNsRzIyQ3ZjOElXSHZkdnpZMmtHd2lzSWI2M1ZOR0xaVkZlVFd5SXBta3p6WlJuQlVxREQ2Ujk3UVBDSDJaNFU4OUVFZVk4bVRNYXk3VmRUMk1VRDNGRWpGRzJyUDI4eTlkYXFuOXZPVlBkTTZkaTZZeEFxZld5bXpIQ2lnblNQQVNwSzI0Q2ltM0lKU25BS2tVZnJ3MVJ1aVdaZDBrZDFkMjIwTXR2eHdnX0NqbE92am1oX2g3WjgyUUHSAYQCQVVfeXFMUENvWjc5ZmtBRXFPY3JvUkVPS2xyaUV6U1o1b3ZieHNOcVhQV1VRdlotUmxMV2FNWjhfaXVxREVGb0ptOW9iSllHRGw1QjlOZzVFRXFjVlBlNmNoV2JqcnZiNUJLS18zSDBLUXVUYUx4VHJKY01fRXh1aWZJN0tkM0YzNFBqa1pyTmRSOWlFVTQ3Vy12QnFNTDNJNmk5TUJlOHlOaURhSkpGTFU1MEFWdWllWUpXZE1sektQMGUzeEh1eWs0cEh6eGVkQlVpVUR3S2ZISFU3VGZQSG9CSmJSU3FMY2FKQlV0WGRabmFRZTItMF94bUpKTTBSdjBaTlRRRmlmOEY?oc=5",
+        "source": "Infobae",
+        "published_iso": "2026-12-22T21:42:00Z"
       },
       {
         "title": "Aeropuertos Argentina 2000 deberá invertir US$600 millones - Diario El Norte - San Nicolás",
