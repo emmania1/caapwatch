@@ -1,9 +1,33 @@
 {
-  "updated_at": "2026-12-23T17:43:53Z",
+  "updated_at": "2026-12-24T17:32:33Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
+    {
+      "title": "Azerbaijani FM: Draft peace agreement with Armenia balanced - Report.az",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLXFnMEJ0T3lOaFNFWlFuTDJySTlpZ0ZNWDZPTml5cFFmTDR5NFBNUjZKMlNzNHRtNjBKaURSVGkyX0trV0dndGZaelFTQmtXYkQxclg0bUEwVkJaa01aTUt5dk16Y09Hc1hRdGZSbVBtZHJpZ1dMMWVXal9icnBWQ1NXSnRnQWFsd0hVc3paUGYtdUVRMC1XdThqbDU?oc=5",
+      "source": "Report.az",
+      "published_iso": "2026-12-24T13:44:41Z"
+    },
+    {
+      "title": "Erdoğan, Aliyev discuss TRIPP in phone call | Daily Sabah - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZEdGRy1tTnkwSjVPOXNXSzJxQWp2cUJaLTJyNUxLcWVSbGdsZWpBYUdHME54alVZLVRZTVlnMUtVZkFURng0MFRzbXRjTWgzLXllMU04MkRsVXNYREZzZE5nR25DUTE3MEpDdUhlQVNhMURRd0tqRXFOUWxEOUUtQW1aWVFNYkxLT0tOTVEtMmNvQdIBlwFBVV95cUxONXZubElFZHRNYThYTEhGdS1MbjZRdDJtTU45Tnlaa1l6RWtsWEZaVVQ1U05vTFc0VjJkVmRmcjlkbFRfMzM3WC15cktVVXROSWcwLXc0R3FEYmMwOW9iQmxYdlFDMTBjRmVWRFVuSXFlbDFXbU8wSFNlOVRjVllBcU83VEZSUUE1YWtRNC1LWmhUWkV3TDFz?oc=5",
+      "source": "Daily Sabah",
+      "published_iso": "2026-12-24T13:38:44Z"
+    },
+    {
+      "title": "Pashinyan calls visit to St. Petersburg successful, rules out non-public agreements regarding the EAEU - Arka.am",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcExON3l3SkZjanJDbk9Xd2ZFX1RvNUFVb0FDSDJnLTIwVVhzRDJlUlhTMnQ3VXZKcHNGY05HU0lxU0ppcm9wRUdCVk5zSWlJUnZTenY5YUxwM3Y0cDlOMFJhMWlVQlNGR0FnSTZwQ2lFem96a0paMEZoMi04TFZ5UDVuQVowWXhMYVBSZ3VCNWVNbVNwdHBaSFlkRUtJRnFSVlhOcDN0S0RNSGRZclJFNlhSV1dzR0ZDdFY0cVZlN00xTHJUdmVFUHdhdEs0SXc?oc=5",
+      "source": "Arka.am",
+      "published_iso": "2026-12-24T09:05:00Z"
+    },
+    {
+      "title": "Is Russia coming to the Zangezur corridor? The codes of a 100-year plan - TodayPress.tv",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmNEVGJlY001RzltQjVWM296T0lDVXlObUVRYno4eEQwaHVBRDBQb0t0Q0FmT3I0U1ljSWtSS0lhSi13MHR3M3FSQVZMSVBtODVRbzFySFlmWXAyMTJ2TXVUQXc4d2x5TU5zeVdSeWp5UkVpUnBJMHFsTDQ3NXBITzJiWW91ckUyQ1B0SHpzLU5CQ3g5eEJyTzVkYTZ4cURmWWc?oc=5",
+      "source": "TodayPress.tv",
+      "published_iso": "2026-12-23T17:33:34Z"
+    },
     {
       "title": "Trump Route Accords, A challenge to “Corridor Geopolitics?” - Egypt Today",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2ZrMU9EY1B0dkRHV3B1MjZWekdCcFZEV2NJX2syV3RyZHlWUUEwMXFYRmFyNllWZ3p6RFJJZUFHNzlxNGVpbVJMcnJReDlFczZDYlJaOUdqazRQVm1xeUdTdS1HdzRTaXBkeEhUM1ZIaFVyRG02b3pfQjV0M2drUG5SVVZJZ28zZXNaY2x3N0Y4c3M3Zk41YmRVQ1BqMU9WdDUyallZRloxeDhJaWhWd3ZFUEVEVDh3c1E?oc=5",
@@ -11,34 +35,10 @@
       "published_iso": "2026-12-23T12:28:00Z"
     },
     {
-      "title": "Armenia’s two referendums could decide its future with Russia, Europe and Azerbaijan - AzerNews",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mWWRmUWhlNWxZejRHamlHemtwT0JLcHNUMWVKUzZ1cDJEYlFBcTBkZXJBSGZINEMweGlENEIxVC1DR2NlOS0wRUVReXYtNnp1RWRDMDc2SQ?oc=5",
-      "source": "AzerNews",
-      "published_iso": "2026-12-23T10:44:00Z"
-    },
-    {
       "title": "Armenian PM says Lukashenko’s remark that Armenians are ‘not needed by anyone’ helped drive country’s EU ambitions. Belarusian leader apologizes. - Meduza",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQY1JDZmZaZnJtekpVRE1YVWV5SHJJVnBvalJuMU5nR3dxTFdBQmpvaDI2WjNMeVZGaC0yc2JweExPamhSdEVkWkcyNnNsLVY4MHVnckpVWXhVa2hHOHA3YW5RZkhpaGxpMUIzX2swQjM5WmhfeTMtaUZzbndxTng0NDA2V2RiemJMdXJWY3k5cVp6RXJHQUZnOEd6dURXRjhVZExfWlltcGhkNjRRdFJkMjcxMk82X3gtUHhnZVE5UVpSRzN3TDRnSDZmLW1iV2hVLVVvNzBRcDJXaTM1bFE4blNnUjVRbGt2Vzh3eU9QbmVwQlMzdV9qdkZqVG5YYWFCcWxFc3M5Z3lqZ9IBjwJBVV95cUxOZzY5c2ZPMEdadEItRTFxVTZ2MGNDWXp6cjJHOS1vcDFKMWVtZ0RoTkJoMnVuNy11LWtQUTRkeld0M2V1UjZjWGJldEV3MkxILVVCZU9uUjYwd21Gck1ZOXRubXRxOHJ2Y1ZwTHllNzdoQ0dGNnZObkpGU1VnWHJ3N2FfdXp4aVllcGhRUkc1ekFhdHR4VUJZSmVUTWpPZEVXa2NSWDQ1LUtsS1lZWGNJRDgzSHNpNy1qcWVCMWFaOGpBX1lCZ2FOMzVZclZ6WjJLN1ZtOHdMd25ESHgydnpTVTMwRTJLdG95Zk55Qk1sRVJvMFliZkw4Y085eTZ5cDhxLWpTTV9aM3dNdXd0a21r?oc=5",
       "source": "Meduza",
       "published_iso": "2026-12-23T10:20:00Z"
-    },
-    {
-      "title": "Pashinyan solidifies plans for EU referendum in 2027 following EAEU meeting - OC Media",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0E5TjRISnRHcERTbVZ3Q3dnUmhpYWpzeHpnLU01eHBPSXpWTV9BWjdBRmQwMkRpRUdBdHlXdS1obVZYd09yWWVqY3pZXzVfdzVvdVctcklvdzRDVlAxdjl3TTJfVWU0aU4yMUNBZW95bzJwX1lvT2tFWG5ZOHRfeEhCZ2N2WHdZWTQtWUJaSW9GSkk1UXRzMzdqWHpJdw?oc=5",
-      "source": "OC Media",
-      "published_iso": "2026-12-23T09:39:23Z"
-    },
-    {
-      "title": "Implementation of Miami Declaration to open new ipportunities for strengthening trade and economic ties within EAEU and CIS – Pashinyan - Public Radio of Armenia",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVzlKRnV0eHlIQWlpbDM4TUI2Q2RUZFEybjduWFg2cjJ3ODZJY2NPaW14WDJycFFZWll2eC1wNHNMQ3RMY1RLcGs4X0tfcUoxdWtUbURrRkIxeTRvVExzalpiU0M2cnVzcmt6QmpEMjBLZktNNnpoeC1FZ21NQ0NqbzRVR3R6N1BObGdzT2dUVFZoNlMtZ1MwaVRfTDBaX1VNT3VvNlVWSHAzN0lad1dxZjFpeDIzX3ZNVmFvYnE3bkRrSWV3XzdObjFzakhOZjBaZERQdnUwMjJUXzRJSUFfMHJEZE10clJRdUQ5ZUN1ZFp2aWhRYUdONG1QSi0?oc=5",
-      "source": "Public Radio of Armenia",
-      "published_iso": "2026-12-22T22:30:29Z"
-    },
-    {
-      "title": "The apology that wasn't: Lukashenka and Pashinyan at the EAEU summit - Belsat",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONVFJX1pONHRRemlDZWhKQkR3cENiV3VaUno3T05tRU1ua0ZFdnF0NTNnQmtoU1MzOEhGNWZXX0JxWXRJcFRjMnZYU1ZxOTQyOG1zaERqU1ZaQnNsS2FXZGhNT252M3Y4TmhEekpXN3VxWXhaUy1Ob2RXbHpsdU51bFd3U3FDTTBWdnZOYmRESlBXSzZNWXprM3lwTV8?oc=5",
-      "source": "Belsat",
-      "published_iso": "2026-12-22T20:49:00Z"
     }
   ]
 }

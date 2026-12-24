@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-23T17:43:34Z",
+  "updated_at": "2026-12-24T17:32:13Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
       {
-        "title": "Inframerica mantém Aeroporto de Brasília e assume dez terminais regionais com R$ 2,1 bi - Brasil Inovador",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXFfZzZQWE5LY1NqM1N1bmJxRXJ4VmVHdHJjR2NIQkptejY4bGc3OHB2TDNhQTRZSHBPc2Vtc2tEZHluZ1NTV3dORmxFUWVLS2hBVXBkQ2hJMHRKMERJQUFfdVRDTFpGNERGUGU2Q0g1YVlfNTJieHN5OVN4Q2lWQjJ2akJ6d1BsSWtCRndZTmV1U0g0c2ZxNTVDX0lrczEwcnNjRnVFck1nUWU4ZUo2eXA5MkExMlk?oc=5",
-        "source": "Brasil Inovador",
-        "published_iso": "2026-12-23T17:24:31Z"
-      },
-      {
         "title": "Inframerica mantém concessão do Aeroporto de Brasília após leilão de repactuação - Revista O Empreiteiro",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGl0NzNoYzQybDZMV0RpbnAwNS00MU5DcXZCQ2poZWtFbkg4UldnWkZicEozNUdqcnZNWjE2QWgtLXJuUXFPbVE5NGgwTE9ScEhqNC1MU0NORDJEQ294aFhqc3Buc3Q5enl4aUx3VDVQS1lIalI2YlBrSjRHVDBlMzVBNVRGbEFWN3Z1UkhkQkVuNDFXUkdGTXc1alNTLW5wSC1qdlgwU1dpZw?oc=5",
         "source": "Revista O Empreiteiro",
         "published_iso": "2026-12-23T12:01:00Z"
+      },
+      {
+        "title": "Novos aeroportos em Goiás: definida empresa que irá operar pistas na Chapada dos Veadeiros e São Miguel do Araguaia - G1",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeDBuYWxrcDB2N1RNNFJUN09QbEYzX2lxV2VBbkRhNWE2TVlGbm1IUGx6YjFWOFJBVVdKblVrVl9CQmJNbk1qZlpaeGpPdFREZjdfTWtqWWxiU2Y4bjl4czhqODZaZVpHQzlJbG9WUEhyU1RPSWVmVFA3RmczdzFkMnlkc1ctcXV1MGlBVmMwUFEyb0gzMzNXOEowWmU4RW9xT2Zadkx3cTdSUXgzTTZzVllkTUlXVldyQlBvNlJzaHZxMW5BVHFHc3JkbWZ3Z21hb3JDSFo1U2hqbWNXYzB4Zk51bnVEZDNzTzB3X3RFeXN5VTRKemlMSzdpWEt1UdIBjAJBVV95cUxNamR5ZlVkLV9wODdkSGN2bEpfeU9WVzZhazJ0UjhTX1pwSWR6b0U3WHA1TjBpZ1U4dXBSRGQxQUk3RUN2TkRjU3ZUOGFueEtHZHBlbXVsa21OZngxMUN1RXRvVTU4UVJiZEVYbjBtUERhQnh1aVlqWFJ3NGxWS2o4a0paU2ZVMUd4VTVLdEE5eXZHY3JNS0U1NkowTkp2SmxLUHQ5YW9uZlhEYjdHZWt5eGk2MWtLM0dTNWtuMkxlYnY2WFFEVllINFZ2eFdPODNTd1ZtQThoVTFBZ2YxbUZaZUpCM0x5Wl9iTGZsQzFRaGltRXQzSVFtNGN0dEdWN3oxZnNzbHlpdkJRaEsx?oc=5",
+        "source": "G1",
+        "published_iso": "2026-12-22T23:06:13Z"
       },
       {
         "title": "Inframerica S.A vence leilão do Aeroporto de Brasília e leva mais dez aeroportos regionais - Tecnologística",
@@ -38,6 +38,12 @@
     ],
     "aa2000": [
       {
+        "title": "Pistas del aeropuerto de Ezeiza: Aeropuertos Argentina concluye las obras de 80 millones de dólares - Hispaviación",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWVFBakhURHVaOHJxY3lqMXBCOXFrWGJ2aWtuc0dNcEltZkpiZWRVRGtDcWhpRTZBSGhOaUs5azFsNE84QmswN2JrQU90c1ZDbG0xUndVNktZVVJlTExvY3plblJtYnNfckZCaE4zZGRseExSVVd4Y05FU3JwZnBRSW1lN2w5dXAxSVMxOGItTkhDaENlZnBCMGxkZ3ltTFBQcEw4ZG44WWFPeWJQeGFFbUNubjBaT21tYmR6djF6SW1FTHBmRXc?oc=5",
+        "source": "Hispaviación",
+        "published_iso": "2026-12-23T18:05:50Z"
+      },
+      {
         "title": "Aeropuertos Argentina finalizó las obras en las pistas de Ezeiza - Ladevi",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObU1HVTl0VnlsVU5QMzhSc0gycXg4MERERDJlOWp6bFBpdzIzMTkwaWNhLWxYRmh1cERUS2lhd1o3ak5seFFkT0toelF2V1EzX0xDZUNjaDM2Um1KOFJUQnFWYWQ2SlBmVE1wRWJpVmJvLWVpdTl4WWVpQzZHNUx0dlgyV3laV0pyT1dYTlBQSDV0dEZlWTB4SGJ2SGRHZUdsM09zRXIzUDJKT3dKdHZYbFUxWHNPNzZjWHA0d0RreHNvUdIBwgFBVV95cUxObU1HVTl0VnlsVU5QMzhSc0gycXg4MERERDJlOWp6bFBpdzIzMTkwaWNhLWxYRmh1cERUS2lhd1o3ak5seFFkT0toelF2V1EzX0xDZUNjaDM2Um1KOFJUQnFWYWQ2SlBmVE1wRWJpVmJvLWVpdTl4WWVpQzZHNUx0dlgyV3laV0pyT1dYTlBQSDV0dEZlWTB4SGJ2SGRHZUdsM09zRXIzUDJKT3dKdHZYbFUxWHNPNzZjWHA0d0RreHNvUQ?oc=5",
         "source": "Ladevi",
@@ -56,16 +62,10 @@
         "published_iso": "2026-12-22T21:42:00Z"
       },
       {
-        "title": "Aeropuertos Argentina 2000 deberá invertir US$600 millones - Diario El Norte - San Nicolás",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjJuei1DNWdGbjg1R3RlZFZLaVFvZTFnZV9qMzVINndFME8xMWJabWxIb0hHRnU5WkFuM05iUlJZYng3RGg2aWxMUTBUX1J2S09SRXlnamVabTR6YjlDNk1mM2tWWng3R0U3MDVjMldPdk5nTTNOcnlLVEJTelRsWEktUFVWcDZ6RG9ZSDUtWkI?oc=5",
-        "source": "Diario El Norte - San Nicolás",
-        "published_iso": "2026-12-16T14:04:23Z"
-      },
-      {
-        "title": "El CEO de Aeropuertos Argentina destacó el potencial turístico de Misiones y la necesidad de ampliar la conectividad - Canal Doce Misiones",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmZ1RUWndXSWFDMXYzNGJKbHRPVEM3S2x2MHd0NW5YX3pCaGx6YWpjN3ZnMjZ0Y0dJTzNfVmdheExKLW54OGJ3N2ZXRFRtaFI3R05DX2pJNUhrTUM1YlRwR3lzWUt6dWFlYWc3eTNHTUZWTXZNbllPZkxtbWdSdw?oc=5",
-        "source": "Canal Doce Misiones",
-        "published_iso": "2026-12-16T14:00:00Z"
+        "title": "Milei reglamentó las condiciones de la nueva concesión aeroportuaria del Grupo Eurnekian - iProfesional",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXBBcGJUT25rdzdOX0M4ZXNhUW9RRXhoeVV3MXZCbE1YZTZ6dzJiN3p0UG1LbzZuSGFSUWUyNHV2M1VaN2pubFNqYXBFSjFDd3hnbW55VERxMDZGSVNPMWlVOWJqcWp5ZmltakFiMUhXdFBnUXlsNTZnckxLTWlZdGprMG53UE9DQ3BRTjFTS282aHhrdFRhdmV3c1ZPNnVXU2MzV2NpSmdiNEFXV3RMd0J5UXdnMkE0dGFhd284eTNUOER0WS1JaWxfbTFhUdIB0wFBVV95cUxObEVsVlZEX2h5dEZjRXZmNmJESjNXOFpzZld5bExiTWVRb1NHVkx5bzVkVXotWUNIMEhYY0ZHSkF0V01Zd2FuOXBhdXdQXzdIWDUzSFdMYXFIR05EY3l1cUdVZ2VIek1JMHB6MUdlc21aLWFyRHFpcDVfUEJ4LWxobW9NRW5mWkhDNXJMa1UzSlMteGx6WjV2Yml0MUFoQTlfTjhVQ2VVdmlmbHk2M2RoUFNrLWJtVnF1VFF4WmswbXB1ZGJFYjg5RVhHbUtLcjB2dy1z?oc=5",
+        "source": "iProfesional",
+        "published_iso": "2026-12-16T18:30:00Z"
       }
     ]
   }
