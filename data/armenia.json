@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-25T17:29:26Z",
+  "updated_at": "2026-12-26T16:46:09Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
     {
+      "title": "Pashinyan-style exports: European prospects and Armenian losses - EADaily",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUmREdVE1T0k0WDRnQmx6NUczWlVsMUpGdGxTcTZ5d0k4OHFTNjFaa0xkcW5uNWtzZWV0N0g5cGRQLVNhdEoxOGVfNDNSQ3QtTE5RNk4xQTNKelBXb2gxMk5sZ205Um5CNWFKRTVRUWcyRGRtUDY0WXRYb05vallrTzlKU2E5UkxlZmhzX2lkRFBMdUZFMkVlYkxaMFBlX0EzQnNF0gGnAUFVX3lxTE5YYWdreXk0NHpoNVhwRG0wU2dqU3QwVTN5S3F6NE9Ya0ZVdno2RENUSnB6SFl0WElYQ0V2dmt6amx4ZmpUdFVqZjkycDUtRkhPOU9CZDc5VVJIS2l2UDRZd2V2WUJYQnVQcTJ1NGFvS3dHZ18zMU9EeTZjc05BZjYxcWZ4SW9DSVphd09saWNNeHlRNzl2RUcyRDlLSHBnOC1Gb1hNald3?oc=5",
+      "source": "EADaily",
+      "published_iso": "2026-12-26T11:15:00Z"
+    },
+    {
+      "title": "U.S. Lawmakers Slam Trump’s Lifting of Aid Ban on Azerbaijan - The Armenian Mirror-Spectator",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjZsWUZ4ZWdtdGY2c2ZFTFk2UkN4WmgtVW1jLWw5dXlMdnZpMHVoV3l5SUJidWQ0d2RGNEpkNU1fVmV4X3lqQkZUeWczYk9TdTc3Z19vYW44QThuTzNvSERqcC1WNy1KamczeXo4d2FYUmJhYWJBZnhKRzBNYi1LWTdqSmljdU9aTVZCQzdEQm1JVTJiOG1pcWdPeW9BRGs?oc=5",
+      "source": "The Armenian Mirror-Spectator",
+      "published_iso": "2026-12-25T17:09:01Z"
+    },
+    {
       "title": "Could a Change of Power in Armenia Lead to the Cancellation of the Peace Agreement? – COMMENTARY - TodayPress.tv",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNm5wcFdYU1I4U1VhTEhuRFg1M1JGX1FhNjRrSFNJLUx0Rk5HbjFrRE16c3E4THZLbGpJYnpoMXhjcnBtREoxMHZ3YXBmSVJyc3hiNGRZUHRpYmhYUGNQTDluQXdEeGs1cENHaTdKTkhCSXBRWkJrYmt1cWstTThpS0paMFFsUjZJbl9KbHVKUWktUTBJV18wNFY4RlJKWlhlRU9xNWdyWDNzeTI5bHpYWTd2TUFhTWdXRnlVUnJRc3Q?oc=5",
       "source": "TodayPress.tv",
       "published_iso": "2026-12-25T16:10:00Z"
-    },
-    {
-      "title": "Arrivals of Armenian citizens exceed departures by around 45,000, says Pashinyan - Armenpress",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hRGttTTlLb0xXXzVWRUJBT0dhUmd0UnhQc3ZJdnFDSVdYWVlCUDVaZExickd3dUlyVjlCSVpTY0htY1BfOEUzaVRtTENhdlI2NWfSAVdBVV95cUxQbGEtNTlxZV9oYXo5UkowcEdXYnZoNmVKa04xNzlvWnFNY3ZrX1hFSlBwSllHUE5qbWQ1VGVLNmdmdTlWYUFxNHNJU2c1b1BuLW96NFpTeUE?oc=5",
-      "source": "Armenpress",
-      "published_iso": "2026-12-25T15:59:00Z"
-    },
-    {
-      "title": "Georgia ready to continue supporting Armenia-Azerbaijan peace process – FM - Armenpress",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nNjdhT0gtQ1FoMmpkYVVmNUlMQ2k2NktVN2V4ZHpreEJaeXJWS2wzbWd6aHJ4S2ViWWw4NFlUSWdlMjFlbUdzSnhSeXVtTmV1dVHSAVdBVV95cUxOWTN3SkJUdmdYOVRYaVVNcTk2QjQzaG5mYjJZVjBjaFYwM05lbzJ0Sm5mM0tscEZiOU8zOWcycGdWQmM3X0sxTXIxMjNhb1ZEUkpTRlBVb0E?oc=5",
-      "source": "Armenpress",
-      "published_iso": "2026-12-25T12:08:00Z"
     },
     {
       "title": "Is Pashinyan’s row with Lukashenka a proxy dispute between Armenia and Russia? Aliaksandr Frydman weighs in - Belsat",
@@ -35,10 +35,10 @@
       "published_iso": "2026-12-25T08:32:36Z"
     },
     {
-      "title": "New Constitution defines Armenia’s mission as building an independent, peaceful, secure and prosperous state – Pashinyan - Public Radio of Armenia",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOWp5ekFPUWFfWFh3UzNMazhreFJJb2RtMTAwVWNZTVlMVTE5MDVfUlZKRkVObDNUTkh3QlQtdnE1UTZVa0JyWkJqbHNCWlBVLTdGRjd2NDRrM0ZXb3RKMkRVNGE3WWhNQlNmUkQwTUpPeDdlaVJOeGlyYXllYWtpM05vZXM1NUpwX2JqYzhWUjgyQWZCMXZoUjBVa2lYTTJNY0hlVm1nTzdYb05CeU1SOVBNV0lrX2hXdldEWU85clFiaHBnWlBZeUN1MlR2WlJRQi1nbXpOck5lX2Jub1ExSEFGQ3A?oc=5",
-      "source": "Public Radio of Armenia",
-      "published_iso": "2026-12-25T06:28:40Z"
+      "title": "Armenia’s Referendum Is Six Votes Short. Its Peace Treaty Is Waiting on It - Modern Diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUFJsd2RJdTZ6c2thWkFseDR1WWVyRFFCM1NJc0dCcG5mc3dBOFJaRUdtV05TdTlXVUxYTXdvNV9COVo3NGJNSmNyWlRlT1UtTnNkaHNGa0lJM0NWMEo5UDN0S3d6cmZGVU14Qk84TkhsVFpCT0tZSkczdjMtQXVXREZHQ3E0Q0oxUTI3M094OHRWQ1kzTE9ITw?oc=5",
+      "source": "Modern Diplomacy",
+      "published_iso": "2026-12-24T17:30:47Z"
     }
   ]
 }
