@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-12-28T21:21:04Z",
+  "updated_at": "2026-12-29T18:29:39Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
   "topics": {
     "brasilia": [
+      {
+        "title": "Inframerica assumirá o Aeroporto de Barreiras até 2037 - Fala Oeste",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSzNfbm00T18wRlBiTTBuUUZVbG84N2lHTFBoMWYyX0lEWTNaUWFKdUw4bU8yX2Q2bFVMbUFnOWJETjFQTHBnRlpQZlpRd0Z3NlZ0SkJxT0FFNGpxLUF0RC1kMHk3NHMyM2VBend4Ylp5VjZLc1c1Yzh6Z3l6ak80OEc5Mi1FT0xwWDRlZmR3c0pSNXh2QnVVd0dGMS1wQldfWWQxRWRB?oc=5",
+        "source": "Fala Oeste",
+        "published_iso": "2026-12-29T17:51:39Z"
+      },
       {
         "title": "Inframerica mantém concessão do Aeroporto de Brasília após leilão de repactuação - Revista O Empreiteiro",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSGl0NzNoYzQybDZMV0RpbnAwNS00MU5DcXZCQ2poZWtFbkg4UldnWkZicEozNUdqcnZNWjE2QWgtLXJuUXFPbVE5NGgwTE9ScEhqNC1MU0NORDJEQ294aFhqc3Buc3Q5enl4aUx3VDVQS1lIalI2YlBrSjRHVDBlMzVBNVRGbEFWN3Z1UkhkQkVuNDFXUkdGTXc1alNTLW5wSC1qdlgwU1dpZw?oc=5",
@@ -18,22 +24,16 @@
         "published_iso": "2026-12-22T12:53:50Z"
       },
       {
+        "title": "Inframerica vence leilão do Aeroporto de Brasília e mais três em Mato Grosso - Sapicuá",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbzIwSFhaRkZLeTM1YTN3cG1EWkdmRC1QUjdpOHlpWENlVjdrWVd4elEwb1kxU0Y5VnhfQWZLV3ZNbHZ6cHlNellpaHE3NVAtaW9DMUlyZXVMR01BY25aMk9HbXR0Z3NZaUUzUlllSnRPZjA4QWIyd3JtME8tV0UxQTlRMldFMFV0ZVBOQWJFR2JxQlIzSFVaQ2toWDBHa3BoUEdacXZR?oc=5",
+        "source": "Sapicuá",
+        "published_iso": "2026-12-21T06:02:07Z"
+      },
+      {
         "title": "Inframerica renova concessão do aeroporto de Brasília e prevê novo píer internacional - Panrotas",
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaWFTbDhZZUwzem1EdmUzTzZTM1dHUW9fNGRDYVkyOXRQTFVxMjlMd3ZHbnJzekx5UEk0Q0xPUDVibXItOTZvYzd5OU5YdHhOSkxGR0tWLXN3dkw2V3F1bnpwRGV5c0FRNXVMT2JyeFdXenJ0cjhnemlpUXFUX0l6aHdPSTd2VE5oTUFPMm5sZXg1cE1hOVNVWHVWS0ZET1ZPVVFRM0VybkhGN25IY1FTUEV4Y3JSdFBwZFpMN2otckxvdk9kQkdxM3B4azJyM2RyR1VNN3NOVFRSOGgyQ3lwMXNKWnllbGM?oc=5",
         "source": "Panrotas",
         "published_iso": "2026-12-17T20:04:00Z"
-      },
-      {
-        "title": "Inframerica vence sozinha leilão de repactuação de aeroporto de Brasília - InfoMoney",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLW1zUExYVUZrZE1kR1R6OThSS0xhSC1UUDVmOEt5eDRIZ09HbVktZFdoOUlCY09PQjd6TmV4V2VQd2V6dVUtNlRfZDJQRjNNQlRMMTgzVXpEaG1PSno2QjFVRWNUc0dCcTZKamJJR3d6R3JkUTJJQzE0RUxQcTUwQ3BWMDhKcVA5STVXdDRuWDd5Z1NPNmFaNDhhSnFaTWMtMTRXTzFTTEx3ZFdUZ211a9IBtgFBVV95cUxQYjZlN3pTaHc5SWZpM2g4RXpPdHdQN1gtb2tDZk94cEZlX2ZLMERTVzZ3UzdOUDVjQ3RNMVJVR213V2hLN1c2eTgtZzhtT2YzMWw4TEEzZmVIQU5LSWluYkViQk1jVUp5SzBJbGxMdjlKcnRreG1ZNVRsWjA1SlRkM0tuNUQ3czE4V2RxSk4zaFpGR2loYzBPZmNzQlViVjh3Y1BPN1F0ZVZlVGNhemhWcjZibkR3Zw?oc=5",
-        "source": "InfoMoney",
-        "published_iso": "2026-12-17T19:17:50Z"
-      },
-      {
-        "title": "Ao vivo: governo Lula leiloa repactuação do aeroporto de Brasília - Poder360",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOVhoTmJYNE9uRHNSNlZfNkZKa013NUp2UVBZQVBIcWtOTWU4UWZwbVNqekVVejM0a2p3OXhCV25FVDh2aUpNbDc0Q083UVJvY1ZPOXlBTmxtWFhaSjNJNW5QWnU4OGphSm5Ic0pXTmxjVnVFUkUxRGM3NWNERjBwelB6QVlpaGItZlVCdWkwbEdnYlpaZ3F5aGJ5d3E1NzVkYnFrU09Ca1g2V2s?oc=5",
-        "source": "Poder360",
-        "published_iso": "2026-12-17T17:33:05Z"
       }
     ],
     "aa2000": [
@@ -56,16 +56,16 @@
         "published_iso": "2026-12-23T01:49:00Z"
       },
       {
-        "title": "Aeropuertos Argentina terminó la renovación integral de las pistas de Ezeiza - somosciclico.com",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2YxTzBuRHhTdTh5RGtwQmlwNjNLLW9Xa2RfTzVpOWtqNDZWbUdhNXFXUDU0S0I3dFBKSnhfYXhnWTBsQ3EyNDYyOGotLXdtTDZIRzJNV2daZnNvVzdHY0tBbExQcFh4Z0FwNmZMTVRHQklWbkdnSlZtR1VPWVI2MW9hemthZkJpaUJlY01ndVZfMy1aM3FLd2ZtT0loTGlZVXlLZ2E1U2pPYlk?oc=5",
-        "source": "somosciclico.com",
-        "published_iso": "2026-12-22T22:35:30Z"
-      },
-      {
         "title": "Aeropuertos Argentina finalizó la renovación de las pistas de Ezeiza tras invertir USD 80 millones - Infobae",
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGhpTHFLRlJkZ25CMmJYQ1BwQ2U4a29yczZ1YXlidUpqX0RSZFp6SnNsRzIyQ3ZjOElXSHZkdnpZMmtHd2lzSWI2M1ZOR0xaVkZlVFd5SXBta3p6WlJuQlVxREQ2Ujk3UVBDSDJaNFU4OUVFZVk4bVRNYXk3VmRUMk1VRDNGRWpGRzJyUDI4eTlkYXFuOXZPVlBkTTZkaTZZeEFxZld5bXpIQ2lnblNQQVNwSzI0Q2ltM0lKU25BS2tVZnJ3MVJ1aVdaZDBrZDFkMjIwTXR2eHdnX0NqbE92am1oX2g3WjgyUUHSAYQCQVVfeXFMUENvWjc5ZmtBRXFPY3JvUkVPS2xyaUV6U1o1b3ZieHNOcVhQV1VRdlotUmxMV2FNWjhfaXVxREVGb0ptOW9iSllHRGw1QjlOZzVFRXFjVlBlNmNoV2JqcnZiNUJLS18zSDBLUXVUYUx4VHJKY01fRXh1aWZJN0tkM0YzNFBqa1pyTmRSOWlFVTQ3Vy12QnFNTDNJNmk5TUJlOHlOaURhSkpGTFU1MEFWdWllWUpXZE1sektQMGUzeEh1eWs0cEh6eGVkQlVpVUR3S2ZISFU3VGZQSG9CSmJSU3FMY2FKQlV0WGRabmFRZTItMF94bUpKTTBSdjBaTlRRRmlmOEY?oc=5",
         "source": "Infobae",
         "published_iso": "2026-12-22T21:42:00Z"
+      },
+      {
+        "title": "Aeropuertos Argentina 2000 deberá acreditar US$600 millones para mantener la concesión - Chubutline",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjVsLTBVSjJ1bUpocDFDZ2k4VXVLNFUxcnl1Y2VTbjFNNklneFdjQlc3UnNfd0JCT0JpYlQwZzZna29jU04tTWR2VlV1bFM2czJDWVpwcTlwSnhweVJoQzRwU1k0VVVlaE1XaTZtZW9LbVJWT1d3VEQ1eFh2UU5NUHhaSkFkZ1VPVnoyeXFoYlVMQ19DaC11ZllkY1R1WUJwNDJFMVdoOVhaZ3ZGYUE?oc=5",
+        "source": "Chubutline",
+        "published_iso": "2026-12-16T22:00:52Z"
       }
     ]
   }
