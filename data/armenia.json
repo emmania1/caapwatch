@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-29T18:30:01Z",
+  "updated_at": "2026-12-30T18:17:22Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
     {
-      "title": "Armenia’s peace dilemma: how can a treaty outlive Pashinyan? - AzerNews",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BdC0xaFQ0NE1ZUHFOQXhfZ3BzSUhZakJCdjdwMms3OGk1dmEwNHRyOGNUQUZQenA1SDE2S1lOTGxBQ2w2d0lDQUx4LXJWdlB6SlNxejg0aw?oc=5",
+      "title": "Armenia: International IDEA and the Ministry of Justice discuss electoral legislation changes - International IDEA",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGhTNFV6ckNSakRza0FibzFxbnBuajlEam5hUUttMkpvOV9KSGJ4WmhGY3Rwa3hiRGZQLU9vVm5BRDQ2ZXpmX1Z0NFFXWE82aktVclJDMkQ5R1NxV0VVTlhLQVZSS2dIMm9scV9zT29wTzc0NV9jS2NHemN2UHhmT1B4QUJiSjl2WUplZjNZeTBkOFR5aUE5eXU3XzJNTFBMNUEyZFZmYVVSdTZ4YURheA?oc=5",
+      "source": "International IDEA",
+      "published_iso": "2026-12-30T13:00:01Z"
+    },
+    {
+      "title": "Azerbaijani fuel supplies helped Armenia weather global oil market crisis – Pashinyan - AzerNews",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJR2d5RFlsbnMxcTdudGZxLS1pMHZIeGljR29mTTBSWl9IQWtHaFhKcVdFNm1kQTJ2R2tNYkNZWkc0Sk11Qjd2XzZIMmVYS2RMNENTWXRyMA?oc=5",
       "source": "AzerNews",
-      "published_iso": "2026-12-29T16:01:00Z"
+      "published_iso": "2026-12-30T10:16:00Z"
     },
     {
-      "title": "As Trump seeks peace in the South Caucasus, who are in Brussels and Ottawa funding in Yerevan? – INVESTIGATION - Latest news from Azerbaijan",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnphWTdoVTFyWnhkRDdIa3lRVVlyNnoxa2ZjR09QUlZDSnVRUU1kNEo2WGFmWEtoWnhvekUzbWJBU1kyRjFNeHRzLVZSTU5HZXBOa0gzWVl5UTF0VGpFTnUzN1psNzJXYXdSMnJrQm1CZTNRM2tXQUZVNWY4a1NBejhjTnJvRmpsYU5GbjBwTE9vYjZVMGtZTmwtZENEaFFYb3I0eGVpYkpOWk5qZ1BJYi0takczTlZkejZjU1pWMkl4VC1oY2c?oc=5",
+      "title": "Armenia picks French firm to design Trump-backed trade route - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0RZRFpDbURQRmtHQkRWXzNqTm9wV0p4RFdCMURBakNNOEEyUHR1dTdidnZoT0UtWjRUbWJPTTRCcExWNlhaR1VIdnotakhYUFFlSnVPUzdiRlZ4X2hZNkxqa1M5TXRadzM4YjU4QUxsYzdNa2pHcUxLSGdvLTRfQ3VpLXE5bzF4d1FXQU13M05pTGpZMWJBNzA0MjE0WjMxUWk0dFkzSmZyODVaLXptR002c0kwaDhzbDRybXNJU1Z5UENCMmoyVDFpQnVla0U?oc=5",
+      "source": "Le Monde.fr",
+      "published_iso": "2026-12-30T09:40:07Z"
+    },
+    {
+      "title": "Armenia records shift from emigration to return migration, Pashinyan says - Armenpress",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55UEpLQ1lieFBLQ2c4cEJVTm9wbDBFUW1xbUtIc1FIaHdVS2hHVnlHUG5hUTB6QjN5bThUU3BjQjFjZ1B4VWRWeEthVE5JYXNqZ3fSAVdBVV95cUxQeFo3NXpHajEtUDBJYXNKTzJVRWx5QXJVdmdRVEtZOEkyRGp4YXhFSTBQbGlheFU5NHRMWTZ5cWdrY0UyUFFrZUJHUV9TOHd3ekNrVnlKXzg?oc=5",
+      "source": "Armenpress",
+      "published_iso": "2026-12-30T09:39:00Z"
+    },
+    {
+      "title": "Pashinyan highlights role of Azerbaijani oil products in Armenia's fuel market - Latest news from Azerbaijan",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYm85QUFnelVVVjJYYlVZZGNMSHJMTjg4WFI5dWJVWGRUNURwYW1nbFdmb3J4ZVRST1NCYVpqMDBOWGZZOGxhZXlod0xjSk5nTDZkLURkZHV6cDdNcDBLRzE4c011VmR0UUF3ZjJVQUV3RTIySjBLNGMwbUFianB0TGRIRXZTNE44SzBra0dxcmNWS1Y5ZThOaUgzRmMwdWtr?oc=5",
       "source": "Latest news from Azerbaijan",
-      "published_iso": "2026-12-29T14:03:45Z"
-    },
-    {
-      "title": "Either TRIPP or nothing: Armenian transit has few options - Today.Az",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpV25VVGc1OGNVSWpfYVhYbHVpY1duMmlGTFRCQU93VFRCOEdHSmo4NlVIMTdMUGtyVTZyYWpFQUJ5dm9VREgyM2FLZjlEQjk1d1VUNno0UjZ6Zw?oc=5",
-      "source": "Today.Az",
-      "published_iso": "2026-12-29T11:15:00Z"
+      "published_iso": "2026-12-30T08:41:27Z"
     },
     {
       "title": "Strengthening civic education and electoral participation in Armenia - International IDEA",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZDJyQXRBVGQ3OTJ3X1pZX2JUeWRVNk9uNTFNal9HMmluNk93Q2NUMVZGM0VUVE1jaklMb0I1T2RNZmh2ZU1ybFJtQ1dpU09IS3l4dW1TdzFYRTBzVVljdV9TaVJVbTdzUEVZc0pabnBqOW90Ml9mc3FNNUZuVXJrV1BGdFlJTnJfY1dxWC1OWU1STWRabVE?oc=5",
       "source": "International IDEA",
       "published_iso": "2026-12-29T09:21:01Z"
-    },
-    {
-      "title": "Pashinyan prioritizes fame over strategy at the G20 summit - The Armenian Weekly",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRzFhSGhOVUZnSXF6cjBFd1FPd0lOanNGN24yNFJ6TTdHRk5NclppZXV2MTJyNFJkYXA0WWktcXV6UmxhUGZUTkp0ZjJIOUktMkZ4c3kxRWM3U0lKRW1iMWFkdjBITGppMldLZ3hTV09XNnp5RDVkNGJEQ0h0NnNiTlR6YmlTRkZJeVIxNDNWclYtMTBwWG03YmZYazdsQQ?oc=5",
-      "source": "The Armenian Weekly",
-      "published_iso": "2026-12-28T15:21:00Z"
-    },
-    {
-      "title": "The current state of six Trump peace deals - Washington Examiner",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSGVObVZmVWNCU1pfbDdFVWM3ZDN5QXJScDdidkNLWEg4aW14ZnozbXVZRG5NMzZ6d3VzN0JrZzJjUUhrTXllbVk1MHRpV3QwSUs0YWhKVGRZOEhZRXFtT2ZSV085NVFrWkdMeWUyZ2l0Vy1vWkdQSmtUUGZZd3ltSFVxYVM1ekc3dnBwQ1d6emY0WjQ?oc=5",
-      "source": "Washington Examiner",
-      "published_iso": "2026-12-28T13:00:00Z"
     }
   ]
 }
