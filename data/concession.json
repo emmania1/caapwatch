@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:17:03Z",
+  "updated_at": "2026-12-31T18:23:22Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
@@ -18,6 +18,12 @@
         "published_iso": "2026-12-22T12:53:50Z"
       },
       {
+        "title": "Inframerica vence leilão do Aeroporto de Brasília e mais três em Mato Grosso - Sapicuá",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbzIwSFhaRkZLeTM1YTN3cG1EWkdmRC1QUjdpOHlpWENlVjdrWVd4elEwb1kxU0Y5VnhfQWZLV3ZNbHZ6cHlNellpaHE3NVAtaW9DMUlyZXVMR01BY25aMk9HbXR0Z3NZaUUzUlllSnRPZjA4QWIyd3JtME8tV0UxQTlRMldFMFV0ZVBOQWJFR2JxQlIzSFVaQ2toWDBHa3BoUEdacXZR?oc=5",
+        "source": "Sapicuá",
+        "published_iso": "2026-12-21T06:02:07Z"
+      },
+      {
         "title": "Sem concorrentes, Inframerica mantém Brasília e assume dez aeroportos regionais - Transporte Moderno",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTWV4ZGtCblQtaVZWeHdxc1VCOXpqZ3QtMm1iNTJiZUp6RHhMMFBYbHJXSDBYTUdoRGRjRmYtWGE4RjJPR0M0YUhPQWdOanVsQndNYzEzYmFVeDVUQjZ2c3VaeWlLdFl3ZlNxS25LVFB4R0NGYjZuYlNRNUVwWGJlbGVwODBIbGdtbi1xdld3VGp6Y20tZXRoUHh0M0owOVpPUnFiekpYdV9vNGVMbGtPNjhJcTJZZGFWMXR4UklNVmw?oc=5",
         "source": "Transporte Moderno",
@@ -28,15 +34,15 @@
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaWFTbDhZZUwzem1EdmUzTzZTM1dHUW9fNGRDYVkyOXRQTFVxMjlMd3ZHbnJzekx5UEk0Q0xPUDVibXItOTZvYzd5OU5YdHhOSkxGR0tWLXN3dkw2V3F1bnpwRGV5c0FRNXVMT2JyeFdXenJ0cjhnemlpUXFUX0l6aHdPSTd2VE5oTUFPMm5sZXg1cE1hOVNVWHVWS0ZET1ZPVVFRM0VybkhGN25IY1FTUEV4Y3JSdFBwZFpMN2otckxvdk9kQkdxM3B4azJyM2RyR1VNN3NOVFRSOGgyQ3lwMXNKWnllbGM?oc=5",
         "source": "Panrotas",
         "published_iso": "2026-12-17T20:04:00Z"
-      },
-      {
-        "title": "Inframerica vence sozinha leilão de repactuação de aeroporto de Brasília - InfoMoney",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLW1zUExYVUZrZE1kR1R6OThSS0xhSC1UUDVmOEt5eDRIZ09HbVktZFdoOUlCY09PQjd6TmV4V2VQd2V6dVUtNlRfZDJQRjNNQlRMMTgzVXpEaG1PSno2QjFVRWNUc0dCcTZKamJJR3d6R3JkUTJJQzE0RUxQcTUwQ3BWMDhKcVA5STVXdDRuWDd5Z1NPNmFaNDhhSnFaTWMtMTRXTzFTTEx3ZFdUZ211a9IBtgFBVV95cUxQYjZlN3pTaHc5SWZpM2g4RXpPdHdQN1gtb2tDZk94cEZlX2ZLMERTVzZ3UzdOUDVjQ3RNMVJVR213V2hLN1c2eTgtZzhtT2YzMWw4TEEzZmVIQU5LSWluYkViQk1jVUp5SzBJbGxMdjlKcnRreG1ZNVRsWjA1SlRkM0tuNUQ3czE4V2RxSk4zaFpGR2loYzBPZmNzQlViVjh3Y1BPN1F0ZVZlVGNhemhWcjZibkR3Zw?oc=5",
-        "source": "InfoMoney",
-        "published_iso": "2026-12-17T19:17:50Z"
       }
     ],
     "aa2000": [
+      {
+        "title": "Centerline #09: Daniel Ketchibachian, una partida de ajedrez y el futuro de Aeropuertos Argentina - Aviacionline",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa20zVE9hX0pSQ016YXdKaUZ5aWQ2S1pRV3RqNWN3N2J2bEt2cWZGWHdkbTdaTjNRZGMtSk5xNWVfdi1hM2dyc01mdzVQZWNVdy1DNVdrQmZaOXV6dzlUWEpFU0p4QzFPVjFadno1bG16UDRiWUlUb1JQMzdYSEM0T1RtYzVUNm12QlZzTkprTEU4Y3ZBSlI2QmtzMGpCMGczSExVbUxkMW9Ld3VLSXpUb1R1ajRhUmRCS3ptRGY3YXRRT1c0bXJDb2ZFaDBybkdZRnI3LVh6RHdSTGljRDZ2U1lRS3cwSTJPbDZ2Z1ZRZFhOZw?oc=5",
+        "source": "Aviacionline",
+        "published_iso": "2026-12-29T20:00:00Z"
+      },
       {
         "title": "Pistas del aeropuerto de Ezeiza: Aeropuertos Argentina concluye las obras de 80 millones de dólares - Hispaviación",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWVFBakhURHVaOHJxY3lqMXBCOXFrWGJ2aWtuc0dNcEltZkpiZWRVRGtDcWhpRTZBSGhOaUs5azFsNE84QmswN2JrQU90c1ZDbG0xUndVNktZVVJlTExvY3plblJtYnNfckZCaE4zZGRseExSVVd4Y05FU3JwZnBRSW1lN2w5dXAxSVMxOGItTkhDaENlZnBCMGxkZ3ltTFBQcEw4ZG44WWFPeWJQeGFFbUNubjBaT21tYmR6djF6SW1FTHBmRXc?oc=5",
@@ -44,16 +50,10 @@
         "published_iso": "2026-12-23T18:05:50Z"
       },
       {
-        "title": "Aeropuertos Argentina finalizó las obras en las pistas de Ezeiza - Ladevi",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObU1HVTl0VnlsVU5QMzhSc0gycXg4MERERDJlOWp6bFBpdzIzMTkwaWNhLWxYRmh1cERUS2lhd1o3ak5seFFkT0toelF2V1EzX0xDZUNjaDM2Um1KOFJUQnFWYWQ2SlBmVE1wRWJpVmJvLWVpdTl4WWVpQzZHNUx0dlgyV3laV0pyT1dYTlBQSDV0dEZlWTB4SGJ2SGRHZUdsM09zRXIzUDJKT3dKdHZYbFUxWHNPNzZjWHA0d0RreHNvUdIBwgFBVV95cUxObU1HVTl0VnlsVU5QMzhSc0gycXg4MERERDJlOWp6bFBpdzIzMTkwaWNhLWxYRmh1cERUS2lhd1o3ak5seFFkT0toelF2V1EzX0xDZUNjaDM2Um1KOFJUQnFWYWQ2SlBmVE1wRWJpVmJvLWVpdTl4WWVpQzZHNUx0dlgyV3laV0pyT1dYTlBQSDV0dEZlWTB4SGJ2SGRHZUdsM09zRXIzUDJKT3dKdHZYbFUxWHNPNzZjWHA0d0RreHNvUQ?oc=5",
-        "source": "Ladevi",
-        "published_iso": "2026-12-23T01:49:00Z"
-      },
-      {
         "title": "Aeropuertos Argentina finalizó la renovación de las pistas de Ezeiza tras invertir USD 80 millones - Infobae",
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGhpTHFLRlJkZ25CMmJYQ1BwQ2U4a29yczZ1YXlidUpqX0RSZFp6SnNsRzIyQ3ZjOElXSHZkdnpZMmtHd2lzSWI2M1ZOR0xaVkZlVFd5SXBta3p6WlJuQlVxREQ2Ujk3UVBDSDJaNFU4OUVFZVk4bVRNYXk3VmRUMk1VRDNGRWpGRzJyUDI4eTlkYXFuOXZPVlBkTTZkaTZZeEFxZld5bXpIQ2lnblNQQVNwSzI0Q2ltM0lKU25BS2tVZnJ3MVJ1aVdaZDBrZDFkMjIwTXR2eHdnX0NqbE92am1oX2g3WjgyUUHSAYQCQVVfeXFMUENvWjc5ZmtBRXFPY3JvUkVPS2xyaUV6U1o1b3ZieHNOcVhQV1VRdlotUmxMV2FNWjhfaXVxREVGb0ptOW9iSllHRGw1QjlOZzVFRXFjVlBlNmNoV2JqcnZiNUJLS18zSDBLUXVUYUx4VHJKY01fRXh1aWZJN0tkM0YzNFBqa1pyTmRSOWlFVTQ3Vy12QnFNTDNJNmk5TUJlOHlOaURhSkpGTFU1MEFWdWllWUpXZE1sektQMGUzeEh1eWs0cEh6eGVkQlVpVUR3S2ZISFU3VGZQSG9CSmJSU3FMY2FKQlV0WGRabmFRZTItMF94bUpKTTBSdjBaTlRRRmlmOEY?oc=5",
         "source": "Infobae",
-        "published_iso": "2026-12-22T21:42:00Z"
+        "published_iso": "2026-12-22T08:00:00Z"
       },
       {
         "title": "Aeropuertos Argentina 2000 deberá acreditar US$600 millones para mantener la concesión - Chubutline",
