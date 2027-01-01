@@ -1,20 +1,26 @@
 {
-  "updated_at": "2026-12-31T18:23:43Z",
+  "updated_at": "2027-01-01T18:56:54Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
     {
+      "title": "Pashinyan Touts Border Calm and Return Migration, Calls 2027 a 'Turning-Point Year' - Hetq.am",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zYTBJYXk5LWtwUFdwM0R6RE51NkZCZFpUYnZEeDhxLThTakVQSnNkX0hzOEhSMTZvVGlJMVUza1RPbkl4R2lobw?oc=5",
+      "source": "Hetq.am",
+      "published_iso": "2027-01-01T15:36:01Z"
+    },
+    {
+      "title": "Pashinyan hails Armenia's peace strategy in New Year address - Latest news from Azerbaijan",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHYzNkdJV0dyRVNxbE5tWHZ3ajBTVnhTT1pPNEo0SXBfQ2FQQTMyMXl6OElYMGtrZU1pa1NFRWxqdnd5RE5aT0d5TzRMdUZOY0ctd2dtbHl3YWpMOFg0Z1pkcDJkZlFTenQ2bFBWY3V1VThkZzhzZ0xZbnBRSjJCbFFFUl9wRGxX?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "published_iso": "2027-01-01T14:29:31Z"
+    },
+    {
       "title": "Armenian PM: “The main achievement of 2026 was the return of 55,000 citizens to Armenia” - JAMnews",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXJhYl9NdnZUSXUtOTRENHY3NUYzMjFpelRPZzFKRm1KT0V1ck1HN2JNOEI3TWlxa19vTEUtWEtPUGtRbGFIb1BCUU54RzFMb1dvcmJjTFdWeEdZbXlMZkVoYzFuSzhmOVBBNjMwUHVKbl9yOUhuaXVKWHNyYlRaNXZkWC1BMTBPZlBzUlpPSkxYbmZXVTdtRmd6RlVyeVE?oc=5",
       "source": "JAMnews",
       "published_iso": "2026-12-31T08:03:10Z"
-    },
-    {
-      "title": "To what stage has he matured: Pashinyan explained where he sees Armenia - EADaily",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcmkyZHFFSUdNRnI3UlhVckFIdm0wSnpEcVNUN05LZ2t6YnRQTVBWbHNwZ1lfbmVzQm1ja2VCMjQ4cUFlQ1UtOWgySkRjdENVNlFlbmNEREVpQzZZWnRLbXNZcEVVMHZwZVVWVTZLZVlJMW1BVVJhZVV1NEFUZDlEOHNXaTlZdDItd3M1SmtxOFhueDl3OVVEVmRqQXJWTFQ1enlGWTJhZDhKcFp2NEHSAbIBQVVfeXFMTzdjRWRrM2huNWdCVEhqZmhKQ24wMkZodnlpR1FLV0V6YTlCWTFpVjdzQnJJeGp6VGNKRlFUUDQ4Y2ZsMkFobE5EdHphdURXdDBQdU92dkgyT1V3bjJ1X3hsdzNyQWtEblFQaU5RUFRuSjU3clgtaXBPQ1VhTHRUMFBSX24yZENfazBqOTNhRUN1RDlTaG5QQXhta3FPQjI4MmN4SWdRN2JLa2NMR0Y4TDNnUQ?oc=5",
-      "source": "EADaily",
-      "published_iso": "2026-12-30T18:12:00Z"
     },
     {
       "title": "Armenia: International IDEA and the Ministry of Justice discuss electoral legislation changes - International IDEA",
@@ -23,22 +29,16 @@
       "published_iso": "2026-12-30T13:00:01Z"
     },
     {
-      "title": "Azerbaijani fuel supplies helped Armenia weather global oil market crisis – Pashinyan - AzerNews",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJR2d5RFlsbnMxcTdudGZxLS1pMHZIeGljR29mTTBSWl9IQWtHaFhKcVdFNm1kQTJ2R2tNYkNZWkc0Sk11Qjd2XzZIMmVYS2RMNENTWXRyMA?oc=5",
-      "source": "AzerNews",
-      "published_iso": "2026-12-30T10:16:00Z"
-    },
-    {
-      "title": "Armenia picks French firm to design Trump-backed trade route - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0RZRFpDbURQRmtHQkRWXzNqTm9wV0p4RFdCMURBakNNOEEyUHR1dTdidnZoT0UtWjRUbWJPTTRCcExWNlhaR1VIdnotakhYUFFlSnVPUzdiRlZ4X2hZNkxqa1M5TXRadzM4YjU4QUxsYzdNa2pHcUxLSGdvLTRfQ3VpLXE5bzF4d1FXQU13M05pTGpZMWJBNzA0MjE0WjMxUWk0dFkzSmZyODVaLXptR002c0kwaDhzbDRybXNJU1Z5UENCMmoyVDFpQnVla0U?oc=5",
-      "source": "Le Monde.fr",
-      "published_iso": "2026-12-30T09:40:07Z"
-    },
-    {
       "title": "Strengthening civic education and electoral participation in Armenia - International IDEA",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZDJyQXRBVGQ3OTJ3X1pZX2JUeWRVNk9uNTFNal9HMmluNk93Q2NUMVZGM0VUVE1jaklMb0I1T2RNZmh2ZU1ybFJtQ1dpU09IS3l4dW1TdzFYRTBzVVljdV9TaVJVbTdzUEVZc0pabnBqOW90Ml9mc3FNNUZuVXJrV1BGdFlJTnJfY1dxWC1OWU1STWRabVE?oc=5",
       "source": "International IDEA",
       "published_iso": "2026-12-29T09:21:01Z"
+    },
+    {
+      "title": "Why Azerbaijan's rise could change Middle East's geopolitical map - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUdzhqXzVNWE1fWS1WZTlYTDFHUk12ckczUlI0VTJKSjk1bnZ2Yjc1RHRmRi1FTTNXeHFNOFkzd05ObGZXZGhuVlVMVklZR2hyck9KMFp5V0FGOTFNeVlV?oc=5",
+      "source": "The Jerusalem Post",
+      "published_iso": "2026-12-28T11:06:30Z"
     }
   ]
 }
