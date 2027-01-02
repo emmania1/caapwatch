@@ -1,20 +1,26 @@
 {
-  "updated_at": "2027-01-01T18:56:54Z",
+  "updated_at": "2027-01-02T17:16:17Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Armenia%20Azerbaijan%20peace",
   "headlines": [
     {
+      "title": "Beyond Armenia and Azerbaijan: What the TRIPP Expansion Means for Eurasian Trade - orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMDJZUE40TzZqWFJvT1RFWjRmUnN4aTFBS1hqX1ZoQmwxd2ZxSkVHaEpQTUV0empkVXhPRWhaYUNZajRWYnMyNDFPOVlUNnVhajVjcnhKM21qZDNCQ0tFQThYcmhLaGltR0wxY2FnZFRFSEIwbkVlVzV6Q0dZSk1oa1hheXVLYmVYOXpKTlZZSld2dXJ2VXZYUU4zYmpDU3FabldRc3Nja2czZ0ZzWmtZVDhXaDBSVUJ3OHc?oc=5",
+      "source": "orfonline.org",
+      "published_iso": "2027-01-02T10:25:34Z"
+    },
+    {
+      "title": "The most important political events of 2026 in Armenia - Radar Armenia",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtQXJuVW14UmdYbzBwNDN2WDJiRXJycE1wQ0hGUFhndVUySVJieGhDTFMzRXRIR1Vvam1ra0dpTm1VSWExa1dneVZhM3E1bzRBLU9qWUs0VFg?oc=5",
+      "source": "Radar Armenia",
+      "published_iso": "2027-01-02T08:12:00Z"
+    },
+    {
       "title": "Pashinyan Touts Border Calm and Return Migration, Calls 2027 a 'Turning-Point Year' - Hetq.am",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zYTBJYXk5LWtwUFdwM0R6RE51NkZCZFpUYnZEeDhxLThTakVQSnNkX0hzOEhSMTZvVGlJMVUza1RPbkl4R2lobw?oc=5",
       "source": "Hetq.am",
       "published_iso": "2027-01-01T15:36:01Z"
-    },
-    {
-      "title": "Pashinyan hails Armenia's peace strategy in New Year address - Latest news from Azerbaijan",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHYzNkdJV0dyRVNxbE5tWHZ3ajBTVnhTT1pPNEo0SXBfQ2FQQTMyMXl6OElYMGtrZU1pa1NFRWxqdnd5RE5aT0d5TzRMdUZOY0ctd2dtbHl3YWpMOFg0Z1pkcDJkZlFTenQ2bFBWY3V1VThkZzhzZ0xZbnBRSjJCbFFFUl9wRGxX?oc=5",
-      "source": "Latest news from Azerbaijan",
-      "published_iso": "2027-01-01T14:29:31Z"
     },
     {
       "title": "Armenian PM: “The main achievement of 2026 was the return of 55,000 citizens to Armenia” - JAMnews",
@@ -29,16 +35,10 @@
       "published_iso": "2026-12-30T13:00:01Z"
     },
     {
-      "title": "Strengthening civic education and electoral participation in Armenia - International IDEA",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZDJyQXRBVGQ3OTJ3X1pZX2JUeWRVNk9uNTFNal9HMmluNk93Q2NUMVZGM0VUVE1jaklMb0I1T2RNZmh2ZU1ybFJtQ1dpU09IS3l4dW1TdzFYRTBzVVljdV9TaVJVbTdzUEVZc0pabnBqOW90Ml9mc3FNNUZuVXJrV1BGdFlJTnJfY1dxWC1OWU1STWRabVE?oc=5",
-      "source": "International IDEA",
-      "published_iso": "2026-12-29T09:21:01Z"
-    },
-    {
-      "title": "Why Azerbaijan's rise could change Middle East's geopolitical map - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUdzhqXzVNWE1fWS1WZTlYTDFHUk12ckczUlI0VTJKSjk1bnZ2Yjc1RHRmRi1FTTNXeHFNOFkzd05ObGZXZGhuVlVMVklZR2hyck9KMFp5V0FGOTFNeVlV?oc=5",
-      "source": "The Jerusalem Post",
-      "published_iso": "2026-12-28T11:06:30Z"
+      "title": "Armenia records shift from emigration to return migration, Pashinyan says - Armenpress",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55UEpLQ1lieFBLQ2c4cEJVTm9wbDBFUW1xbUtIc1FIaHdVS2hHVnlHUG5hUTB6QjN5bThUU3BjQjFjZ1B4VWRWeEthVE5JYXNqZ3fSAVdBVV95cUxQeFo3NXpHajEtUDBJYXNKTzJVRWx5QXJVdmdRVEtZOEkyRGp4YXhFSTBQbGlheFU5NHRMWTZ5cWdrY0UyUFFrZUJHUV9TOHd3ekNrVnlKXzg?oc=5",
+      "source": "Armenpress",
+      "published_iso": "2026-12-30T09:39:00Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:43:53Z",
+  "updated_at": "2027-01-02T17:15:57Z",
   "status": "ok",
   "source": "Google News RSS",
   "source_url": "https://news.google.com/search?q=Bras%C3%ADlia%20aeroporto%20concess%C3%A3o",
@@ -15,7 +15,7 @@
         "title": "Inframerica S.A vence leilão do Aeroporto de Brasília e leva mais dez aeroportos regionais - Tecnologística",
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ3BfZkduMGFoT3ZFaUtydTk3ZzdGR2dYZkFlWURxNDc0OXM4UjNhT2hNTVRBSWROS0JFRlMzVlJWR1l4M2RRb1dKQVFYOElvYW9MNjlxelhlZ05aN1hvS0hIZldLRW1YSFdCNkd2Y3owTGZRVjN6aThBcFlSdDVEc09PSjhJZXZYZnZELWduWlY1MWxoT3NqdVV0ZDEyeDRNb3piMDBzWDgxN2xjS0o2QzEtVGJGQmlCLUx2dXRhcS1FckhoZFlmbVhoNjN0V0pYUTBxeTdXV0VEVWJzNmVGeHJtOF9wTjJwY01lX1FB?oc=5",
         "source": "Tecnologística",
-        "published_iso": "2026-12-22T12:53:50Z"
+        "published_iso": "2026-12-22T08:00:00Z"
       },
       {
         "title": "Inframerica vence leilão do Aeroporto de Brasília e mais três em Mato Grosso - Sapicuá",
@@ -24,16 +24,16 @@
         "published_iso": "2026-12-21T06:02:07Z"
       },
       {
+        "title": "Leilão confirma manutenção da Inframerica no Aeroporto de BSB até 2037 - Agência iNFRA",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUlpSRnE3alE4VDRweG5lWUhYVUtEMVpFbWUyWU1GMEZiaHZ1bHZqazNCUERTWlBnenRlVlVZNEc5cDNzTGxtMjVWRVQxOElsdlZHZ3EtbXExZFcyUmJFTFF4QzFjNVFnZW1SWXJTa2xPWVA0WEFPS2QyQnF2b0IyV0xycVBQRm0zSFVoaVRlNkduM2tWVjIyUmlxbUFMMURGdS1F?oc=5",
+        "source": "Agência iNFRA",
+        "published_iso": "2026-12-18T08:00:00Z"
+      },
+      {
         "title": "Inframerica renova concessão do aeroporto de Brasília e prevê novo píer internacional - Panrotas",
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaWFTbDhZZUwzem1EdmUzTzZTM1dHUW9fNGRDYVkyOXRQTFVxMjlMd3ZHbnJzekx5UEk0Q0xPUDVibXItOTZvYzd5OU5YdHhOSkxGR0tWLXN3dkw2V3F1bnpwRGV5c0FRNXVMT2JyeFdXenJ0cjhnemlpUXFUX0l6aHdPSTd2VE5oTUFPMm5sZXg1cE1hOVNVWHVWS0ZET1ZPVVFRM0VybkhGN25IY1FTUEV4Y3JSdFBwZFpMN2otckxvdk9kQkdxM3B4azJyM2RyR1VNN3NOVFRSOGgyQ3lwMXNKWnllbGM?oc=5",
         "source": "Panrotas",
         "published_iso": "2026-12-17T20:04:00Z"
-      },
-      {
-        "title": "Inframerica vence leilão sem rivais e mantém operação de aeroporto de Brasília - UOL Economia",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd3NSdEdrLTR5YUcxeEhQRWVuVzNpZC1wdm1CYUpHOFlOQU5xZThsM2pFMjBJQXRGVEpiQWVIV2VnSnZOcC1fX3BLZDhCN3pNNFdONUxFdHJ0OG1tOV9IQjVBV3N5VGxwckhfcC1QbFRXZy1tRWowQW04dnRnOVJ2V0FnNnB5NEZRVDFEaEFvZndMSUNFZmdFLXBhWXBObEpaUWd1QVBxRkNqLTJac28xSGc1bEYzQ3pqR0I0TGVvMjBwMW5JYTNrWmhzYXQ?oc=5",
-        "source": "UOL Economia",
-        "published_iso": "2026-12-17T18:59:27Z"
       }
     ],
     "aa2000": [
@@ -42,6 +42,18 @@
         "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa20zVE9hX0pSQ016YXdKaUZ5aWQ2S1pRV3RqNWN3N2J2bEt2cWZGWHdkbTdaTjNRZGMtSk5xNWVfdi1hM2dyc01mdzVQZWNVdy1DNVdrQmZaOXV6dzlUWEpFU0p4QzFPVjFadno1bG16UDRiWUlUb1JQMzdYSEM0T1RtYzVUNm12QlZzTkprTEU4Y3ZBSlI2QmtzMGpCMGczSExVbUxkMW9Ld3VLSXpUb1R1ajRhUmRCS3ptRGY3YXRRT1c0bXJDb2ZFaDBybkdZRnI3LVh6RHdSTGljRDZ2U1lRS3cwSTJPbDZ2Z1ZRZFhOZw?oc=5",
         "source": "Aviacionline",
         "published_iso": "2026-12-29T20:00:00Z"
+      },
+      {
+        "title": "Ezeiza renueva sus pistas y rodajes - Aeropuertos Argentina",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0o3aXg1VGtWZ2RIMy1iNkdxaUduTzRIYU9xckllM1hweldDVmZNQTZMRXFkYUFoMlNfTFAzcUNGWC04VVN6TXpMR0liRkJqeWFHdWwtX2MxZUc4aC10TFNuNDVCTS1GMjcyOFJ1czVzYmhmOU1YQl90aThBV0EzWFRWRVZYR3ppbTZEcGFPZ3FuLWk0SWlzcU5kZW00WmRKX01NQm1FY28waE5hRTgtSWRvRWxmNDV2ZGpzdTZGNHlZQXVOTW05bmVXQWZyai1lQkJUaHRDYXNlakNLbkw2OW5TTnpIcFBmMnRKRlAxTWlwdw?oc=5",
+        "source": "Aeropuertos Argentina",
+        "published_iso": "2026-12-29T08:00:00Z"
+      },
+      {
+        "title": "Nuestro grupo quedó al frente del 100% del aeropuerto de Brasilia y suma 10 aeropuertos más en Brasil - Aeropuertos Argentina",
+        "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQbk9VMWdyU0ZLUFg2YkYtdnNLV1lrNUZUXzZ5UWRCYmdGZm80OU1OWHFrV01wVElDdHN3RkthcVJSejBkQkFaU1hlOXlJeFFwTXJnWGt5REZIY2Rrc1dueFhpUVk1Y0lNY3E3RjJwR1JwQWUtZTBHdmRDX3Y5NTYxRFFjV1lDemtoZ3NMdV9EaHhRWGtPVUZ3WVRKUy0ybTRDUjdkRFA3bWZCNFR5U19iMWowWDdxZDFDN3BrOGdPMkFMcEVSakRZWWNUTTlPTXhzUmJ4M2YtcG8zSXJaSjRQcWoxU0k3QXZNcTF6RG5HZTlBbERHbEFsNWRlMmJOdnNoZkU4OHduRTdoNkx3R2VIMGVOTjdqYVJabFJzTWRTamdvb18wY0JpMHZBUEp4Ti1YZmJoNVZKcDB4ZHdmSlQtX0dWSlZCRXVYNEZ3dUZPSVpoWnN0VXlF?oc=5",
+        "source": "Aeropuertos Argentina",
+        "published_iso": "2026-12-29T02:45:43Z"
       },
       {
         "title": "Jorge Lukowski de Aeropuertos Argentina 2000 participó de la Cumbre del G-20Y - DossierNet",
@@ -54,18 +66,6 @@
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGhpTHFLRlJkZ25CMmJYQ1BwQ2U4a29yczZ1YXlidUpqX0RSZFp6SnNsRzIyQ3ZjOElXSHZkdnpZMmtHd2lzSWI2M1ZOR0xaVkZlVFd5SXBta3p6WlJuQlVxREQ2Ujk3UVBDSDJaNFU4OUVFZVk4bVRNYXk3VmRUMk1VRDNGRWpGRzJyUDI4eTlkYXFuOXZPVlBkTTZkaTZZeEFxZld5bXpIQ2lnblNQQVNwSzI0Q2ltM0lKU25BS2tVZnJ3MVJ1aVdaZDBrZDFkMjIwTXR2eHdnX0NqbE92am1oX2g3WjgyUUHSAYQCQVVfeXFMUENvWjc5ZmtBRXFPY3JvUkVPS2xyaUV6U1o1b3ZieHNOcVhQV1VRdlotUmxMV2FNWjhfaXVxREVGb0ptOW9iSllHRGw1QjlOZzVFRXFjVlBlNmNoV2JqcnZiNUJLS18zSDBLUXVUYUx4VHJKY01fRXh1aWZJN0tkM0YzNFBqa1pyTmRSOWlFVTQ3Vy12QnFNTDNJNmk5TUJlOHlOaURhSkpGTFU1MEFWdWllWUpXZE1sektQMGUzeEh1eWs0cEh6eGVkQlVpVUR3S2ZISFU3VGZQSG9CSmJSU3FMY2FKQlV0WGRabmFRZTItMF94bUpKTTBSdjBaTlRRRmlmOEY?oc=5",
         "source": "Infobae",
         "published_iso": "2026-12-22T08:00:00Z"
-      },
-      {
-        "title": "Aeropuertos Argentina 2000 deberá acreditar US$600 millones para mantener la concesión - Chubutline",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjVsLTBVSjJ1bUpocDFDZ2k4VXVLNFUxcnl1Y2VTbjFNNklneFdjQlc3UnNfd0JCT0JpYlQwZzZna29jU04tTWR2VlV1bFM2czJDWVpwcTlwSnhweVJoQzRwU1k0VVVlaE1XaTZtZW9LbVJWT1d3VEQ1eFh2UU5NUHhaSkFkZ1VPVnoyeXFoYlVMQ19DaC11ZllkY1R1WUJwNDJFMVdoOVhaZ3ZGYUE?oc=5",
-        "source": "Chubutline",
-        "published_iso": "2026-12-16T22:00:52Z"
-      },
-      {
-        "title": "El ORSNA modificó el control de Aeropuertos Argentina 2000 - Economis",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWVPdU5sSjlfczlZU3AxS0dqSjVCMExFOFdFLTRfcVF5XzRtVDh5ZXAyODlWSENuS2JSVWxCd2NqUmg4cl9ubkI5MFpFcTBXTnVxaXRQNTdHNXJoWURxU3ZZSGVadmdLdEpVcTA4QlB4ZWQwbnNWcl9weFhTYUJYVUFwSXdjQ3BpYVJB?oc=5",
-        "source": "Economis",
-        "published_iso": "2026-12-16T13:32:17Z"
       }
     ]
   }
